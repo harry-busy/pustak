@@ -1,0 +1,133 @@
+[
+  {
+    "id": "ig:anuragpandey.in",
+    "identity_key": "anuragpandey.in",
+    "display_name": "Anurag Pandey",
+    "handle": "anuragpandey.in",
+    "instagram_url": "https://www.instagram.com/anuragpandey.in/",
+    "queue": "Founders",
+    "primary_role": "Founder claimed",
+    "tags": [
+      "business",
+      "entrepreneurship"
+    ],
+    "secondary_tags": [],
+    "city": "",
+    "state": "Gujarat",
+    "country": "India",
+    "india_evidence": "Personal display name explicitly states Gujarat, India.",
+    "india_evidence_urls": [
+      "https://www.instagram.com/anuragpandey.in/"
+    ],
+    "qualification": "proposed",
+    "qualification_evidence_urls": [
+      "https://www.instagram.com/anuragpandey.in/",
+      "https://www.instagram.com/anuragpandey.in/"
+    ],
+    "venture_name": "EcoWeave Dynamics India LLP",
+    "venture_role": "Founder claimed",
+    "venture_evidence_url": "https://www.instagram.com/anuragpandey.in/",
+    "representative_post_url": "",
+    "content_qualification": "Profile inspected. Bio names the venture, but no independent venture or company source was established. Not counted as a qualified founder.",
+    "fit_note": "Named founder claim found in a public profile; venture operation still needs corroboration.",
+    "date_checked": "2026-12-06",
+    "profile_checked": true,
+    "recent_content_checked": false,
+    "photo": "",
+    "photo_source_url": "https://www.instagram.com/anuragpandey.in/",
+    "photo_status": "initials placeholder",
+    "photo_rights": "Public profile portrait for private local review only; no endorsement or reuse licence inferred.",
+    "missing_evidence": [
+      "corroboration that the named venture is real and the founder role belongs to this person"
+    ],
+    "source_type": "Live Instagram public profile",
+    "portrait_manifest": "b5d8b097-10fe-44de-8d07-183d3f041912"
+  },
+  {
+    "id": "ig:techninjaah",
+    "identity_key": "techninjaah",
+    "display_name": "Varun Saini",
+    "handle": "techninjaah",
+    "instagram_url": "https://www.instagram.com/techninjaah/",
+    "queue": "Creators",
+    "primary_role": "Creator",
+    "tags": [
+      "engineering",
+      "business"
+    ],
+    "secondary_tags": [],
+    "city": "Bengaluru",
+    "state": "",
+    "country": "India",
+    "india_evidence": "Personal media kit explicitly states Bengaluru, India.",
+    "india_evidence_urls": [
+      "https://www.techninjaah.com/"
+    ],
+    "qualification": "proposed",
+    "qualification_evidence_urls": [
+      "https://www.instagram.com/techninjaah/"
+    ],
+    "venture_name": "",
+    "venture_role": "",
+    "venture_evidence_url": "",
+    "representative_post_url": "",
+    "content_qualification": "The public personal media kit links this handle and original technical content. Live Instagram returned page unavailable; profile identity and recent feed were not confirmed.",
+    "fit_note": "AI and automation creator lead from a public personal media kit.",
+    "date_checked": "2026-12-06",
+    "profile_checked": false,
+    "recent_content_checked": false,
+    "photo": "",
+    "photo_source_url": "https://www.instagram.com/techninjaah/",
+    "photo_status": "initials placeholder",
+    "photo_rights": "Public profile portrait for private local review only; no endorsement or reuse licence inferred.",
+    "missing_evidence": [
+      "live Instagram profile unavailable",
+      "current representative post review"
+    ],
+    "source_type": "Live Instagram public profile",
+    "portrait_manifest": ""
+  },
+  {
+    "id": "ig:thatsikhinvestor",
+    "identity_key": "thatsikhinvestor",
+    "display_name": "Karan Gulati",
+    "handle": "thatsikhinvestor",
+    "instagram_url": "https://www.instagram.com/thatsikhinvestor/",
+    "queue": "Creators",
+    "primary_role": "Creator",
+    "tags": [
+      "finance",
+      "business"
+    ],
+    "secondary_tags": [],
+    "city": "Dehradun",
+    "state": "",
+    "country": "India",
+    "india_evidence": "Public finance directory explicitly identifies this person in Dehradun, India.",
+    "india_evidence_urls": [
+      "https://fliqsocial.com/find-influencers/instagram/finance-and-web-3"
+    ],
+    "qualification": "proposed",
+    "qualification_evidence_urls": [
+      "https://www.instagram.com/thatsikhinvestor/"
+    ],
+    "venture_name": "",
+    "venture_role": "",
+    "venture_evidence_url": "",
+    "representative_post_url": "",
+    "content_qualification": "Public personal bio and grid checked. Latest inspected post did not substantiate the finance niche; no personal health detail is retained. A recent finance example is still required.",
+    "fit_note": "Public finance-creator lead; current niche-content check remains incomplete.",
+    "date_checked": "2026-12-06",
+    "profile_checked": true,
+    "recent_content_checked": false,
+    "photo": "",
+    "photo_source_url": "https://www.instagram.com/thatsikhinvestor/",
+    "photo_status": "initials placeholder",
+    "photo_rights": "Public profile portrait for private local review only; no endorsement or reuse licence inferred.",
+    "missing_evidence": [
+      "recent original finance/business post qualification"
+    ],
+    "source_type": "Live Instagram public profile",
+    "portrait_manifest": "C:\\Users\\harsh\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{bbfd6993-05cc-44e2-b059-00efb425a93d}\\Temp\\browser-use\\assets\\e37665d5-9d36-4c9e-9b4c-536341031b79\\manifest.json"
+  }
+]

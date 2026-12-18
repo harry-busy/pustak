@@ -1,0 +1,1255 @@
+{
+  "checked_on": "2026-12-07",
+  "handle_corrections": {
+    "arnoldfernandes": "mr_arnoldfernandes",
+    "rajeshnare": "rajeshnare_dop",
+    "satchitch_paulose": "satchith_paulose",
+    "sylversterfonseca": "sylvesterfonseca",
+    "vishalvittaydp": "vishalvittydp"
+  },
+  "iwcc_secondary_aliases_not_counted": {
+    "nehaparti_dop": "nehapartimatiyanidop"
+  },
+  "proposed_distinct": 145,
+  "fully_qualified_in_worker_file": 0,
+  "portrait_coverage": 0,
+  "professional_linked_profiles": [
+    {
+      "handle": "sudeepchatterjee.isc",
+      "display_name": "Sudeep Chatterjee",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/sudeep-chatterjee",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/sudeep-chatterjee",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "eeshitnarain",
+      "display_name": "Eeshit Narain",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/eeshit-narain",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/eeshit-narain",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "kamera002",
+      "display_name": "Ayananka Bose",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/ayananka-bose",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/ayananka-bose",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "iamitrsharma",
+      "display_name": "Amit Sharma",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/amit-sharma",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/amit-sharma",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "akshay.sundher",
+      "display_name": "Akshay Sundher",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/akshay-sundher",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/akshay-sundher",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "colstonjulian",
+      "display_name": "Colston Julian",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/colston-julian",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/colston-julian",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "im_anilmehta",
+      "display_name": "Anil Mehta",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/anil-mehta",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/anil-mehta",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "anuj_samtani",
+      "display_name": "Anuj Samtani",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/anuj-samtani",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/anuj-samtani",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "ozajay",
+      "display_name": "Jay Oza",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/jay-oza",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/jay-oza",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "kaushal_dp",
+      "display_name": "Kaushal Shah",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/kaushal-shah",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/kaushal-shah",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "tuhinmukherjee_",
+      "display_name": "Tuhin Mukherjee",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/tuhin-mukherjee",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/tuhin-mukherjee",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "jj2910",
+      "display_name": "Jignesh Jhaveri",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/jignesh-jhaveri-1",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/jignesh-jhaveri-1",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "swaraj_sriwastav",
+      "display_name": "Swaraj Sriwastav",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/swaraj-sriwastav",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/swaraj-sriwastav",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "abhinaykmr",
+      "display_name": "Abhinay Pandit",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/abhinay-pandit-1",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/abhinay-pandit-1",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "janamejaya",
+      "display_name": "Janamejaya Daroz",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/janamejaya-daroz",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/janamejaya-daroz",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "chinmay_salaskar_dp",
+      "display_name": "Chinmay Salaskar",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/chinmay-salaskar",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/chinmay-salaskar",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "satyaakadam",
+      "display_name": "Satyajeet Kadam",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/satyajeet-kadam",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/satyajeet-kadam",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "hemantchrome",
+      "display_name": "Hemant Bhandari",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/hemant-bhandari",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/hemant-bhandari",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "johnfredrickpeter",
+      "display_name": "John Fredrick Peter Mayne",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/john-fredrick-peter-mayne",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/john-fredrick-peter-mayne",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "abhinavpratiman",
+      "display_name": "Abhinav Pratiman",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/abhinav-pratiman",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/abhinav-pratiman",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "beatnikbob5",
+      "display_name": "Shashanka Chaturvedi",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/shashank-chaturvedi",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/shashank-chaturvedi",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "tusharkantiray",
+      "display_name": "Tushar Kanti Ray",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/tushar-kanti-ray",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/tushar-kanti-ray",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "rajanmer2",
+      "display_name": "Rangarajan Ramabadran",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/rangarajan-ramabadran",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/rangarajan-ramabadran",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "malay_prakash",
+      "display_name": "Malay Prakash",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/malay-prakash",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/malay-prakash",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "vishalsinhadop",
+      "display_name": "Vishal Sinha",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vishal-sinha",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vishal-sinha",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "ikavin",
+      "display_name": "Kavin Jagtiani",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/kavin-jagtiani",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/kavin-jagtiani",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "kartikvijay",
+      "display_name": "Kartik Vijay",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/kartik-vijay",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/kartik-vijay",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "parthsayani",
+      "display_name": "Parth Sayani",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/parth-sayani",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/parth-sayani",
+      "portfolio_urls": []
+    },
+    {
+      "handle": "shaiforaneye",
+      "display_name": "Shai",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/_shai-1",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/_shai-1",
+      "portfolio_urls": [
+        "https://youtu.be/hjk-32pbHm0?si=wx8H37ti9ocqek9n",
+        "http://jungleco.in",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "bhatiaaakash",
+      "display_name": "Aakash Bhatia",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/aakash-bhatia",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/aakash-bhatia",
+      "portfolio_urls": [
+        "http://Buddha.mov",
+        "https://youtube.com/playlist?list=PLV7zpymW582OGYiTLvGItucmIROutYvNu&si=Kx_VeyswJ-jWLwx5",
+        "https://vimeo.com/loudmouthloudmouth",
+        "http://aakashbhatia.xyz",
+        "https://www.loudmouth.co.in/people-we-love",
+        "https://www.youtube.com/watch?v=535_479z-hM"
+      ]
+    },
+    {
+      "handle": "abhijitsudhakar",
+      "display_name": "Abhijit Sudhakar",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/abhijit-sudhakar",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/abhijit-sudhakar",
+      "portfolio_urls": [
+        "https://vimeo.com/wearezigzag",
+        "https://www.zigzag-films.com/abhijit",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "naruttamachowe",
+      "display_name": "Achowe",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/achowe",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/achowe",
+      "portfolio_urls": [
+        "https://vimeo.com/showcase/4889901",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "adukapur",
+      "display_name": "Aditya Kapur",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/aditya-kapur",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/aditya-kapur",
+      "portfolio_urls": [
+        "http://adityakapur.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "afshairaz",
+      "display_name": "Afshan Hussain Shaikh",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/afshan-hussain-shaikh",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/afshan-hussain-shaikh",
+      "portfolio_urls": [
+        "https://youtu.be/OfkEoNjPWyc?si=IUOtwLRMFpC3tLPs",
+        "https://vimeo.com/afshanhussainshaikh",
+        "https://www.goodmorningfilms.com/director/Afshan",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "akankshaseda",
+      "display_name": "Akanksha Seda",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/akanksha-seda",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/akanksha-seda",
+      "portfolio_urls": [
+        "https://youtu.be/OfkEoNjPWyc?si=IUOtwLRMFpC3tLPs",
+        "https://vimeo.com/akankshaseda",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "akshat.gupt",
+      "display_name": "Akshat Gupt",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/akshat-gupt-2",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/akshat-gupt-2",
+      "portfolio_urls": [
+        "https://youtu.be/hjk-32pbHm0?si=kpdy6SqIbZwAm5rU",
+        "https://www.suparistudios.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "annalogue15",
+      "display_name": "Anna Joseph",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/anna-joseph",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/anna-joseph",
+      "portfolio_urls": [
+        "https://vimeo.com/annalogue",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "anupjkat",
+      "display_name": "Anup J Kat",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/anup-j-kat",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/anup-j-kat",
+      "portfolio_urls": [
+        "https://vimeo.com/user4789387?fl=pp&fe=sh",
+        "https://youtu.be/zek1PqGSll0",
+        "https://vimeo.com/285207073",
+        "https://vimeo.com/85523671",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/"
+      ]
+    },
+    {
+      "handle": "mishra.anupam",
+      "display_name": "Anupam Mishra",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/anupam-mishra",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/anupam-mishra",
+      "portfolio_urls": [
+        "https://vimeo.com/belieffilms",
+        "http://anupammishra.com",
+        "https://belief.film/work/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "hairypiya",
+      "display_name": "Arko Provo Bose",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/arko-provo-bose",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/arko-provo-bose",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "mr_arnoldfernandes",
+      "display_name": "Arnold Fernandes",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/arnold-fernandes",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/arnold-fernandes",
+      "portfolio_urls": [
+        "http://objectives.In",
+        "https://vimeo.com/showcase/7827003",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "bauddhayan",
+      "display_name": "Bauddhayan Mukherji",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/bauddhayan-buddy-mukherji",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/bauddhayan-buddy-mukherji",
+      "portfolio_urls": [
+        "https://vimeo.com/littlelambfilms",
+        "https://littlelambfilms.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "bharatsikkastudio",
+      "display_name": "Bharat Sikka",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/bharat-sikka",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/bharat-sikka",
+      "portfolio_urls": [
+        "http://www.bharatsikka.com",
+        "https://www.ransomfilm.com/directors/bharatsikka",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "whatsabijoy",
+      "display_name": "Bijoy Shetty",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/bijoy-shetty",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/bijoy-shetty",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "molfarnist",
+      "display_name": "Dar Gai",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/dar-gai-1",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/dar-gai-1",
+      "portfolio_urls": [
+        "https://vimeo.com/user22807799",
+        "https://www.jugaadmotionpictures.in",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "26.devika",
+      "display_name": "Devika Chaturvedi",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/devika-chaturvedi",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/devika-chaturvedi",
+      "portfolio_urls": [
+        "https://crazyfewfilms.com/director/DevikaChaturvedi?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGn3s2N3b4e3WBcv_LZEQE__3I1dUTzCPvggFx8kCa6A3Yry4xdNGcSz7ZxqXs_aem_nJFrWboNynVLrp4y4I0DkA",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "gajrajrao",
+      "display_name": "Gajraj Rao",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/gajraj-rao",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/gajraj-rao",
+      "portfolio_urls": [
+        "https://vimeo.com/coderedfilmsindia",
+        "https://www.coderedfilms.tv/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "gaurav_gupta16",
+      "display_name": "Gaurav Gupta",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/gaurav-gupta",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/gaurav-gupta",
+      "portfolio_urls": [
+        "https://vimeo.com/user52561103",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "harshhikssuraiya",
+      "display_name": "Harshhik S Suraiya",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/harshhik-suraiya",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/harshhik-suraiya",
+      "portfolio_urls": [
+        "https://www.youtube.com/@StudioZunoOfficial",
+        "http://www.studiozuno.co",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "harshviro",
+      "display_name": "Harshvir Oberai",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/harshvir-oberai",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/harshvir-oberai",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "mr.nicecat",
+      "display_name": "Indrasish Mukerjee",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/indrasish-mukerjee",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/indrasish-mukerjee",
+      "portfolio_urls": [
+        "https://www.footloosefilms.in/indrasish-mukherjee",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "jaycharoladop",
+      "display_name": "Jay Charola",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/jay-charola",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/jay-charola",
+      "portfolio_urls": [
+        "https://vimeo.com/jaycharola?fl=pp&fe=sh",
+        "http://jaycharoladop.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "wrkprint",
+      "display_name": "Jay I. Patel",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/jay-i-patel",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/jay-i-patel",
+      "portfolio_urls": [
+        "http://jipatel.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "jessicasadana",
+      "display_name": "Jessica Sadana",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/jessica-sadana",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/jessica-sadana",
+      "portfolio_urls": [
+        "https://vimeo.com/showcase/9216894?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnGgX4FL8VK1LQ9XqPPAwNt2m8ud9Yj0bT1cjUnFgeCfkwlWijBIXIW9cuv7U_aem_vq9CRdCy9FSTMYsCKOnaFA",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "jishnudop",
+      "display_name": "Jishnu Bhattacharjee",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/jishnu-bhattacharjee",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/jishnu-bhattacharjee",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "kumohanan",
+      "display_name": "K. U. Mohanan",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/k-u-mohanan",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/k-u-mohanan",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "deohanskiran",
+      "display_name": "Kiran Deohans",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/kiran-deohans",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/kiran-deohans",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "kishoreiyyar",
+      "display_name": "Kishore Iyyar",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/kishore-iyyar",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/kishore-iyyar",
+      "portfolio_urls": [
+        "https://vimeo.com/channels/nirvanafilms/videos",
+        "https://nirvanafilms.com/our-films/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "kopious1",
+      "display_name": "Kopal Naithani",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/kopal-naithani",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/kopal-naithani",
+      "portfolio_urls": [
+        "https://youtube.com/playlist?list=PLV7zpymW582OGYiTLvGItucmIROutYvNu&si=Kx_VeyswJ-jWLwx5",
+        "https://vimeo.com/user55243490",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "von_sarkar",
+      "display_name": "Koushik Sarkar",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/koushik-sarkar",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/koushik-sarkar",
+      "portfolio_urls": [
+        "http://Kitchen.Video",
+        "https://www.koushiksarkar.com/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "rathorelakhan",
+      "display_name": "Lakhan Rathore",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/lakhan-rathore",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/lakhan-rathore",
+      "portfolio_urls": [
+        "https://www.lakhanrathore.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "linesh.desai",
+      "display_name": "Linesh Desai",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/linesh-desai",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/linesh-desai",
+      "portfolio_urls": [
+        "https://vimeo.com/showcase/6067745?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnW3TRH7omIyikIkx0R8LPWMnQ3sHz4aWEGGJZpLMIMdWrbxjdgS2_kTzKm3M_aem_H2584FcmMhNdyCmPN5xD7w",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "luvkalla",
+      "display_name": "Luv Kalla",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/luv-kalla",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/luv-kalla",
+      "portfolio_urls": [
+        "https://vimeo.com/luvkalla",
+        "http://Websiteluvkalla.com",
+        "http://luvkalla.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "mashgarret",
+      "display_name": "Mahesh Gharat",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/mahesh-gharat",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/mahesh-gharat",
+      "portfolio_urls": [
+        "https://www.youtube.com/watch?v=UeUW7ekpngs&list=PL7CTe-fJgwzPHot8tbEQ2TMFsfQfAvm3a",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "manojkumarkhatoi",
+      "display_name": "Manoj Kumar Khatoi",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/manoj-kumar-khatoi",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/manoj-kumar-khatoi",
+      "portfolio_urls": [
+        "https://vimeo.com/user4335272?fl=pp&fe=sh",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "manojthinkpot",
+      "display_name": "Manoj Pillai",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/manoj-pillai",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/manoj-pillai",
+      "portfolio_urls": [
+        "https://www.youtube.com/@thinkpotfilms",
+        "http://www.thinkpot.in",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "manushnandandop",
+      "display_name": "Manush Nandan",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/manush-nandan",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/manush-nandan",
+      "portfolio_urls": [
+        "https://vimeo.com/manushdop?fl=pp&fe=sh",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "mishaghose",
+      "display_name": "Misha Ghose",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/misha-ghose",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/misha-ghose",
+      "portfolio_urls": [
+        "https://vimeo.com/mishaghose",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "miteshdop",
+      "display_name": "Mitesh Mirchandani",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/mitesh-mirchandani",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/mitesh-mirchandani",
+      "portfolio_urls": [
+        "https://vimeo.com/miteshdop",
+        "https://www.miteshdop.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "lazy_cameraman",
+      "display_name": "Rubais",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/mohammed-rubais",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/mohammed-rubais",
+      "portfolio_urls": [
+        "https://youtube.com/playlist?list=PLV7zpymW582NK6rAbhlcN_Ici7ALPLaft&si=W5z_7S7Vq67RJASF",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "neranee",
+      "display_name": "Navzar Eranee",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/navzar-eranee",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/navzar-eranee",
+      "portfolio_urls": [
+        "http://walkaboutfilm.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "electricrown",
+      "display_name": "Neal Massey",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/neal-massey",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/neal-massey",
+      "portfolio_urls": [
+        "https://vimeo.com/nealmassey",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "jamicfilms",
+      "display_name": "Nikhil Rao",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/nikhil-rao",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/nikhil-rao",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "niteshtiwari22",
+      "display_name": "Nitesh Tiwari",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/nitesh-tiwari",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/nitesh-tiwari",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "punkudge",
+      "display_name": "Pankaj Kumar",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/pankaj-kumar",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/pankaj-kumar",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "pratikdeora",
+      "display_name": "Pratik Deora",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/pratik-deora",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/pratik-deora",
+      "portfolio_urls": [
+        "http://pratikdeora.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "shooterseth",
+      "display_name": "Priya Seth",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/priya-seth",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/priya-seth",
+      "portfolio_urls": [
+        "http://iwcc.in",
+        "https://youtube.com/playlist?list=PLV7zpymW582NK6rAbhlcN_Ici7ALPLaft&si=W5z_7S7Vq67RJASF",
+        "https://priyaseth.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "rahul.bharti",
+      "display_name": "Rahul Bharti",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/rahul-bharti",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/rahul-bharti",
+      "portfolio_urls": [
+        "https://vimeo.com/channels/rahulreel",
+        "https://youtu.be/cycq1gnpDOQ?si=5X6Oczn-noQjCywH",
+        "https://youtu.be/pJ4DC3VI0kE?si=WqrDysuUv28aFsVh",
+        "https://youtu.be/i2nh5rkYaF8?si=CE6pkRlqAdxwQ7XZ",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/"
+      ]
+    },
+    {
+      "handle": "rajeshnare_dop",
+      "display_name": "Rajesh Nare",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/rajesh-nare",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/rajesh-nare",
+      "portfolio_urls": [
+        "https://vimeo.com/rajeshnare7378/",
+        "https://www.rajeshnare.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "donraja169",
+      "display_name": "Rajesh Ramaswamy",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/rajesh-ramaswamy",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/rajesh-ramaswamy",
+      "portfolio_urls": [
+        "https://youtube.com/playlist?list=PLV7zpymW582MDAZyUsh-kNw2gacnXFovN&si=5ClJj0_xjEGX7p8o",
+        "https://vimeo.com/album/5496337",
+        "https://youtu.be/yG6Bzoc1FaU",
+        "https://youtu.be/KdzRjvdK67w",
+        "https://youtu.be/u1whG-9BjsQ",
+        "https://www.youtube.com/@goodadsmatter"
+      ]
+    },
+    {
+      "handle": "madhvaniram",
+      "display_name": "Ram Madhvani",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/ram-madhvani-1",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/ram-madhvani-1",
+      "portfolio_urls": [
+        "http://Websiterammadhvanifilms.com",
+        "http://rammadhvanifilms.com",
+        "https://www.equinoxfilm.net",
+        "https://youtu.be/w9ogzVyTtcw",
+        "https://youtu.be/BnBvlz8EaZ0",
+        "https://youtu.be/QqG1-MTDQM0"
+      ]
+    },
+    {
+      "handle": "vallesraylin",
+      "display_name": "Raylin Valles",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/raylin-valles",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/raylin-valles",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "reemsen",
+      "display_name": "Reema Maya",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/reema-sengupta",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/reema-sengupta",
+      "portfolio_urls": [
+        "https://vimeo.com/catnipculture/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "_riasingh_",
+      "display_name": "Ria Singh",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/ria-singh-1",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/ria-singh-1",
+      "portfolio_urls": [
+        "https://vimeo.com/riasingh/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "roopalisinghal",
+      "display_name": "Roopali Singhal",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/roopali-singhal",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/roopali-singhal",
+      "portfolio_urls": [
+        "https://vimeo.com/roopalisinghal?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnLq2nr1TqtU5MbnkrZ3UMb-n6zuWrv1kVEVe9rkyTY3x4wOTBBNHQjVHIW5s_aem_ZMC8GzziAxER0QZvsSbVVQ",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "ryanmendonca",
+      "display_name": "Ryan Mendonca",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/ryan-mendonca",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/ryan-mendonca",
+      "portfolio_urls": [
+        "https://www.youtube.com/@BANGBANGMediaCorp",
+        "http://bangbang.tv",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "siachenn",
+      "display_name": "Sachin Kotre",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/sachin-kotre",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/sachin-kotre",
+      "portfolio_urls": [
+        "https://vimeopro.com/user4900528/sachin-kotre",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "santha_dop",
+      "display_name": "Santhana Krishnan",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/santhana-krishnan",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/santhana-krishnan",
+      "portfolio_urls": [
+        "https://www.youtube.com/playlist?list=PLXomysqdIs1kymLY0WqnclQCZlKZV98Iv",
+        "https://santhadop.in",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "satchith_paulose",
+      "display_name": "Satchith Paulose",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/satchith-paulose",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/satchith-paulose",
+      "portfolio_urls": [
+        "http://Websitesatchithpaulose.com",
+        "http://satchithpaulose.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "shakunbatra",
+      "display_name": "Shakun Batra",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/shakun-batra-1",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/shakun-batra-1",
+      "portfolio_urls": [
+        "https://youtu.be/hjk-32pbHm0?si=wx8H37ti9ocqek9n",
+        "https://www.youtube.com/@jouskafilms634",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "sharatk89",
+      "display_name": "Sharat Kumar",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/sharat-kumar",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/sharat-kumar",
+      "portfolio_urls": [
+        "http://www.crazyfewfilms.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "shirshagt",
+      "display_name": "Shirsha Guha Thakurta",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/shirsha-guha-thakurta",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/shirsha-guha-thakurta",
+      "portfolio_urls": [
+        "https://www.youtube.com/playlist?list=PLV7zpymW582OGYiTLvGItucmIROutYvNu",
+        "https://oinkfilms.com/shirsha/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "shivendukudalkar",
+      "display_name": "Shivendu Kudalkar",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/shivendu-kudalkar",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/shivendu-kudalkar",
+      "portfolio_urls": [
+        "http://Super.money",
+        "https://vimeo.com/shivendukudalkar",
+        "http://shevindukudalkar.com",
+        "https://www.shivendukudalkar.com/?fbclid=PAZXh0bgNhZW0CMTEAAacsQjnf_Wlb84hh5nr5XVVq3FVb7RIPbc3yg1FHb6feg_S4-9YA26C-Vo2FlQ_aem_uz5O9jK_ACXyKO3GIuOmdQ",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/"
+      ]
+    },
+    {
+      "handle": "siddharthdiwan",
+      "display_name": "Siddharth Diwan",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/siddharth-diwan",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/siddharth-diwan",
+      "portfolio_urls": [
+        "https://vimeo.com/user8918794",
+        "https://www.siddharthdiwan.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "dop_reddy",
+      "display_name": "G Srinivas Reddy",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/srinivas-reddy",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/srinivas-reddy",
+      "portfolio_urls": [
+        "http://gsrinivasreddy.com/All",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "s_____u_ki",
+      "display_name": "Sukriti Tyagi",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/sukriti-tyagi",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/sukriti-tyagi",
+      "portfolio_urls": [
+        "https://vimeo.com/showcase/11428819",
+        "https://youtube.com/playlist?list=PLqR7wvJ93CMGY4nyOGor3syh8YwJ2Hilz&si=zVLLY2al6dE33n7P",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "suraj.wanvari",
+      "display_name": "Suraj Wanvari",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/suraj-wanvari",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/suraj-wanvari",
+      "portfolio_urls": [
+        "https://vimeo.com/happymonk?fbclid=PAZXh0bgNhZW0CMTEAAacHRgn5qR6WGjpDUcOk_hSJleSDD2bIHR0QTfHyNG-wSIjchrve5TFR1EjSCw_aem_NJu5xPY7OBCx1gohFutrzw",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "swapsagram",
+      "display_name": "Swapnil S. Sonawane",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/swapnil-s-sonawane",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/swapnil-s-sonawane",
+      "portfolio_urls": [
+        "https://vimeo.com/swapsvideos",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "sylvesterfonseca",
+      "display_name": "Sylvester Fonseca",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/sylvester-fonseca",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/sylvester-fonseca",
+      "portfolio_urls": [
+        "http://sylvesterfonseca.com",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "tapanbasu",
+      "display_name": "Tapan Basu",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/tapan-tushar-basu",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/tapan-tushar-basu",
+      "portfolio_urls": [
+        "https://youtube.com/playlist?list=PLV7zpymW582NK6rAbhlcN_Ici7ALPLaft&si=W5z_7S7Vq67RJASF",
+        "http://www.tapanbasu.com/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "nonamunious",
+      "display_name": "Tassaduq Hussain",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/tassaduq-hussain-baba",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/tassaduq-hussain-baba",
+      "portfolio_urls": [
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "uzer.h.khan",
+      "display_name": "Uzer Khan",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/uzer-khan",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/uzer-khan",
+      "portfolio_urls": [
+        "https://30sof.in",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "varun.sud",
+      "display_name": "Varun Sud",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/varun-sud",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/varun-sud",
+      "portfolio_urls": [
+        "https://www.youtube.com/playlist?list=PLRi0pwS35OLPcOZgknAuwukX3F7IKs_s9",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "vasanbala",
+      "display_name": "Vasan Bala",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vasan-bala",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vasan-bala",
+      "portfolio_urls": [
+        "https://www.youtube.com/playlist?list=PLk2n-T-gbBi7pluLdSH82lxviaUR-Ki3B",
+        "https://www.youtube.com/watch?v=b_dvsXY51DA",
+        "https://youtu.be/USdxjsJgAMI",
+        "https://youtu.be/yErgcDov_tk",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/"
+      ]
+    },
+    {
+      "handle": "hungry.films",
+      "display_name": "Vijay Sawant",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vijay-sawant",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vijay-sawant",
+      "portfolio_urls": [
+        "https://www.youtube.com/playlist?list=PL7CTe-fJgwzNcnVLg3areyRFK6ArakeZP",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "_vikasvasudevan_",
+      "display_name": "Vikas Vasudevan",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vikas-vasudevan",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vikas-vasudevan",
+      "portfolio_urls": [
+        "https://vimeo.com/user85395974",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "vik_now",
+      "display_name": "Vikash Nowlakha",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vikash-nowlakha",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vikash-nowlakha",
+      "portfolio_urls": [
+        "http://www.vikash.com",
+        "https://www.youtube.com/watch?v=eS7VlHcZ5eI",
+        "https://www.youtube.com/watch?v=bHXXKh_wEGU&t=42s",
+        "https://www.youtube.com/watch?v=w9ogzVyTtcw",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/"
+      ]
+    },
+    {
+      "handle": "vinod_ravie",
+      "display_name": "Vinod Ravi",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vinod-ravi",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vinod-ravi",
+      "portfolio_urls": [
+        "https://vimeo.com/veerave?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnP9jDF1CSIQiV2M7CV1ANoOu9oV6kg-kI4QWhkLFv2A70UT-FyJxfcXHdRaM_aem_XokripIm4JP7q4m0y3bv8Q",
+        "https://www.vinodravi.com/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "vishalvittydp",
+      "display_name": "Vishal Vittal",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vishal-vittal",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vishal-vittal",
+      "portfolio_urls": [
+        "https://vimeo.com/vishalvittal/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "vishweshk",
+      "display_name": "Vishwesh Krishnamoorthy",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/vishwesh-krishnamoorthy",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/vishwesh-krishnamoorthy",
+      "portfolio_urls": [
+        "https://corcoisefilms.com/home/directors/vishwesh-krishnamoorthy/showreel/",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    },
+    {
+      "handle": "brown__bread__",
+      "display_name": "Yash Khanna",
+      "india_evidence_url": "https://www.goodadsmatter.com/post/yash-khanna",
+      "professional_evidence_url": "https://www.goodadsmatter.com/post/yash-khanna",
+      "portfolio_urls": [
+        "https://vimeo.com/yashkhannadop",
+        "https://www.youtube.com/@goodadsmatter",
+        "https://in.pinterest.com/Goodadsmatter/",
+        "https://vimeo.com/user197922966/collections"
+      ]
+    }
+  ],
+  "notable_limits": [
+    "No current live follower checks except Tuhin header viewed separately and root owns its qualification.",
+    "Source biographies may link production-company accounts; pending person-led checks are explicit.",
+    "Exact linked targets supersede conflicting biography prose; preserve old review IDs as aliases at merge.",
+    "India evidence is based on explicitly stated Indian city, never a name or language guess."
+  ]
+}

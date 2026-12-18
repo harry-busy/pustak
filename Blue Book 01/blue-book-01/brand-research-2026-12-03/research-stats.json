@@ -1,0 +1,14 @@
+{
+  "brand_claims": 276,
+  "source_records": 163,
+  "distinct_source_urls": 162,
+  "coverage_rows": 72,
+  "financial_rows": 149,
+  "brand_counts": {
+    "smythson": 75,
+    "aspinal": 81,
+    "midori": 29,
+    "nina-campbell": 48,
+    "papier": 43
+  }
+}

@@ -1,0 +1,1249 @@
+{
+  "as_of": "2026-12-03",
+  "researcher": "/root/blue_competitors_expanded",
+  "mode": "business",
+  "brands": [
+    {
+      "id": "nuuna-brandbook",
+      "brand": "nuuna / brandbook",
+      "role": "One operator: consumer brand and B2B channel; retailer rows are resale offers, not manufacturers",
+      "products": [
+        {
+          "name": "nuuna NOT WHITE L Light Blue SKU55959",
+          "price": 39.5,
+          "currency": "EUR",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "nuuna Germany;19%VAT included",
+          "availability": "Add-to-cart plus country-unavailability warning; India eligibility untested",
+          "dimensions": "165×220mm;16mm thick",
+          "pages": 144,
+          "gsm": 120,
+          "binding": "thread stitching, seller lay-flat claim",
+          "cover": "smooth recycled-leather flexcover",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "white gel pen; make/tip unverified",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "elastic Anti-Handbag strap",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "accordion pocket sold separately; not automatically included"
+          ],
+          "source_urls": [
+            "https://nuuna.com/notebook-not-white-l-light-blue"
+          ],
+          "notes": "No rigid gift box, sticker, letter or leaf established; source says not vegan."
+        },
+        {
+          "name": "brandbook Not White L Blue A5-0088 corporate configuration",
+          "price": null,
+          "currency": "EUR",
+          "price_basis": "Current retrieved configurator exposes00 placeholder, not a usable unit price. Archive had€17.50/€15.50 snapshots; not a live quote or factoryCOGS.",
+          "storefront": "brandbook B2B exVAT; tooling/freight additional",
+          "availability": "Quote/configurator50–500copies; production8–10workingdays after approval",
+          "dimensions": "165×220mm",
+          "pages": 176,
+          "gsm": 100,
+          "binding": "thread stitching",
+          "cover": "blue recycled bonded-leather flexcover;200gsm ends",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "white gel pen",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "Anti-Handbag strap",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "screenprinting",
+            "name debossing",
+            "paper pocket",
+            "belly band"
+          ],
+          "source_urls": [
+            "https://brandbook.de/en/modular-notebooks/not-white-l-blue"
+          ],
+          "historical_price": "22Nov2026 archive from€15.50; October example€17.50; current firm quote unknown."
+        },
+        {
+          "name": "MATERIAL26 resale: nuuna blue",
+          "price": 39.95,
+          "currency": "EUR",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "MATERIAL26 Germany",
+          "availability": "Contradictory notify/cart/2-left states; not checkout-confirmed",
+          "dimensions": "165×220mm",
+          "pages": 144,
+          "gsm": 120,
+          "binding": "thread stitched",
+          "cover": "recycled-leather flexcover",
+          "box_contents": [
+            {
+              "item": "nuuna notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "white gel pen",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "strap",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.material26.com/products/notebook-not-white-l-light-blue"
+          ],
+          "notes": "Blue listing incorrectly says red paper; use nuuna exactSKU for colour."
+        },
+        {
+          "name": "Manufactum resale: nuuna Not White blue",
+          "price": 39.9,
+          "currency": "EUR",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "Manufactum international English; VAT included",
+          "availability": "Seller says in stock;6–7day guidance, notIndiaquote",
+          "dimensions": "165×220×16mm",
+          "pages": 144,
+          "gsm": 120,
+          "binding": "thread stitched",
+          "cover": "leather fibre fabric",
+          "box_contents": [
+            {
+              "item": "nuuna notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "white gel pen",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "elastic strap",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.manufactum.com/notebook-white-a201085/"
+          ],
+          "notes": "Headline176pages conflicts with blue-detail144; preserve conflict. Retailer says Munken paper."
+        }
+      ],
+      "finance": {
+        "entity": "Next design+produktion GmbH; AG Frankfurt HRB85343",
+        "period": null,
+        "scope": "company_only",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "Legal identity confirmed. Primary registry accounts not retrieved. Main numeric fields intentionally unknown; secondary reported balance extracts are in notes, with conflict. No notebook unit costs, sales, GP or margin established.",
+        "source_urls": [
+          "https://nuuna.com/en/imprint",
+          "https://www.validatis.de/unternehmen/next-design-produktion-gmbh-f37594cd-6f44-4ad1-94c8-d6231834aaa6/",
+          "https://fusionbase.com/en/data/organization/09c64d3035484ede821024e541450050/next-design%2Bproduktion-gmbh"
+        ]
+      },
+      "reviews_social": "Two Reddit threads show exact-blue discovery and objections about similar strap/shape and white-ink usability. These do not prove common supply or IP infringement. Native feeds not audited.",
+      "unknowns": [
+        "current primary-filed finances",
+        "factorySKUcost",
+        "whole-company or notebook GP/net margins",
+        "exact gift carton",
+        "India checkout"
+      ],
+      "source_urls": [
+        "https://nuuna.com/notebook-not-white-l-light-blue",
+        "https://brandbook.de/en/modular-notebooks/not-white-l-blue",
+        "https://nuuna.com/en/imprint",
+        "https://www.material26.com/products/notebook-not-white-l-light-blue",
+        "https://www.manufactum.com/notebook-white-a201085/",
+        "https://www.reddit.com/r/notebooks/comments/1qf3saq/help_me_find_this_notebook/",
+        "https://www.reddit.com/r/notebooks/comments/1st3o7u/i_designed_a_11_notebook_with_blue_paper_instead/"
+      ]
+    },
+    {
+      "id": "notedfy",
+      "brand": "Notedfy",
+      "role": "Direct blue-page and Sakura/gifting competitor",
+      "products": [
+        {
+          "name": "Think in Blue December preorder",
+          "price": 28,
+          "currency": "GBP",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "UK; tax included",
+          "availability": "December preorder; dispatch from15December2026; purchase order sequence",
+          "dimensions": "170×225×18mm",
+          "pages": 130,
+          "gsm": 140,
+          "binding": "sewn/lay-flat claim in archive; currentpage not independently specifying all construction",
+          "cover": "faux leather, no animal products",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "Sakura white gel pen; current tip not specified",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "bookmark",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "thank-you card",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "gift-ready recyclable wrapping",
+              "quantity": 1,
+              "inclusion_status": "presentation_seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "3×Sakura pens historically sold separately; not part of single notebook"
+          ],
+          "source_urls": [
+            "https://notedfy.com/products/notedfy-think-blue-v1"
+          ],
+          "notes": "Treeapp pledge is not a physical inclusion or independently verified planting result. No frame/stickers/leaf established."
+        }
+      ],
+      "finance": {
+        "entity": "NOTEDFY LTD,17110688",
+        "period": null,
+        "scope": "company_only",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "Official registry: incorporated23Mar2026; first accounts31Mar2027 due23Dec2027. No filed income statement yet; no public sales,COGS,opex,profit,margin or valuation established.",
+        "source_urls": [
+          "https://notedfy.com/policies/legal-notice",
+          "https://find-and-update.company-information.service.gov.uk/company/17110688"
+        ]
+      },
+      "reviews_social": "Trustpilot opened capture4.7/31reviews; visible customer reports praise feel/colour/service, and one reports an order problem remedied. Small selected platform sample, not an audited quality rate. NativeX/IG/video unavailable; no current follower claims.",
+      "unknowns": [
+        "SKUCOGS/CAC/netmargin",
+        "current pen tip",
+        "India landed total",
+        "factory identity"
+      ],
+      "source_urls": [
+        "https://notedfy.com/products/notedfy-think-blue-v1",
+        "https://notedfy.com/policies/legal-notice",
+        "https://find-and-update.company-information.service.gov.uk/company/17110688",
+        "https://uk.trustpilot.com/review/notedfy.com"
+      ]
+    },
+    {
+      "id": "txtra",
+      "brand": "TXTRA",
+      "role": "Direct blueprint-blue notebook competitor",
+      "products": [
+        {
+          "name": "Blueprint Notebook faint5mm dot grid",
+          "price": 24.99,
+          "currency": "GBP",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "UK",
+          "availability": "Current opened page says in stock/nextworkingday dispatch; older search snapshot saysbatch1soldout",
+          "dimensions": "148×210mm",
+          "pages": 144,
+          "gsm": 120,
+          "binding": "thread-bound; seller180°lay-flat",
+          "cover": "softPU",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "Uni-ball Signo white gel pen",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://txtra.co.uk/"
+          ],
+          "notes": "Important refresh: DOT GRID not plain. RoyalMail tracking. UK£2.99;US£25;Canada/EU£20;Australia£19; Indiaexcluded from published footprint. No other loose extras established."
+        }
+      ],
+      "finance": {
+        "entity": "Trading name TXTRA; Scotland per site; registered company number not established",
+        "period": null,
+        "scope": "operator_unresolved",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No attributable public income statement, per-SKU cost, operating expenses, profit, margin, cash, equity or valuation established in this public sample.",
+        "source_urls": [
+          "https://txtra.co.uk/"
+        ]
+      },
+      "reviews_social": "Official site links Instagram. FocusedReddit queries produced no usable brand-specific sample. Waitlist8,000+ is seller list claim, not customer/sales count; nativecomments/video not inspected.",
+      "unknowns": [
+        "operator registration",
+        "factorycost and profit",
+        "giftcarton and inserts"
+      ],
+      "source_urls": [
+        "https://txtra.co.uk/"
+      ]
+    },
+    {
+      "id": "bocetta",
+      "brand": "Bocetta Blu",
+      "role": "Mexico-designed blue-page system",
+      "products": [
+        {
+          "name": "Bocetta coloured-paper notebook Blu",
+          "price": 32.99,
+          "currency": "USD",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "US English storefront",
+          "availability": "Add-to-cart visible; no transaction tested",
+          "dimensions": "176×245mm;80sheets=160pages",
+          "pages": 160,
+          "gsm": 120,
+          "binding": "sewn",
+          "cover": "PUfauxleather",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "white gel pen0.8mm; make unverified",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "matching ribbon marker",
+              "quantity": 1,
+              "inclusion_status": "integrated_feature"
+            }
+          ],
+          "optional_extras": [
+            "additional0.8mm pen$8.99 separate",
+            "multibuy2/3/4+5/7/10%off"
+          ],
+          "source_urls": [
+            "https://bocetta.store/en-us/products/bocetta?variant=67670577774746"
+          ],
+          "notes": "No additionalframe/stickers/letter established; Mexico commercial contact identifies CasaMontaño brand relationship, not complete legal/cap table."
+        }
+      ],
+      "finance": {
+        "entity": "Bocetta / Casa Montaño relationship stated; exact reporting legal entity not established",
+        "period": null,
+        "scope": "operator_unresolved",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No attributable public income statement, per-SKU cost, operating expenses, profit, margin, cash, equity or valuation established in this public sample.",
+        "source_urls": [
+          "https://bocetta.store/policies/contact-information"
+        ]
+      },
+      "reviews_social": "OfficialInstagram@bocetta.store linked. Product visual descriptions and in-box specification inspected; native video/reviews not authenticated. Colour-psychology marketing is seller positioning, not proven cognitive benefit.",
+      "unknowns": [
+        "legal reporting entity",
+        "factorycountry",
+        "SKUcost",
+        "financial results"
+      ],
+      "source_urls": [
+        "https://bocetta.store/en-us/products/bocetta?variant=67670577774746",
+        "https://bocetta.store/policies/contact-information"
+      ]
+    },
+    {
+      "id": "wicked",
+      "brand": "Wicked India",
+      "role": "Direct low-price India-facing blue-page offer; current access limited",
+      "products": [
+        {
+          "name": "Wicked Notebook",
+          "price": 569,
+          "currency": "INR",
+          "price_basis": "₹569sale/₹800regular observed22Nov2026; NOT independently refreshed3Dec",
+          "storefront": "India-facing historical22Nov2026observation",
+          "availability": "Current3Decfetch andIGopen failed; historical archive/screenshot only",
+          "dimensions": null,
+          "pages": 150,
+          "gsm": 120,
+          "binding": "not established",
+          "cover": "not established",
+          "box_contents": [
+            {
+              "item": "blue notebook",
+              "quantity": 1,
+              "inclusion_status": "historical_seller_claim2026-11-22"
+            },
+            {
+              "item": "Uni-ballSigno white pen",
+              "quantity": 1,
+              "inclusion_status": "historical_seller_claim2026-11-22"
+            }
+          ],
+          "optional_extras": [
+            "two pencils optional variant; historical source"
+          ],
+          "source_urls": [
+            "https://wicked.co.in/products/wicked-notebook"
+          ],
+          "regular_price": 800,
+          "notes": "Seller describedItalianpaper; that doesnot prove assemblyorigin. Frame/stickers/letter/boxnotverified."
+        }
+      ],
+      "finance": {
+        "entity": "Wicked trading store; legal entity not established",
+        "period": null,
+        "scope": "operator_unresolved",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No attributable public income statement, per-SKU cost, operating expenses, profit, margin, cash, equity or valuation established in this public sample.",
+        "source_urls": [
+          "https://wicked.co.in/products/wicked-notebook"
+        ]
+      },
+      "reviews_social": "Prior archive retains9posts/103followers snapshot, not a currentcount. CurrentnativeIG and productfetch inaccessible; do not imply saleconversion or ongoingstock.",
+      "unknowns": [
+        "currentprice/stock",
+        "legalentity",
+        "factorycost",
+        "allfinancialmetrics",
+        "actualbox"
+      ],
+      "source_urls": [
+        "https://wicked.co.in/products/wicked-notebook",
+        "https://www.instagram.com/blue_wicked_/"
+      ]
+    },
+    {
+      "id": "nilafy",
+      "brand": "Nilafy",
+      "role": "India-positioned direct blue-page preorder; locale pricing needs confirmation",
+      "products": [
+        {
+          "name": "Nilafy Blue Notebook single",
+          "price": 41,
+          "currency": "$ (ISO currency unverified)",
+          "price_basis": "Displayed$41single,shippingincludedclaimed; directpage failed,indexedprimaryfulltext inspected",
+          "storefront": "Primary indexed page in displayedUSDlocale; noINRcheckout verified",
+          "availability": "Preorder; sellerpromisesbeforeNewYear, notdeliveryverified",
+          "dimensions": "A5,148×210mm",
+          "pages": 144,
+          "gsm": 120,
+          "binding": "not established",
+          "cover": "fauxleather sellerclaim",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "SakuraGellyRollWhite;tipnot specified",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "bookmark/card",
+              "quantity": null,
+              "inclusion_status": "promised inFAQ; exactloosebookmarkvsribbon wording varies"
+            },
+            {
+              "item": "gift-readywrapping",
+              "quantity": 1,
+              "inclusion_status": "presentation_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://nilafy.com/"
+          ],
+          "notes": "BroadFAQ saysbookmark+thankyou; dedicatedinbox list namesonlynotebook+pen. Ribbon and elasticpenholder also described. Treepledgeisnotphysicalextra."
+        },
+        {
+          "name": "Nilafy Blue Notebook packof3",
+          "price": 96,
+          "currency": "$ (ISO currency unverified)",
+          "price_basis": "$96perthree-pack,notperbook; tax/dutiesnottransactionverified",
+          "storefront": "PrimaryindexedUSDlocale",
+          "availability": "Preorder",
+          "dimensions": "A5each",
+          "pages": 144,
+          "gsm": 120,
+          "binding": "not established",
+          "cover": "fauxleather",
+          "box_contents": [
+            {
+              "item": "notebooks",
+              "quantity": 3,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "SakuraWhitepens",
+              "quantity": 3,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://nilafy.com/"
+          ],
+          "notes": "Exactly3books3pens explicit; extra card/wrap quantities not specified."
+        }
+      ],
+      "finance": {
+        "entity": "Nilafy trading name; legal entity not established",
+        "period": null,
+        "scope": "operator_unresolved",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No attributable public income statement, per-SKU cost, operating expenses, profit, margin, cash, equity or valuation established in this public sample.",
+        "source_urls": [
+          "https://nilafy.com/"
+        ]
+      },
+      "reviews_social": "SiteTrustpilot4.9claim not independently tied to a verified profile. Do not adoptasplatformscore. DirectnativeIGX/video notinspected.",
+      "unknowns": [
+        "INRprice",
+        "pen tip",
+        "legalentity",
+        "financials",
+        "dispatchcommitmentandbulkcapacity"
+      ],
+      "source_urls": [
+        "https://nilafy.com/",
+        "https://nilafy.com/refund_returns/"
+      ]
+    },
+    {
+      "id": "draafter",
+      "brand": "Draafter",
+      "role": "Additional directblue competitor; indexed evidence only",
+      "products": [
+        {
+          "name": "Blueprint Notebook core bundle",
+          "price": null,
+          "currency": null,
+          "price_basis": "Current reliable price unavailable; do not substitute add-on or multi-pack price",
+          "storefront": "Storemarket andcurrency unverified",
+          "availability": "Directfetchfailed; indexedpagecrawledlastmonth",
+          "dimensions": "A5generic;exactmmunknown",
+          "pages": "A5core;countnotreverified",
+          "gsm": 120,
+          "binding": "lay-flat claim;structureunverified",
+          "cover": "softveganleather perarchive",
+          "box_contents": [
+            {
+              "item": "A5notebook",
+              "quantity": 1,
+              "inclusion_status": "indexed_seller_claim"
+            },
+            {
+              "item": "white highcontrast gelpen0.7mm;makeunknown",
+              "quantity": 1,
+              "inclusion_status": "indexed_seller_claim"
+            },
+            {
+              "item": "technicalusageguide",
+              "quantity": 1,
+              "inclusion_status": "indexed_seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "separately indexed add-on shows1notebook5pens, not standardonepenbundle"
+          ],
+          "source_urls": [
+            "https://draafter.com/"
+          ],
+          "notes": "Zero-bleed,focus/fatigue claims untested. No box/sticker/leaf established."
+        }
+      ],
+      "finance": {
+        "entity": "Draafter trading name; legal entity not established",
+        "period": null,
+        "scope": "operator_unresolved",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No attributable public income statement, per-SKU cost, operating expenses, profit, margin, cash, equity or valuation established in this public sample.",
+        "source_urls": [
+          "https://draafter.com/"
+        ]
+      },
+      "reviews_social": "No usable independentbrand-specific review/X sample established. Indexedcontentisnotnativevideoinspection.",
+      "unknowns": [
+        "currentpriceandstock",
+        "pagecount",
+        "operator",
+        "allfinancialmetrics",
+        "physicalguideformat"
+      ],
+      "source_urls": [
+        "https://draafter.com/",
+        "https://draafter.com/products/premium-white-pen"
+      ]
+    },
+    {
+      "id": "chalkline",
+      "brand": "Chalkline Studio",
+      "role": "Directcoloured-page notebookandSakura competitor",
+      "products": [
+        {
+          "name": "The Chalkline Notebook blue",
+          "price": 34.99,
+          "currency": "USD",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "DisplayedUSstorefront",
+          "availability": "Addtocartvisible; stockand10,000+soldclaimnotindependentlyverified",
+          "dimensions": "not established",
+          "pages": 200,
+          "gsm": 120,
+          "binding": "not established",
+          "cover": "soft-touchhardcover",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "SakuraGellyRollwhiteinkpen;tipunknown",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "matchingribbon",
+              "quantity": 1,
+              "inclusion_status": "integrated_feature"
+            },
+            {
+              "item": "elasticclosure",
+              "quantity": 1,
+              "inclusion_status": "integrated_feature"
+            }
+          ],
+          "optional_extras": [
+            "ShippingProtection$4.95shownasadd-on;notstandarditem"
+          ],
+          "source_urls": [
+            "https://chalklinestudio.store/products/the-chalkline-notebook-backup?variant=68150093971544"
+          ],
+          "regular_price": 52,
+          "notes": "Processing1–3businessdays+transit5–10. Noextra leaf/frame/stickers/letter disclosed."
+        }
+      ],
+      "finance": {
+        "entity": "Chalkline Studio trading name; legal entity not established",
+        "period": null,
+        "scope": "operator_unresolved",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No attributable public income statement, per-SKU cost, operating expenses, profit, margin, cash, equity or valuation established in this public sample.",
+        "source_urls": [
+          "https://chalklinestudio.store/products/the-chalkline-notebook-backup?variant=68150093971544"
+        ]
+      },
+      "reviews_social": "Onsite4.9/289and10,000+soldare seller claims, not audited sales or authenticated externalreviewscore. NativeIGX/independentReddit sample notestablished.",
+      "unknowns": [
+        "binding",
+        "exactdimensions",
+        "factorycost",
+        "financialsandvaluation"
+      ],
+      "source_urls": [
+        "https://chalklinestudio.store/products/the-chalkline-notebook-backup?variant=68150093971544"
+      ]
+    },
+    {
+      "id": "eight",
+      "brand": "EIGHT Clothing",
+      "role": "Apparel/lifestyle retailer withblueNOTWHITEedition; manufacturerrelationshipunverified",
+      "products": [
+        {
+          "name": "NOT WHITE VOL1 single",
+          "price": 39.95,
+          "currency": "EUR",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "Germany",
+          "availability": "Seller1leftstockmessage;unverifiedcheckout",
+          "dimensions": "165×220mm;200gsmendpapers",
+          "pages": 176,
+          "gsm": 100,
+          "binding": "thread-bound",
+          "cover": "recycledleatherfibreflexcover",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "whitegelpen;makeunknown",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "Anti-Handbagstrap",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "2pack€71.91total;3pack€101.88total"
+          ],
+          "source_urls": [
+            "https://eightclothing.de/pages/notebook"
+          ],
+          "regular_price": 44.95,
+          "notes": "DHL€3.99advertised. Repeatednuunastyleparameters do not provesamefactory/authorization. No rigidgiftbox orlooseextrasdisclosed."
+        }
+      ],
+      "finance": {
+        "entity": "Eight Clothing, owner Bekir Nusret Özkesemen; German imprint address Aachen",
+        "period": null,
+        "scope": "trading_business",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "Seller names an individual owner, VATID and address; no attributable public accounts or audited notebooksegmenteconomics established.",
+        "source_urls": [
+          "https://eightclothing.de/pages/impressum"
+        ]
+      },
+      "reviews_social": "Lifestylebrandpositioning andemaildrops observed; no defensible nativeX/IGreview sample.",
+      "unknowns": [
+        "notebookmanufacturerrelationship",
+        "factoryCOGS",
+        "profitmargin"
+      ],
+      "source_urls": [
+        "https://eightclothing.de/pages/notebook",
+        "https://eightclothing.de/pages/impressum"
+      ]
+    },
+    {
+      "id": "ventra",
+      "brand": "Ventra Finds BlueNote",
+      "role": "Advertorialoffer; subscriptiontermsrequirecare",
+      "products": [
+        {
+          "name": "BlueNote Idea Kit",
+          "price": 39.99,
+          "currency": "$ (ISO currency unverified)",
+          "price_basis": "CTA$39.99;componentprice$39.90vs$59.99; conflictingheadline/componentprices retained. Not paid.",
+          "storefront": "Displayed$offer; underlyingcurrencyISO notexplicitlyverified",
+          "availability": "Offerbuttonandscarcitycountervisible;inventorynotverified",
+          "dimensions": "not established",
+          "pages": 130,
+          "gsm": 140,
+          "binding": "sewnlay-flat claim",
+          "cover": "not established",
+          "box_contents": [
+            {
+              "item": "notebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "whitegelpen;makeunknown",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "BluePageMethod30dayguide",
+              "quantity": 1,
+              "inclusion_status": "digital_email"
+            },
+            {
+              "item": "printabletemplatepack",
+              "quantity": 1,
+              "inclusion_status": "digital_download"
+            }
+          ],
+          "optional_extras": [
+            "VentraFamilytrial5days then$39.90/month appearsinorderflow; optionality/defaultnotconfirmed"
+          ],
+          "source_urls": [
+            "https://ventrafinds.co/blogs/news/bluenotebook-a"
+          ],
+          "notes": "Do not treat claimed$119.98valueasmarketvalue. Totebagimage explicitlynotincluded. Homepagecommentwidgetsnotauthenticatedsocialreviews."
+        }
+      ],
+      "finance": {
+        "entity": "Ventra™ trading operator perterms; registeredentitynotestablished",
+        "period": null,
+        "scope": "operator_unresolved",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No attributable public income statement, per-SKU cost, operating expenses, profit, margin, cash, equity or valuation established in this public sample.",
+        "source_urls": [
+          "https://ventrafinds.co/policies/terms-of-service"
+        ]
+      },
+      "reviews_social": "Seller-hostedadvertorialandcommentwidget—not verifiedFacebook/Reddit/IGdiscourse. No independentSKUreviewcorpus established.",
+      "unknowns": [
+        "recurringmembershipselection/default",
+        "finalcheckouttotal",
+        "legalentity",
+        "factorycostandprofit"
+      ],
+      "source_urls": [
+        "https://ventrafinds.co/blogs/news/bluenotebook-a",
+        "https://ventrafinds.co/policies/terms-of-service"
+      ]
+    },
+    {
+      "id": "ica-retail-reference",
+      "brand": "ICA Boston retail reference",
+      "role": "Museumretailer; blackpaperadjacentoffer; makerunidentified, notanewconfirmednuunamanufacturer",
+      "products": [
+        {
+          "name": "Notebook BlackPaper+WhitePen",
+          "price": 49.95,
+          "currency": "USD",
+          "price_basis": "advertised price observed3Dec2026; no purchase or landed-India conversion",
+          "storefront": "ICA Bostonstore",
+          "availability": "Soldout",
+          "dimensions": "6.5×8.5in",
+          "pages": null,
+          "gsm": null,
+          "binding": "not established",
+          "cover": "bondedleatherflexcover",
+          "box_contents": [
+            {
+              "item": "blacknotebook",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "whitegelpen",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            },
+            {
+              "item": "elasticpen/phonestrap",
+              "quantity": 1,
+              "inclusion_status": "included_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://icastore.org/products/notebook-black-paper-white-pen"
+          ],
+          "notes": "SellerhandmadeGermanyclaim. Makerunnamed; dimensions/strapresemblancecannotestablishnuunaorigin. No otherlooseextras."
+        }
+      ],
+      "finance": {
+        "entity": "Museumretailproduct; notebookmanufacturerunidentified",
+        "period": null,
+        "scope": "retailer_product_not_brand_segment",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "Museum/group finances cannotbeassigned tothisnotebook; retailCOGS/commission/unitprofitnotpubliclyestablished.",
+        "source_urls": [
+          "https://icastore.org/products/notebook-black-paper-white-pen"
+        ]
+      },
+      "reviews_social": "RetailPDPonly; norepresentativepurchaserreviewanalysis.",
+      "unknowns": [
+        "manufacturer",
+        "pages/GSM",
+        "retailunitcostandmargin"
+      ],
+      "source_urls": [
+        "https://icastore.org/products/notebook-black-paper-white-pen"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "BLUE-nuuna",
+      "url": "https://nuuna.com/notebook-not-white-l-light-blue",
+      "title": "nuuna NOT WHITE L Light Blue SKU55959",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-imprint",
+      "url": "https://nuuna.com/en/imprint",
+      "title": "nuuna operator imprint",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-brandbook",
+      "url": "https://brandbook.de/en/modular-notebooks/not-white-l-blue",
+      "title": "brandbook NOT WHITE L Blue A5-0088 B2B",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-notedfy",
+      "url": "https://notedfy.com/products/notedfy-think-blue-v1",
+      "title": "Notedfy Think in Blue December preorder",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-notedlegal",
+      "url": "https://notedfy.com/policies/legal-notice",
+      "title": "Notedfy legal notice",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-notedch",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/17110688",
+      "title": "NOTEDFY LTD17110688 registry",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-notedreviews",
+      "url": "https://uk.trustpilot.com/review/notedfy.com",
+      "title": "Notedfy Trustpilot",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-txtra",
+      "url": "https://txtra.co.uk/",
+      "title": "TXTRA current home/product/policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-bocetta",
+      "url": "https://bocetta.store/en-us/products/bocetta?variant=67670577774746",
+      "title": "Bocetta Blu US storefront product",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-boccontact",
+      "url": "https://bocetta.store/policies/contact-information",
+      "title": "Bocetta commercial contact / Casa Montaño attribution",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-wicked",
+      "url": "https://wicked.co.in/products/wicked-notebook",
+      "title": "Wicked notebook; original22Nov observation retained",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "current_fetch_failed; archived_screenshot_and_dossier2026-11-22"
+    },
+    {
+      "id": "BLUE-wickedig",
+      "url": "https://www.instagram.com/blue_wicked_/",
+      "title": "Wicked Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "access": "native_feed_inaccessible; historical_snapshot_only"
+    },
+    {
+      "id": "BLUE-nilafy",
+      "url": "https://nilafy.com/",
+      "title": "Nilafy current primary indexed page",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "search_index_full_text; direct_open_failed"
+    },
+    {
+      "id": "BLUE-nilafyreturns",
+      "url": "https://nilafy.com/refund_returns/",
+      "title": "Nilafy returns policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-draafter",
+      "url": "https://draafter.com/",
+      "title": "Draafter Blueprint indexed page",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "indexed_text_only; direct_open_failed"
+    },
+    {
+      "id": "BLUE-draaextra",
+      "url": "https://draafter.com/products/premium-white-pen",
+      "title": "Draafter add-on listing indexed text",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "indexed_text_only; direct_open_failed"
+    },
+    {
+      "id": "BLUE-chalk",
+      "url": "https://chalklinestudio.store/products/the-chalkline-notebook-backup?variant=68150093971544",
+      "title": "Chalkline current redirected product",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-eight",
+      "url": "https://eightclothing.de/pages/notebook",
+      "title": "EIGHT NOT WHITE VOL1",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-eightlegal",
+      "url": "https://eightclothing.de/pages/impressum",
+      "title": "EIGHT owner imprint",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-ventra",
+      "url": "https://ventrafinds.co/blogs/news/bluenotebook-a",
+      "title": "Ventra BlueNote advertorial offer",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_offer",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-ventraterms",
+      "url": "https://ventrafinds.co/policies/terms-of-service",
+      "title": "Ventra terms operator",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-material",
+      "url": "https://www.material26.com/products/notebook-not-white-l-light-blue",
+      "title": "Material26 resale of nuuna",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-manufactum",
+      "url": "https://www.manufactum.com/notebook-white-a201085/",
+      "title": "Manufactum resale of nuuna",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-ica",
+      "url": "https://icastore.org/products/notebook-black-paper-white-pen",
+      "title": "ICA Boston black paper notebook/white pen",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-redditfind",
+      "url": "https://www.reddit.com/r/notebooks/comments/1qf3saq/help_me_find_this_notebook/",
+      "title": "Reddit blue-notebook discovery",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-redditproto",
+      "url": "https://www.reddit.com/r/notebooks/comments/1st3o7u/i_designed_a_11_notebook_with_blue_paper_instead/",
+      "title": "Reddit removed prototype discussion and visible replies",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report",
+      "access": "direct_page"
+    },
+    {
+      "id": "BLUE-validatis",
+      "url": "https://www.validatis.de/unternehmen/next-design-produktion-gmbh-f37594cd-6f44-4ad1-94c8-d6231834aaa6/",
+      "title": "Next company reported2024 balance summary",
+      "accessed": "2026-12-03",
+      "evidence_type": "registry_aggregator",
+      "access": "original_registry_not_retrieved; search/open_conflict"
+    },
+    {
+      "id": "BLUE-fusionbase",
+      "url": "https://fusionbase.com/en/data/organization/09c64d3035484ede821024e541450050/next-design%2Bproduktion-gmbh",
+      "title": "Next reported2023 account reproduction",
+      "accessed": "2026-12-03",
+      "evidence_type": "registry_aggregator",
+      "access": "original_registry_not_retrieved"
+    }
+  ],
+  "finance_secondary_notes": [
+    {
+      "entity": "Next design+produktion GmbH HRB85343",
+      "period": "FY2024",
+      "scope": "company_only",
+      "status": "reported_not_primary_verified",
+      "statement": "Validatis opened page reports~€2.4m assets and−€357k equity, while earlier searchresultfor sameURLsaid€0equity. Main numericfinancialfields remainnull; current GP/P&L undisclosed.",
+      "source_urls": [
+        "https://www.validatis.de/unternehmen/next-design-produktion-gmbh-f37594cd-6f44-4ad1-94c8-d6231834aaa6/"
+      ]
+    },
+    {
+      "entity": "Next design+produktion GmbH HRB85343",
+      "period": "FY2023",
+      "scope": "company_only",
+      "status": "reported_not_primary_verified",
+      "statement": "Fusionbase reproduces netprofit€82,199.11/equity€263,399.88; nooriginalregistryverification, notcurrentrevenueormargin.",
+      "source_urls": [
+        "https://fusionbase.com/en/data/organization/09c64d3035484ede821024e541450050/next-design%2Bproduktion-gmbh"
+      ]
+    }
+  ],
+  "limitations": [
+    "No purchase/unboxing, outreach or supplierquotes.",
+    "Boxcontentsareexplicit sellerlistings; integratedribbons/elastic arelabelledseparately.",
+    "Wickedhistorical22Nov2026evidence retained, not mislabelledcurrent.",
+    "Native social and video playback limited; noglobalreview/follower/engagementclaim.",
+    "Maincompanyfinancialnumbers remainunknownwhenpublicprimaryaccountsnotestablished.",
+    "Retailerrowsnotdoublecountedasmanufacturers."
+  ]
+}

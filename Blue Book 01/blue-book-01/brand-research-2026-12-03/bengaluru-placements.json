@@ -1,0 +1,904 @@
+{
+  "checked_at": "2026-12-03",
+  "scope": "20 unique operators, plus 2 stale/watchlist leads; Bengaluru secondary distribution for Pustak",
+  "pustak": {
+    "checkout_assumption": 3000,
+    "full_box_cogs_assumption": 750,
+    "contents": [
+      "cobalt plain rigid sewn hardcover",
+      "genuine Sakura White 08 pen",
+      "framed real dried leaf with writing",
+      "stickers",
+      "letter"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Cinnamon official about",
+      "url": "https://www.cinnamonthestore.in/pages/about-us",
+      "type": "primary",
+      "note": "Current page: curated Indian multi-designer lifestyle assortment.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S02",
+      "title": "Cinnamon official contact",
+      "url": "https://www.cinnamonthestore.in/pages/contact-us",
+      "type": "primary",
+      "note": "24 Gangadhar Chetty Road; business email and telephone.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S03",
+      "title": "Copper + Cloves official contact",
+      "url": "https://www.copperandcloves.com/contact",
+      "type": "primary",
+      "note": "Current cafe locations, partnership and studio contacts.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S04",
+      "title": "No Nasties official careers",
+      "url": "https://www.nonasties.in/pages/careers",
+      "type": "primary",
+      "note": "Retail lead role explicitly inside Copper and Cloves Indiranagar; own brand billing/inventory.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S05",
+      "title": "Champaca shared-space event",
+      "url": "https://champaca.in/blogs/events/secret-santa-social-champaca-x-copper-cloves-x-love-me-twice-x-no-nasties",
+      "type": "primary",
+      "note": "Event announced for 12 December 2026 with books, fashion, thrift and cafe partners. Page weekday/date mismatch: do not rely on weekday.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S06",
+      "title": "Copper + Cloves lifestyle retail listing",
+      "url": "https://mytribe.in/copperandcloves/curated-lifestyle-retail",
+      "type": "third-party promotional listing",
+      "note": "Retail categories; listed indicative prices and impact assertions not used as verified facts.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S07",
+      "title": "Makoba official store locator",
+      "url": "https://makoba.com/pages/our-stores",
+      "type": "primary",
+      "note": "Bangalore contact 9080352314; street address is in image not extracted.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S08",
+      "title": "Makoba 2026 storefront photograph record",
+      "url": "https://commons.wikimedia.org/wiki/File:Makoba_pen_store,_Bengaluru_(2026)_13.jpg",
+      "type": "independent photographic record",
+      "note": "HM Towers, 58 Brigade Road; confirm unit before visit.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S09",
+      "title": "William Penn official contact",
+      "url": "https://www.williampenn.net/contact-us",
+      "type": "primary",
+      "note": "Store addresses and trade enquiry phone.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S10",
+      "title": "William Penn official locator",
+      "url": "https://www.williampenn.net/storelocator",
+      "type": "primary",
+      "note": "Current Bengaluru branches; phone differs from contact page for flagship.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S11",
+      "title": "Atta Galatta official contact",
+      "url": "https://attagalatta.com/contact.php",
+      "type": "primary",
+      "note": "Indiranagar bookstore and community events; contact.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S12",
+      "title": "Atta Galatta official catalogue",
+      "url": "https://attagalatta.com/",
+      "type": "primary",
+      "note": "Third-party books and own publishing catalogue.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S13",
+      "title": "MAP current city art guide",
+      "url": "https://map-india.org/bangalore-city-art-tourist-map/",
+      "type": "primary",
+      "note": "22 Kasturba Road and collection-derived merchandise.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S14",
+      "title": "MAP official gift-shop contact",
+      "url": "https://shop.map-india.org/pages/contact",
+      "type": "primary",
+      "note": "Museum shop customer/bulk contact.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S15",
+      "title": "MAP official shop about",
+      "url": "https://shop.map-india.org/pages/about-us",
+      "type": "primary",
+      "note": "Collection-derived product approach, not an open outside-brand program.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S16",
+      "title": "MAP official homepage",
+      "url": "https://map-india.org/",
+      "type": "primary",
+      "note": "Current December 2026 art festival and exhibitions.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S17",
+      "title": "Sunday Soul Sante official vendor contact",
+      "url": "https://www.sundaysoulsante.com/contact-4",
+      "type": "primary",
+      "note": "Explicit vendor/stall registration contact, office address not event venue.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S18",
+      "title": "Sunday Soul Sante vendor terms",
+      "url": "https://www.sundaysoulsante.com/terms-and-conditions",
+      "type": "primary",
+      "note": "Stall allocation and restrictive cancellation terms; fees not public here.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S19",
+      "title": "Sunday Soul Sante official background",
+      "url": "https://www.sundaysoulsante.com/about-us",
+      "type": "primary",
+      "note": "Artisan/entrepreneur market plus music; organizer attendance claims not used as purchase forecasts.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S20",
+      "title": "IME official LinkedIn",
+      "url": "https://in.linkedin.com/company/indianmusicexperiencemuseum",
+      "type": "primary social page",
+      "note": "Current gift-store mention, musical product theme, campus address and contact.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S21",
+      "title": "IME official 2021 press note",
+      "url": "https://indianmusicexperience.org/wp-content/uploads/2021/08/IME-Press-Note.pdf",
+      "type": "primary historical",
+      "note": "Cafe and gift store; historical corroboration only.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S22",
+      "title": "Champaca official contact",
+      "url": "https://champaca.in/pages/contact-us",
+      "type": "primary",
+      "note": "Two current addresses; no unsolicited self-published books policy; postcode inconsistencies.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S23",
+      "title": "The Kind official contact",
+      "url": "https://thekindindia.com/contact/",
+      "type": "primary",
+      "note": "Three Bengaluru outlets, collaboration email and merchandise link.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S24",
+      "title": "BCC official homepage",
+      "url": "https://www.blrcreativecircus.com/",
+      "type": "primary",
+      "note": "Market/workshop/space hire and performances; no published stationery consignment terms.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S25",
+      "title": "BCC official contact",
+      "url": "https://www.blrcreativecircus.com/contact",
+      "type": "primary",
+      "note": "12/2 Yeshwantpur Industrial Estate; contact email. Public hours conflict with homepage.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S26",
+      "title": "BCC official community link hub",
+      "url": "https://linktr.ee/blrcreativecircus",
+      "type": "primary social link hub",
+      "note": "December workshops and recent festival/carnival links.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S27",
+      "title": "Shoonya official about",
+      "url": "https://shoonyaspace.com/about-us/",
+      "type": "primary",
+      "note": "Multi-arts and somatic practice centre.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S28",
+      "title": "Shoonya official contact",
+      "url": "https://shoonyaspace.com/contact-us/",
+      "type": "primary",
+      "note": "4th floor #37 Lalbagh Road and business contact.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S29",
+      "title": "BIC official homepage",
+      "url": "https://bangaloreinternationalcentre.org/",
+      "type": "primary",
+      "note": "Cultural programme venue address and phone; open stationery stocking not evidenced.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S30",
+      "title": "Purple Turtles official locator",
+      "url": "https://thepurpleturtles.com/pages/find-a-store",
+      "type": "primary",
+      "note": "Design store locations and contact; outside notebook intake unproven.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S31",
+      "title": "Kokaachi stockist list",
+      "url": "https://kokaachi.com/pages/stores",
+      "type": "primary supplier",
+      "note": "Names Goobe’s as stockist; live page with no explicit recent stock-check date.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S32",
+      "title": "Independent Bookshops Association: Goobe’s",
+      "url": "https://www.indiebookshops.in/list-of-bookshops/goobes-book-republic/",
+      "type": "trade association historical",
+      "note": "Dated March 2022 contact; must reconfirm operation and intake.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S33",
+      "title": "ARAKU official Bengaluru page",
+      "url": "https://www.arakucoffee.in/pages/bangalore",
+      "type": "primary",
+      "note": "Bookstore, retail brewing products and café.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S34",
+      "title": "ARAKU official LinkedIn",
+      "url": "https://in.linkedin.com/company/arakucoffeein",
+      "type": "primary social page",
+      "note": "968 12th Main Road, Indiranagar.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S35",
+      "title": "Subko official locations",
+      "url": "https://www.subko.coffee/pages/locations",
+      "type": "primary",
+      "note": "Craftery, Ajji House and Humming Tree current addresses; one operator counted once.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S36",
+      "title": "Subko official contact",
+      "url": "https://www.subko.coffee/pages/contact-us",
+      "type": "primary",
+      "note": "Official contact page: brand@subko.coffee for partnerships/collaborations; gifting@subko.coffee for B2B/gifting/bulk.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S37",
+      "title": "Ragi Kana October 2026 event listing",
+      "url": "https://karmana.in/activities/ragi-ragi-kana-2",
+      "type": "event listing",
+      "note": "18 October 2026 santhe activity; ongoing weekly recurrence not independently promised.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S38",
+      "title": "Ragi Kana craft workshop report",
+      "url": "https://bangalore.explocity.com/events-in-bangalore/discover-the-art-of-handmade-poster-creation-at-ragi-kanas-summer-workshop/",
+      "type": "secondary historical",
+      "note": "School campus/location and craft focus; current stall intake unknown.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S39",
+      "title": "Ink & Oak current directory",
+      "url": "https://zpage.in/businesses/ink-and-oak/",
+      "type": "directory",
+      "note": "HSR address, number and Paper & Pie relationship; directory verification claim not adopted.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S40",
+      "title": "Paper & Pie Ink & Oak opening report",
+      "url": "https://www.restaurantindia.in/news/restaurant-india-news-paper-pie-opens-its-fourth-outlet-in-bengaluru-as-part-of-ink-oak-s",
+      "type": "trade press",
+      "note": "14 October 2025 opening report; current concession/retail terms unknown.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S41",
+      "title": "Uthhan official link hub",
+      "url": "https://linktr.ee/uthhan.gerg",
+      "type": "primary social link hub",
+      "note": "Artisan join route, online store and Bengaluru experience centre.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S42",
+      "title": "Uthhan cafe display video",
+      "url": "https://www.youtube.com/watch?v=EuC_dWSn4JY",
+      "type": "primary promotional video description",
+      "note": "31 July 2026 craft display network; description reviewed, video not watched.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S43",
+      "title": "Lahe Lahe closure and Caravan reporting",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/when-bengaluru-rallied-for-its-beloved-spaces-3992288",
+      "type": "secondary dated",
+      "note": "5 May 2026: old venue closed in 2024; decentralised Caravan remains.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S44",
+      "title": "Kitsch Mandi shopping guide",
+      "url": "https://lbb.in/bangalore/lbb-guide-to-kitsch-mandi/",
+      "type": "secondary undated/historical",
+      "note": "No verified current edition or intake; exclude from pilot.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "S45",
+      "title": "Copper + Cloves separate studio website",
+      "url": "https://www.thestudiobycopperandcloves.in/",
+      "type": "primary-looking separate domain",
+      "note": "Indiranagar studio address conflicts with main cafe site's Domlur studio; verify directly.",
+      "checked_at": "2026-12-03"
+    }
+  ],
+  "venues": [
+    {
+      "id": "copper_cloves",
+      "priority": 1,
+      "name": "Copper + Cloves / shared Indiranagar retail ecosystem",
+      "category": "Cafe + lifestyle retail",
+      "evidence_status": "Curated retail evidence",
+      "address": "549A, 9th A Main Road, Hoysala Nagar, Indiranagar, Bengaluru 560038 (cafe official). Champaca lists 594A, 9th Main: confirm exact entrance/unit.",
+      "public_contact": "hello@copperandcloves.com; +91 8904293030",
+      "evidence": "Outside brands demonstrably operate here: No Nasties official recruitment and Champaca shared-space event corroborate retail/collaboration. They may have separate POS/concession contracts.",
+      "fit_inference": "A tactile journaling/gifting kit could complement considered gifts and books. ₹3,000 willingness to pay remains untested.",
+      "qualification_question": "Who chooses new gift/stationery brands, which entity invoices them, and is a five-kit trial available on consignment or wholesale?",
+      "risks": "Do not assume one checkout or cafe-owned inventory. Shared-space address discrepancy; studio address also conflicts. Keep drinks away from demo.",
+      "next_step": "Conditional retail pilot",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S45"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "cinnamon",
+      "priority": 2,
+      "name": "Cinnamon",
+      "category": "Multi-designer Indian design store",
+      "evidence_status": "Curated retail evidence",
+      "address": "24 Gangadhar Chetty Road, opposite RBANM’s Ground, Bengaluru 560042",
+      "public_contact": "cinnamon2013blr@gmail.com; +91 9972813015; 080 48507680",
+      "evidence": "Official about page explicitly describes selected designer brands and Indian design assortment. No public consignment terms found.",
+      "fit_inference": "Strongest design-led fit for the framed leaf and minimal cobalt object; needs production finish equal to surrounding gifts.",
+      "qualification_question": "Does the stationery/gift buyer accept new independent Indian brands, and what are opening order, margin and return terms?",
+      "risks": "Buyer curation may demand exclusivity or wholesale margin; premium surroundings do not establish sales.",
+      "next_step": "Retail pilot candidate",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "makoba",
+      "priority": 3,
+      "name": "Makoba Bengaluru",
+      "category": "Premium writing retailer",
+      "evidence_status": "Curated retail evidence",
+      "address": "HM Towers, 58 Brigade Road, Ashok Nagar, Bengaluru 560025; corroborated by 2026 photo record, exact shop unit to confirm",
+      "public_contact": "+91 9080352314 (official Bangalore locator); official contact page",
+      "evidence": "Premium pen retailer with multiple outside writing brands; current store locator confirms Bengaluru. Notebook-kit intake unproven.",
+      "fit_inference": "Genuine Sakura and paper/ink demonstration support an informed writing purchase; ₹3,000 competes with specialist stationery choices.",
+      "qualification_question": "Will the buyer review a journal-plus-pen gift kit, and can staff explain white-ink use on its actual paper?",
+      "risks": "Retailer may prefer established brands/SKUs. Leaf/frame adds storage complexity; official street address is image-based.",
+      "next_step": "Retail pilot candidate",
+      "source_ids": [
+        "S07",
+        "S08"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "william_penn",
+      "priority": 4,
+      "name": "William Penn",
+      "category": "Premium stationery chain",
+      "evidence_status": "Curated retail evidence",
+      "address": "Koramangala flagship: #145, 1st Main, 5th Block, Bengaluru 560095. Alternative: Nexus Koramangala, #108, first floor, Hosur Road.",
+      "public_contact": "Corporate/trade: +91 9980581681; store locator flagship 080 41227792 (contact page gives 080 61348101)",
+      "evidence": "Existing outside premium writing-brand retail and formal trade enquiries. Consignment/new-maker acceptance not published.",
+      "fit_inference": "Category match and gifting potential; evaluate notebook paper and finishing before pursuing distribution.",
+      "qualification_question": "Which central category buyer handles independent notebooks and complete gift kits, and is an MOQ or listing charge required?",
+      "risks": "Central buying process, margin/credit and barcode requirements could outweigh early-volume benefit. Reconfirm differing store numbers.",
+      "next_step": "Central buyer qualification",
+      "source_ids": [
+        "S09",
+        "S10"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "atta",
+      "priority": 5,
+      "name": "Atta Galatta",
+      "category": "Indian-language bookshop + cultural events",
+      "evidence_status": "Curated retail evidence",
+      "address": "178, 5th Main Road, 1st Stage, Indiranagar, Bengaluru 560038",
+      "public_contact": "thebookstore@attagalatta.com; +91 9632510126; 080 44323614",
+      "evidence": "Official catalogue sells outside publishers and own titles; community event programme. Blank journals/stationery consignment not evidenced.",
+      "fit_inference": "Indian-language letter/poetry insert could connect with readers without treating regional language as decoration.",
+      "qualification_question": "Are gift journals stocked separately from published books, and could a paid writing session include an optional kit purchase?",
+      "risks": "₹3,000 is a considered gift, not an ordinary paperback add-on; distinguish workshop economics from stock margin.",
+      "next_step": "Retail/event pilot candidate",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "map",
+      "priority": 6,
+      "name": "Museum of Art & Photography shop",
+      "category": "Museum/design gift store",
+      "evidence_status": "Fit hypothesis for outside-brand intake",
+      "address": "22 Kasturba Road, Shanthala Nagar, Bengaluru 560001",
+      "public_contact": "museum.shop@map-india.org; +91 8904294914 (shop FAQ); official shop contact page",
+      "evidence": "A real stationery/gift retail operation. Official copy emphasizes merchandise derived from MAP’s collection; no proof of general third-party brand intake.",
+      "fit_inference": "Framed natural object and Indian visual/letter tradition can fit thoughtful museum gifting if curators approve.",
+      "qualification_question": "Does the shop buy external branded notebooks, or only products linked to MAP art/IP and commissioned collaborations?",
+      "risks": "Strong aesthetic fit is not buying access. No copying museum art; licensed collaboration would be separate work.",
+      "next_step": "Curator qualification before stock",
+      "source_ids": [
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "sante",
+      "priority": 7,
+      "name": "Sunday Soul Sante",
+      "category": "Curated maker market + live music",
+      "evidence_status": "Documented vendor/stall programme",
+      "address": "Organizer office: High Profile Building, 1A Church Street, opposite Starbucks, Shanthala Nagar, Ashok Nagar, Bengaluru 560001. Event venues vary.",
+      "public_contact": "Bangalore@sundaysoulsante.com; +91 9632658014",
+      "evidence": "Official vendor registration and published vendor terms. This is an event stall, not ongoing consignment/remittance.",
+      "fit_inference": "Direct explanation of pen, paper, leaf and gifting can test full-price interest while visitors browse independent makers.",
+      "qualification_question": "What is the next Bengaluru edition, jury/category rule, all-in stall fee, refund rule and expected staffing commitment?",
+      "risks": "Fees and event dates not verified. Organizer cancellation terms can carry booking to next event instead of refund; do not assume traffic converts.",
+      "next_step": "Event test only after fee math",
+      "source_ids": [
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "ime",
+      "priority": 8,
+      "name": "Indian Music Experience Museum gift store",
+      "category": "Music museum + gift retail",
+      "evidence_status": "Fit hypothesis for outside-brand intake",
+      "address": "Brigade Millennium Enclave/campus, J.P. Nagar 7th Phase, Bengaluru 560078",
+      "public_contact": "info@indianmusicexperience.org; +91 9686602366 as official social page (older documents differ)",
+      "evidence": "Official museum social page describes gift products inspired by musical themes. Main homepage inaccessible to research tool; 2021 press note corroborates gift shop historically.",
+      "fit_inference": "Music reflection journal, an original Kannada lyric/notation-inspired insert or licensed musician collaboration could fit; current plain kit fit is weaker.",
+      "qualification_question": "Is the gift shop operating now, who buys for it, and must every product connect to music or museum content?",
+      "risks": "No external maker intake proved; do not imply a music-themed insert is already in Pustak. Phone must be reconfirmed.",
+      "next_step": "Music-store buyer qualification",
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "champaca",
+      "priority": 9,
+      "name": "Champaca",
+      "category": "Independent bookstore + cafe",
+      "evidence_status": "Curated retail evidence; intake restriction",
+      "address": "Vasanthnagar: 7/1 Edward Road, off Queens Road. Indiranagar: 594A, 9th Main Road, Hoysala Nagar (official lists 560039).",
+      "public_contact": "hello@champaca.in; +91 9353608989",
+      "evidence": "Current official contact lists both stores and events. Explicitly declines unsolicited requests to stock self-published books; journal exception not established.",
+      "fit_inference": "Readers and carefully selected gifts may fit a journal; likely needs a clear writing use case.",
+      "qualification_question": "Does the self-published-book restriction also cover independent blank journals/gift kits, or is another buyer responsible?",
+      "risks": "Do not send speculative stock; official page has 560051/560052 Vasanthnagar postcode conflict. Indiranagar address differs from cafe.",
+      "next_step": "Ask category eligibility first",
+      "source_ids": [
+        "S22",
+        "S05"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "kind",
+      "priority": 10,
+      "name": "The Kind Roastery & Brew Room",
+      "category": "Cafe + workshops + own merchandise",
+      "evidence_status": "Event/collaboration evidence",
+      "address": "J.P. Nagar: 18 B Main Road, Marenahalli, 2nd Phase. Other Bengaluru outlets: Bellandur RMZ Ecoworld/The Bay; 2985,12th Main,HAL2nd Stage,Indiranagar.",
+      "public_contact": "thekindindia@gmail.com; JP Nagar +91 8861852547; Indiranagar +91 9035045328",
+      "evidence": "Officially invites collaboration enquiries and links merchandise and workshops. Own merchandise does not prove outside-product retail.",
+      "fit_inference": "Good candidate for a quiet journaling demo or booked writing event; ₹3,000 checkout needs testing.",
+      "qualification_question": "Would management allow a small writing event/demo with tracked purchase QR, and separately consider staffed shelf sales?",
+      "risks": "Coffee customers may not want a gift kit; wet tables and night operations increase demo damage risk.",
+      "next_step": "Demo/event first",
+      "source_ids": [
+        "S23"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "bcc",
+      "priority": 11,
+      "name": "Bangalore Creative Circus",
+      "category": "Arts/sustainability hub + canteen + markets",
+      "evidence_status": "Documented space-hire/market collaboration route",
+      "address": "12/2 Yeshwantpur Industrial Estate, Bengaluru 560086",
+      "public_contact": "info@blrcreativecircus.com; official contact/space hire forms",
+      "evidence": "Official site offers markets, exhibitions, performances and workshops; current community links show December activities. Not a public consignment policy.",
+      "fit_inference": "Craft/process-led writing experience and real leaf can fit only with supportable sourcing/material claims.",
+      "qualification_question": "Can an independent stationery maker join an existing market, rather than hiring the whole space; what are fee and eligibility rules?",
+      "risks": "No verified shelf operator or fee; avoid unsupported eco claims. Contact and home pages disagree on public closing time.",
+      "next_step": "Existing market/workshop qualification",
+      "source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "shoonya",
+      "priority": 12,
+      "name": "Shoonya Centre for Art and Somatic Practices",
+      "category": "Multi-arts / performance / embodied practice",
+      "evidence_status": "Event/collaboration evidence",
+      "address": "4th Floor, Rear Wing, Brahmananda Court, #37 Lalbagh Road, opposite Royal Enfield and CMS Jain College, Bengaluru 560027",
+      "public_contact": "info@shoonyaspace.com; +91 7760832226",
+      "evidence": "Official multi-arts centre offers curated programmes, writing programme, studio hire and performance activity. No retail intake evidenced.",
+      "fit_inference": "Reflective writing session could fit; music/performance audiences do not automatically buy stationery.",
+      "qualification_question": "Could an approved writing session include an optional demo outside studio, and is any product selling permitted?",
+      "risks": "Event suitability stronger than retail. Upstairs access and studio rules; no beverages or product display presumed inside practice space.",
+      "next_step": "Event-only hypothesis",
+      "source_ids": [
+        "S27",
+        "S28"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "bic",
+      "priority": 13,
+      "name": "Bangalore International Centre",
+      "category": "Cultural talks / literature / music",
+      "evidence_status": "Event/collaboration evidence",
+      "address": "7, 4th Main Road, Domlur II Stage, Bengaluru 560071",
+      "public_contact": "+91 9886599675 (11am–7pm); official website contact route",
+      "evidence": "Current cultural venue/site; retail/consignment acceptance not identified.",
+      "fit_inference": "Writing, talks or music reflection workshop possible if programme curators see editorial value.",
+      "qualification_question": "Are commercial products or vendor tables allowed at independently approved events, and who approves them?",
+      "risks": "Nonprofit/cultural programming is not a shop. Do not pitch a sales stall as an arts event.",
+      "next_step": "Programming qualification only",
+      "source_ids": [
+        "S29"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "purple",
+      "priority": 14,
+      "name": "The Purple Turtles",
+      "category": "Design/home decor store",
+      "evidence_status": "Curated craft retail evidence; journal intake unknown",
+      "address": "Flagship:128,1st Main,Domlur 2nd Stage,Indiranagar,Bengaluru560008. Alternative:25 Lavelle Road.",
+      "public_contact": "hello@thepurpleturtles.com; flagship 08041528039; ingr@thepurpleturtles.com",
+      "evidence": "Official active design store locator; home/decor craft assortment. Outside notebook-brand contracts not verified.",
+      "fit_inference": "Framed leaf could read as a gift/object; journal remains outside main decor emphasis.",
+      "qualification_question": "Does the gift buyer carry independent stationery, and is a complete box preferable to a standalone framed keepsake?",
+      "risks": "Poor category fit if they require decor-only pieces; do not split kit simply to obtain shelf space without economics.",
+      "next_step": "Gift-buyer fit check",
+      "source_ids": [
+        "S30"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "goobes",
+      "priority": 15,
+      "name": "Goobe’s Book Republic",
+      "category": "Independent bookshop",
+      "evidence_status": "Curated retail evidence; operation reconfirmation required",
+      "address": "No.11 Church Street, near K.C. Das, Bengaluru560001 (supplier list); basement shop",
+      "public_contact": "goobesbookrepublic@gmail.com; 08040903806; +919945093095 (2022 association/older publisher contacts)",
+      "evidence": "Kokaachi supplier lists Goobe’s as stockist. Contact record is dated2022; current crawling is not a recent stock check.",
+      "fit_inference": "Illustration/comics/readers may appreciate writing tools; ₹3,000 could be far above used-book purchase context.",
+      "qualification_question": "Are you currently operating at this address, and do you stock new stationery or only published/used books?",
+      "risks": "Small store/shelf capacity and price mismatch; do not treat listed contact as live acceptance.",
+      "next_step": "Reconfirm before visit",
+      "source_ids": [
+        "S31",
+        "S32"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "araku",
+      "priority": 16,
+      "name": "ARAKU Indiranagar flagship",
+      "category": "Specialty cafe + bookstore + retail",
+      "evidence_status": "Curated retail/category evidence",
+      "address": "968,12th Main Road,Indiranagar,Bengaluru (official company page)",
+      "public_contact": "Official Bengaluru page and website contact route; current buyer/contact number to confirm.",
+      "evidence": "Official location page explicitly includes a handpicked bookstore and brewing-equipment retail.",
+      "fit_inference": "Considered coffee/gifting experience could support a writing gift; independent lifestyle stationery intake unknown.",
+      "qualification_question": "Who curates the bookstore and non-coffee gifts, and are outside-brand writing objects considered?",
+      "risks": "Bookstore/books and brew tools do not imply general gift consignment; centrally curated brand.",
+      "next_step": "Curator qualification",
+      "source_ids": [
+        "S33",
+        "S34"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "subko",
+      "priority": 17,
+      "name": "Subko Bengaluru / Humming Tree collaboration",
+      "category": "Cafe/design subculture + music venue link",
+      "evidence_status": "Event/collaboration evidence",
+      "address": "Craftery:No68,BBMP PID374,2-374,3rdBlock,Koramangala560034. Subko at Humming Tree:763,100FeetRd,HAL2ndStage,Indiranagar560008.",
+      "public_contact": "brand@subko.coffee (partnerships/collaborations); gifting@subko.coffee (B2B/gifting/bulk). Host-venue approval may be separate.",
+      "evidence": "Official locator lists Craftery,Ajji House and Subko at The Humming Tree; events/merch and collaborations exist. Counted as one operator, not three prospects.",
+      "fit_inference": "Design-aware gifting and a music-linked writing session are plausible; own merch is not outside-stock evidence.",
+      "qualification_question": "Does Subko or the host music venue control merchandise, and would a limited writing/craft activation be considered?",
+      "risks": "No public consignment intake. Venue admission/daytime cafe and evening concert access differ; don't leave unsupervised stock.",
+      "next_step": "Collaboration-first hypothesis",
+      "source_ids": [
+        "S35",
+        "S36"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "ragi",
+      "priority": 18,
+      "name": "Ragi Kana Santhe",
+      "category": "Craft/farmer/community market",
+      "evidence_status": "Event evidence; maker eligibility unknown",
+      "address": "Sri Ramakrishna Samagra Shikshana Kendra campus,Gottigere,offBannerghattaRoad,Bengaluru560083; confirm entrance/current event.",
+      "public_contact": "Organizer route via current Ragi Kana social/event listing; no current direct vendor business contact independently confirmed",
+      "evidence": "October2026 event listing and historical handcraft workshop/location. Current vendor application policy not found.",
+      "fit_inference": "Indian craft narrative and local-language writing demo may fit; handmade/sourcing requirements and ₹3,000 price must be qualified.",
+      "qualification_question": "Can a college-founded journal brand participate, or are stalls restricted to direct producer/artisan/cooperative groups?",
+      "risks": "Do not call industrially made kit handmade; weekly schedule not promised; farmer-market visits do not establish gift demand.",
+      "next_step": "Eligibility before event test",
+      "source_ids": [
+        "S37",
+        "S38"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "ink_oak",
+      "priority": 19,
+      "name": "Ink & Oak / Paper & Pie HSR",
+      "category": "Independent bookstore + cafe",
+      "evidence_status": "Curated book retail evidence; operator terms unknown",
+      "address": "GroundFloor,Plot348,17thMain,15thCrossRoad,Sector4,HSRLayout,Bengaluru560102 (current directory)",
+      "public_contact": "+918050821928 (directory only; confirm); Paper & Pie/Ink & Oak official social route to verify",
+      "evidence": "Current directory and opening trade press describe co-located bookshop and Paper & Pie cafe. New stationery stocking not documented.",
+      "fit_inference": "Book-gifting and writing audience possible inHSR; demo should explain full box rather than imply ordinary notebook pricing.",
+      "qualification_question": "Does Ink & Oak own gift/stationery purchasing and POS, separately from Paper & Pie, and who approves a five-kit trial?",
+      "risks": "Directory-only contact; split operator responsibilities. Need current official confirmation before visiting with stock.",
+      "next_step": "Verify operator before pilot",
+      "source_ids": [
+        "S39",
+        "S40"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    },
+    {
+      "id": "uthhan",
+      "priority": 20,
+      "name": "Uthhan Originals craft display network",
+      "category": "Artisan network / cafe display partner",
+      "evidence_status": "Documented artisan join route; resale eligibility unknown",
+      "address": "Bengaluru network/experience centre; exact current intake location not independently confirmed. Do not travel without confirmation.",
+      "public_contact": "Official Linktree → artisan join / experience-centre / social routes",
+      "evidence": "Official31July2026 video description presents craft displays across cafes; official link hub has artisan onboarding. No proof of Pustak/outsourced journal eligibility.",
+      "fit_inference": "Potential route to understand managed cafe shelves; real artisan involvement must be demonstrable rather than merely aesthetic.",
+      "qualification_question": "Does your maker programme accept independently manufactured stationery kits, and who owns stock, invoices and remits cafe sales?",
+      "risks": "Likely artisan/social-mission criteria; don't infer free consignment or permission to approach member cafes via this network.",
+      "next_step": "Network eligibility check",
+      "source_ids": [
+        "S41",
+        "S42"
+      ],
+      "checked_at": "2026-12-03",
+      "accepts_pustak": null,
+      "commercial_terms": null
+    }
+  ],
+  "scenarios": [
+    {
+      "venue_share": 0.2,
+      "checkout": 3000,
+      "tax_sensitivity_rate": 0.18,
+      "ex_tax_sales": 2542.3728813559323,
+      "venue_amount": 508.4745762711865,
+      "brand_after_venue": 2033.898305084746,
+      "cogs": 750,
+      "local_handling": 50,
+      "contribution_before_fixed_cost_and_other_taxes": 1233.898305084746
+    },
+    {
+      "venue_share": 0.25,
+      "checkout": 3000,
+      "tax_sensitivity_rate": 0.18,
+      "ex_tax_sales": 2542.3728813559323,
+      "venue_amount": 635.5932203389831,
+      "brand_after_venue": 1906.7796610169494,
+      "cogs": 750,
+      "local_handling": 50,
+      "contribution_before_fixed_cost_and_other_taxes": 1106.7796610169494
+    },
+    {
+      "venue_share": 0.3,
+      "checkout": 3000,
+      "tax_sensitivity_rate": 0.18,
+      "ex_tax_sales": 2542.3728813559323,
+      "venue_amount": 762.7118644067797,
+      "brand_after_venue": 1779.6610169491526,
+      "cogs": 750,
+      "local_handling": 50,
+      "contribution_before_fixed_cost_and_other_taxes": 979.6610169491526
+    },
+    {
+      "venue_share": 0.35,
+      "checkout": 3000,
+      "tax_sensitivity_rate": 0.18,
+      "ex_tax_sales": 2542.3728813559323,
+      "venue_amount": 889.8305084745763,
+      "brand_after_venue": 1652.5423728813562,
+      "cogs": 750,
+      "local_handling": 50,
+      "contribution_before_fixed_cost_and_other_taxes": 852.5423728813562
+    },
+    {
+      "venue_share": 0.4,
+      "checkout": 3000,
+      "tax_sensitivity_rate": 0.18,
+      "ex_tax_sales": 2542.3728813559323,
+      "venue_amount": 1016.949152542373,
+      "brand_after_venue": 1525.4237288135594,
+      "cogs": 750,
+      "local_handling": 50,
+      "contribution_before_fixed_cost_and_other_taxes": 725.4237288135594
+    }
+  ],
+  "limitations": [
+    "No venue was contacted, visited, contracted or supplied stock.",
+    "A current webpage confirms a public representation, not stock availability, physical operating status or acceptance of Pustak.",
+    "IME homepage was inaccessible; official social page and historical PDF used with explicit limits.",
+    "No independently measured footfall, conversion, venue commission or settlement terms obtained.",
+    "No public permanent stationery consignment programme for Pustak was confirmed. Sunday Soul Sante explicitly invites event vendors; BCC offers market/space routes.",
+    "Copper + Cloves / Champaca may be co-located commercial partners; they are distinct buyers, not proof of two independent demand channels."
+  ],
+  "excluded_or_watchlist": [
+    {
+      "name": "Lahe Lahe / Lahe Lahe Caravan",
+      "status": "Stale physical venue; current decentralised event operator",
+      "address": "Do not visit old 2906/2907, 80 Feet Road, Indiranagar on this research alone.",
+      "evidence": "5 May 2026 reporting says the old venue closed in 2024 and Caravan runs across host venues.",
+      "next_step": "Verify a current event/host through the operator before discussing a writing/music collaboration; no stock placement recommended.",
+      "source_ids": [
+        "S43"
+      ]
+    },
+    {
+      "name": "Kitsch Mandi",
+      "status": "Stale/unverified current edition",
+      "address": "No current event venue verified.",
+      "evidence": "Historical shopping guides show past curated flea-market activity, but no current official vendor intake or 2026 edition was confirmed.",
+      "next_step": "Keep off the first pilot shortlist until official date, organizer and terms can be verified.",
+      "source_ids": [
+        "S44"
+      ]
+    }
+  ],
+  "pilot": {
+    "status": "proposal_only_not_venue_terms",
+    "duration_days": 30,
+    "venues": 2,
+    "sealed_units_each": 5,
+    "demo_each": 1,
+    "opening_stock_cost": 9000,
+    "local_handling_per_sale_assumption": 50,
+    "venue_share_proposal": 0.25,
+    "venue_share_negotiation_ceiling_initial": 0.3,
+    "weekly_reconciliation": true,
+    "weekly_settlement_proposed": true,
+    "no_outreach_performed": true
+  }
+}

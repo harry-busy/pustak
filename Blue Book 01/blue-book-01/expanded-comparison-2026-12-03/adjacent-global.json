@@ -1,0 +1,1619 @@
+{
+  "as_of": "2026-12-03",
+  "researcher": "/root",
+  "mode": "business",
+  "brands": [
+    {
+      "id": "archer-&-olive",
+      "brand": "Archer & Olive",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "A5 Neapolitan Moon Flowers",
+          "price": 30,
+          "currency": "USD",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Sold-out notice and add-to-cart coexist",
+          "dimensions": "A5",
+          "pages": 192,
+          "gsm": 160,
+          "binding": "Seller updated binding; exact structure not independently tested",
+          "cover": "Cream cotton, gold foil",
+          "box_contents": [
+            {
+              "item": "Notebook, mixed kraft/white/black pages",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Ribbon bookmarks",
+              "quantity": 2,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Rear pocket",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Elastic closure",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Pen holder, pen not promised",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "Pens and stickers separately sold; spend-threshold gift not universal"
+          ],
+          "source_urls": [
+            "https://www.archerandolive.com/products/a5-neapolitan-moon-flowers-dot-grid-notebook?variant=35474247975067"
+          ],
+          "notes": "Regular$37. Mixed pages, not all-black. Threshold free gift is conditional, not every-order inclusion.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        },
+        {
+          "name": "Rest & Renew self-care box, historical2025",
+          "price": null,
+          "currency": "USD",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Historical offer, not current availability",
+          "dimensions": "A5 notebook plus kit",
+          "pages": "Not re-established",
+          "gsm": null,
+          "binding": "Different themed kit",
+          "cover": "Not re-established",
+          "box_contents": [
+            {
+              "item": "A5 notebook",
+              "quantity": 1,
+              "inclusion_status": "historical_seller_claim"
+            },
+            {
+              "item": "Gold ink pen",
+              "quantity": 1,
+              "inclusion_status": "historical_seller_claim"
+            },
+            {
+              "item": "Stamps/tapes/prompt cards; quantities not re-established",
+              "quantity": null,
+              "inclusion_status": "historical_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.archerandolive.com/blogs/news/ideas-for-using-the-rest-renewed-self-care-box"
+          ],
+          "notes": "HistoricalApril2025 feature retained; no current universal box or price inferred.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2025-04"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://www.archerandolive.com/products/a5-neapolitan-moon-flowers-dot-grid-notebook?variant=35474247975067",
+        "https://www.archerandolive.com/blogs/news/ideas-for-using-the-rest-renewed-self-care-box"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "notebook-therapy",
+      "brand": "Notebook Therapy",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Tsuki Midnight Edition, white05 bundle",
+          "price": 37.38,
+          "currency": "USD",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Seller in stock",
+          "dimensions": "135×195mm",
+          "pages": 128,
+          "gsm": 150,
+          "binding": "Seller180° lay-flat softcover",
+          "cover": "Black vegan softcover",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Sakura Gelly Roll White05",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Ribbon bookmarks",
+              "quantity": 2,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Back pocket",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Gold moon paperclip",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Elastic closure",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "Alternative10Soufflé pen bundle; not ten pens plus one05"
+          ],
+          "source_urls": [
+            "https://notebooktherapy.com/products/tsuki-midnight-edition-bullet-journal?variant=32102307070067"
+          ],
+          "notes": "Current page offers alternative10Soufflé-pen bundle; do not use older12Moonlight blog contents. Variant price to reconfirm before purchase.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://notebooktherapy.com/products/tsuki-midnight-edition-bullet-journal?variant=32102307070067"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "cognitive-surplus",
+      "brand": "Cognitive Surplus",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Edge of the Atmosphere Dark Analysis",
+          "price": 19.95,
+          "currency": "USD",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "148×210mm",
+          "pages": 208,
+          "gsm": 81,
+          "binding": "Hand-sewn/lay-flat softcover seller claim",
+          "cover": "Textured softcover",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Elastic closure",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "Gel pens separately sold"
+          ],
+          "source_urls": [
+            "https://cognitive-surplus.com/collections/black-paper-notebooks/products/atmosphere-dark-analysis-a5-softcover-notebook"
+          ],
+          "notes": "Alternating dot-grid/college ruled; paper milledJapan, assembledChina according to seller. Gel pens are cross-sells.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        },
+        {
+          "name": "Dark Matter Alchemy",
+          "price": null,
+          "currency": "USD",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Current refresh unavailable",
+          "dimensions": "Varies by edition",
+          "pages": "Current specification not re-established",
+          "gsm": null,
+          "binding": "Not re-established",
+          "cover": "Printed science theme",
+          "box_contents": [
+            {
+              "item": "Black-paper notebook",
+              "quantity": 1,
+              "inclusion_status": "historical_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://cognitive-surplus.com/collections/blank-1/products/alchemy-dark-matter-notebook"
+          ],
+          "notes": "Older archive retained; exact page failed current retrieval. Not assumed identical to81gsmDark Analysis.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-11-22"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://cognitive-surplus.com/collections/black-paper-notebooks/products/atmosphere-dark-analysis-a5-softcover-notebook",
+        "https://cognitive-surplus.com/collections/blank-1/products/alchemy-dark-matter-notebook"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "notsu",
+      "brand": "Notsu",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Pitch Black Dot Grid A5",
+          "price": 17.99,
+          "currency": "USD",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Sold-out label plus cart controls; unconfirmed stock",
+          "dimensions": "A5",
+          "pages": "160pages/80sheets",
+          "gsm": 150,
+          "binding": "Not specified in retrieved text",
+          "cover": "Vegan leather",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Ribbon bookmarks",
+              "quantity": 2,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Expanding pocket",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://notsubrand.com/products/pitch-black-dot-grid-notebook-a5-size-black-pages"
+          ],
+          "notes": "No pen promised. UV printed details are integrated, not loose stickers.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://notsubrand.com/products/pitch-black-dot-grid-notebook-a5-size-black-pages"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "scribbles-that-matter",
+      "brand": "Scribbles That Matter",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Starry Night A5",
+          "price": 37,
+          "currency": "USD",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "A5 variants selleravailable",
+          "dimensions": "A5 table145×210mm",
+          "pages": 150,
+          "gsm": 160,
+          "binding": "Not independently tested",
+          "cover": "White/black cover choices",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Sakura Gelly Roll White",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Divider guide",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Protective storage sleeve",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Ribbon bookmarks",
+              "quantity": 2,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Back pocket",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Integrated key/index/pen-test pages",
+              "quantity": null,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://scribblesthatmatter.com/products/starry-night-black-paper-dotted-journal"
+          ],
+          "notes": "B5$47 is a separate variant; no pen tip disclosed in sampled listing.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://scribblesthatmatter.com/products/starry-night-black-paper-dotted-journal"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "dotgrid",
+      "brand": "Dotgrid",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "A5 Dot Grid Black Pages",
+          "price": 21,
+          "currency": "GBP",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Sold-out and add-to-cart labels coexist",
+          "dimensions": "A5",
+          "pages": 160,
+          "gsm": 120,
+          "binding": "Wirebound",
+          "cover": "350gsm water-resistant covers",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.dotgrid.co/products/a5-dot-grid-notebook-black-pages"
+          ],
+          "notes": "MadeUK sellerclaim;4.25mmgrid. Not a rigid sewn gift journal.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://www.dotgrid.co/products/a5-dot-grid-notebook-black-pages"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "pilot",
+      "brand": "Pilot",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Black Note B5 NFB02-40",
+          "price": 550,
+          "currency": "JPY",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "B5; packaged265×192×4mm",
+          "pages": "24sheets/48pages",
+          "gsm": null,
+          "binding": "Thread-stitched, cloth-wrapped spine",
+          "cover": "Black coloured-paper cover",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "PP retail bag",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://webcatalog.pilot.co.jp/products/DispDetail.do?itemID=t000100001515&volumeName=00004"
+          ],
+          "notes": "Japan recommended retail¥550incltax/¥500ex-tax. Catalogue100peroutercarton is not100books in consumer purchase. Pens recommended separately.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://webcatalog.pilot.co.jp/products/DispDetail.do?itemID=t000100001515&volumeName=00004"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "rhodia",
+      "brand": "Rhodia",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Touch Black Maya Pad",
+          "price": null,
+          "currency": "USD",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "A5+/A4 bySKU",
+          "pages": "50sheets/100pages",
+          "gsm": 120,
+          "binding": "Top staplebound",
+          "cover": "Black card cover",
+          "box_contents": [
+            {
+              "item": "Pad",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://rhodiapads.com/collections_touch_maya.php"
+          ],
+          "notes": "Black paper Cross ruling; white/grey Cross-n-Dot variants not same. Price absent in manufacturer page. Parent groupfinance separately scoped.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://rhodiapads.com/collections_touch_maya.php"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "sakura---royal-talens-notebook",
+      "brand": "Sakura / Royal Talens notebook",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Black Sketch Notebook94141004",
+          "price": null,
+          "currency": "INR",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "210×148mm",
+          "pages": "Title80pages; body80sheets/160pages—conflict",
+          "gsm": 140,
+          "binding": "Hardcover, exact sewing unspecified",
+          "cover": "Hardcover",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Illustrated sleeve/bookmark",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Pen holder, pen not included",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Expanding rear envelope",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.royaltalens.com/products/sakura-sketch-notebook-black-paper-21-x-14-8-cm-140-g-80-pages"
+          ],
+          "notes": "No current direct price; retailvariant prices must be tied to exactSKU. Sleeve creditAnneJorinde.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://www.royaltalens.com/products/sakura-sketch-notebook-black-paper-21-x-14-8-cm-140-g-80-pages"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "seawhite-of-brighton",
+      "brand": "Seawhite of Brighton",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "A4 Euro Black Paper WOBP4",
+          "price": null,
+          "currency": "GBP",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Login to purchase; live stock unverified",
+          "dimensions": "A4",
+          "pages": "50sheets/100pages",
+          "gsm": 140,
+          "binding": "Wire-O",
+          "cover": "Rounded hardback lacquered black poplin",
+          "box_contents": [
+            {
+              "item": "Sketchbook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.seawhite.co.uk/Catalogue/SKETCHBOOKS-PADS/Wire-Bound-Sketchbooks/Seawhite-Euro-Sketchbooks/Seawhite-Euro-Sketchbook-Black-Poplin-Cover-Black-Paper/A4-Euro-Sketchbook-Black-Pop-Cover-BLACK-PAPER-WOBP4"
+          ],
+          "notes": "MadeUK sellerclaim; login required for price.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://www.seawhite.co.uk/Catalogue/SKETCHBOOKS-PADS/Wire-Bound-Sketchbooks/Seawhite-Euro-Sketchbooks/Seawhite-Euro-Sketchbook-Black-Poplin-Cover-Black-Paper/A4-Euro-Sketchbook-Black-Pop-Cover-BLACK-PAPER-WOBP4"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "artway",
+      "brand": "Artway",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "A4 Black Paper Sketchbook",
+          "price": 1.99,
+          "currency": "GBP",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "A4",
+          "pages": "Seller20pages(40sides); terminology preserved",
+          "gsm": 150,
+          "binding": "Stapled spine",
+          "cover": "Black card softback",
+          "box_contents": [
+            {
+              "item": "Sketchbook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "Wholesale account terms separate; no signup made"
+          ],
+          "source_urls": [
+            "https://artway.co.uk/artway-a4-black-paper-sketchbook-150gsm-black-cartridge-20-pages-softback/"
+          ],
+          "notes": "£1.99inclVAT/£1.66exVAT.45%wholesale advertisement is a selling discount, not disclosed factory cost.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://artway.co.uk/artway-a4-black-paper-sketchbook-150gsm-black-cartridge-20-pages-softback/"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "anupam",
+      "brand": "Anupam",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Ash Black Toned Sketchbook",
+          "price": 210,
+          "currency": "INR",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "A5/A4/A3 selector",
+          "pages": "40/80page selector",
+          "gsm": 180,
+          "binding": "Wire-O softcover",
+          "cover": "Softcover",
+          "box_contents": [
+            {
+              "item": "Sketchbook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://anupam.com/products/anupam-ash-black-toned-sketchbook-wire-o-180-gsm"
+          ],
+          "notes": "Seller importedKoehlerGermanypaper; manufactured/marketedAnupamStationeryLtd, countryoriginIndia. A3=40pages,A4/A5=80pages.₹210default not allvariants verified.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://anupam.com/products/anupam-ash-black-toned-sketchbook-wire-o-180-gsm"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "menorah",
+      "brand": "Menorah",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "A5 True Black84page casebound sketchbook",
+          "price": 529,
+          "currency": "INR",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Purchase controls exposed; no checkout",
+          "dimensions": "210×148mm",
+          "pages": "84pages/42sheets",
+          "gsm": 250,
+          "binding": "Casebound",
+          "cover": "Black leatherette",
+          "box_contents": [
+            {
+              "item": "Sketchbook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Ribbon",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            },
+            {
+              "item": "Elastic closure",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [
+            "Name/quote/art customisation by request"
+          ],
+          "source_urls": [
+            "https://menorahcreatif.com/products/a5-84-pages-black-paper-250-gsm-hard-case-sketch-bookportrait-black"
+          ],
+          "notes": "Ribbon and elastic included; compatiblewhitepens are not bundled. Personalisation fees unknown.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03",
+          "regular_price": 745
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://menorahcreatif.com/pages/personalize"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "paperdom-×-design-ni-dukaan",
+      "brand": "Paperdom × Design Ni Dukaan",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Blank+Dotted notebook, withoutbrassruler",
+          "price": 1300,
+          "currency": "INR",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Variant unavailable labels",
+          "dimensions": "148×210mm",
+          "pages": "Seller144;62+16+62=140, unresolved",
+          "gsm": 90,
+          "binding": "Cut-bound hard cover, seller180°flat",
+          "cover": "Banana-fibre cover/jacket sellerclaim",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "300gsm jacket",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            },
+            {
+              "item": "Integrated envelope pocket",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [
+            "Brassruler option, not default inclusion"
+          ],
+          "source_urls": [
+            "https://paperdom.in/products/paperdom-x-design-ni-dukaan-notebook-blank-dotted"
+          ],
+          "notes": "Only16black interleaves, not all-black. Brassruler selectableextra; exactprice not established.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://paperdom.in/products/paperdom-x-design-ni-dukaan-notebook-blank-dotted"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "midori-color-notebook",
+      "brand": "MIDORI Color Notebook",
+      "role": "Adjacent pale-tint reference; sameDesignphil parent asMD",
+      "products": [
+        {
+          "name": "A5 Color Dot Grid Blue ring notebook",
+          "price": null,
+          "currency": "JPY",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "218×156×15mm",
+          "pages": 120,
+          "gsm": null,
+          "binding": "Ring notebook",
+          "cover": "Coordinated blue cover",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.midori-japan.co.jp/english/products/color-notebook/"
+          ],
+          "notes": "Pale tinted pages, not saturated cobalt. MIDORI and separateMDPRODUCT not conflated. Twin-loopring120pages; booklet56pages/pad60sheets are different formats. Twin-loopring120pages; booklet56pages/pad60sheets are different formats. Twin-loopring120pages; booklet56pages/pad60sheets are different formats.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://www.midori-japan.co.jp/english/products/color-notebook/"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "plotter",
+      "brand": "PLOTTER",
+      "role": "Component/systemreference, Designphil brand",
+      "products": [
+        {
+          "name": "Japan Blue quadrant memo refill",
+          "price": null,
+          "currency": "USD",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "A5/Bible/mini systems",
+          "pages": "DependsSKU",
+          "gsm": null,
+          "binding": "Tear-off refillpad, separate6-ringbinder",
+          "cover": "Not a boundhardcover",
+          "box_contents": [
+            {
+              "item": "Blue-paper refillpad",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://plotterusa.com/pages/about-plotter-and-japan-blue-project"
+          ],
+          "notes": "JapanBlueUSproject;2mmquadrantgrid. Leatherbinder sold separately; no completebluebook+pen bundle established.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://plotterusa.com/pages/about-plotter-and-japan-blue-project"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "canson",
+      "brand": "Canson",
+      "role": "Adjacent paper-material reference",
+      "products": [
+        {
+          "name": "XL Black paper range",
+          "price": null,
+          "currency": "INR",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "Varies",
+          "pages": "VariesSKU",
+          "gsm": 150,
+          "binding": "Spiral pads",
+          "cover": "Not specified",
+          "box_contents": [
+            {
+              "item": "Blackpaperpad",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://en.canson.com/xlr-black"
+          ],
+          "notes": "Pulp-dyedblack, smooth/texturedsides; no universal retailprice/pagecount/pen set on range page.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://en.canson.com/xlr-black"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "strathmore",
+      "brand": "Strathmore",
+      "role": "Adjacent paper-material reference",
+      "products": [
+        {
+          "name": "400 Toned Sketch Steel Blue412-205",
+          "price": null,
+          "currency": "USD",
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Not checkout verified",
+          "dimensions": "5.5×8.5in",
+          "pages": "50sheets",
+          "gsm": 118,
+          "binding": "Wirebound pads",
+          "cover": "Not specified",
+          "box_contents": [
+            {
+              "item": "Tonedblue sketchpad",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.strathmoreartist.com/toned-paper/400-series-toned-sketch"
+          ],
+          "notes": "Mutedsteelblue; exact412-205format. Otherformatscounts differ. No retailerprice or freepen established.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://www.strathmoreartist.com/toned-paper/400-series-toned-sketch"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "adaptive-arts",
+      "brand": "Adaptive Arts",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Blue Paper Notebook Sunflower",
+          "price": 5.99,
+          "currency": "GBP",
+          "price_basis": "Advertised seller price; no landed India conversion",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Sold-out label plus cart controls",
+          "dimensions": "Not disclosed",
+          "pages": "Not disclosed",
+          "gsm": null,
+          "binding": "Flexible cover",
+          "cover": "Illustrated",
+          "box_contents": [
+            {
+              "item": "Blue-tinted notebook",
+              "quantity": 1,
+              "inclusion_status": "seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://adaptiveartsstationery.com/products/blue-tinted-paper-notebook-sunflower-design"
+          ],
+          "notes": "Pale tint. Seller dyslexia/focus benefits are unverified; not adopted as Pustak medical/performance claims.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-12-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://adaptiveartsstationery.com/products/blue-tinted-paper-notebook-sunflower-design"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "notebookpost",
+      "brand": "Notebookpost",
+      "role": "Adjacent dark-paper/art or gifting reference",
+      "products": [
+        {
+          "name": "Black Pages Notebook256",
+          "price": null,
+          "currency": null,
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "Unverifiedcurrent",
+          "dimensions": "Not established",
+          "pages": "256claimed in22Novarchive",
+          "gsm": null,
+          "binding": "Not established",
+          "cover": "Black",
+          "box_contents": [
+            {
+              "item": "Notebook",
+              "quantity": 1,
+              "inclusion_status": "historical_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.notebookpost.com/product/black-pages-notebook-with-black-cover-256-pages/"
+          ],
+          "notes": "Current page failed retrieval; historical reference only, no currentprice/stock claim.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2026-11-22"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://www.notebookpost.com/product/black-pages-notebook-with-black-cover-256-pages/"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    },
+    {
+      "id": "blu-notebooks",
+      "brand": "BLU Notebooks",
+      "role": "Historical reference, not counted as current competitor",
+      "products": [
+        {
+          "name": "Original blueprint-paper notebook2018",
+          "price": null,
+          "currency": null,
+          "price_basis": "Current price not established from retrieved source",
+          "storefront": "Source-specific market; see currency and notes",
+          "availability": "No verified currentstorefront",
+          "dimensions": "Historical",
+          "pages": "Not re-established",
+          "gsm": null,
+          "binding": "Historical boundformat",
+          "cover": "Not re-established",
+          "box_contents": [
+            {
+              "item": "Blueprint-paper notebook",
+              "quantity": 1,
+              "inclusion_status": "historical_seller_claim"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://the-gadgeteer.com/2018/10/03/take-well-constructed-notes-in-this-blueprint-paper-notebook/"
+          ],
+          "notes": "Historiceditorialreference, not current supplier or retailoffer.",
+          "observed_at": "2026-12-03",
+          "evidence_date": "2018-10-03"
+        }
+      ],
+      "finance": {
+        "entity": "Not established in this focused refresh",
+        "period": null,
+        "scope": "No verified product-level accounts",
+        "currency": null,
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary company P&L or SKU BOM established in this focused pass; unknown is not zero.",
+        "source_urls": []
+      },
+      "source_urls": [
+        "https://the-gadgeteer.com/2018/10/03/take-well-constructed-notes-in-this-blueprint-paper-notebook/"
+      ],
+      "reviews_social": "Finite page/review observations; no complete native social audit.",
+      "unknowns": [
+        "SKU BOM, unit profit and acquisition cost not established"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "A01",
+      "url": "https://www.archerandolive.com/products/a5-neapolitan-moon-flowers-dot-grid-notebook?variant=35474247975067",
+      "title": "Archer & Olive — A5 Neapolitan Moon Flowers",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A02",
+      "url": "https://www.archerandolive.com/blogs/news/ideas-for-using-the-rest-renewed-self-care-box",
+      "title": "Archer & Olive — Rest & Renew self-care box, historical2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    },
+    {
+      "id": "A03",
+      "url": "https://notebooktherapy.com/products/tsuki-midnight-edition-bullet-journal?variant=32102307070067",
+      "title": "Notebook Therapy — Tsuki Midnight Edition, white05 bundle",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A04",
+      "url": "https://cognitive-surplus.com/collections/black-paper-notebooks/products/atmosphere-dark-analysis-a5-softcover-notebook",
+      "title": "Cognitive Surplus — Edge of the Atmosphere Dark Analysis",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A05",
+      "url": "https://cognitive-surplus.com/collections/blank-1/products/alchemy-dark-matter-notebook",
+      "title": "Cognitive Surplus — Dark Matter Alchemy",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    },
+    {
+      "id": "A06",
+      "url": "https://notsubrand.com/products/pitch-black-dot-grid-notebook-a5-size-black-pages",
+      "title": "Notsu — Pitch Black Dot Grid A5",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A07",
+      "url": "https://scribblesthatmatter.com/products/starry-night-black-paper-dotted-journal",
+      "title": "Scribbles That Matter — Starry Night A5",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A08",
+      "url": "https://www.dotgrid.co/products/a5-dot-grid-notebook-black-pages",
+      "title": "Dotgrid — A5 Dot Grid Black Pages",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A09",
+      "url": "https://webcatalog.pilot.co.jp/products/DispDetail.do?itemID=t000100001515&volumeName=00004",
+      "title": "Pilot — Black Note B5 NFB02-40",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A10",
+      "url": "https://rhodiapads.com/collections_touch_maya.php",
+      "title": "Rhodia — Touch Black Maya Pad",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A11",
+      "url": "https://www.royaltalens.com/products/sakura-sketch-notebook-black-paper-21-x-14-8-cm-140-g-80-pages",
+      "title": "Sakura / Royal Talens notebook — Black Sketch Notebook94141004",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A12",
+      "url": "https://www.seawhite.co.uk/Catalogue/SKETCHBOOKS-PADS/Wire-Bound-Sketchbooks/Seawhite-Euro-Sketchbooks/Seawhite-Euro-Sketchbook-Black-Poplin-Cover-Black-Paper/A4-Euro-Sketchbook-Black-Pop-Cover-BLACK-PAPER-WOBP4",
+      "title": "Seawhite of Brighton — A4 Euro Black Paper WOBP4",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A13",
+      "url": "https://artway.co.uk/artway-a4-black-paper-sketchbook-150gsm-black-cartridge-20-pages-softback/",
+      "title": "Artway — A4 Black Paper Sketchbook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A14",
+      "url": "https://anupam.com/products/anupam-ash-black-toned-sketchbook-wire-o-180-gsm",
+      "title": "Anupam — Ash Black Toned Sketchbook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A15",
+      "url": "https://menorahcreatif.com/pages/personalize",
+      "title": "Menorah — True Black sketchbook range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A16",
+      "url": "https://paperdom.in/products/paperdom-x-design-ni-dukaan-notebook-blank-dotted",
+      "title": "Paperdom × Design Ni Dukaan — Blank+Dotted notebook, withoutbrassruler",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A17",
+      "url": "https://www.midori-japan.co.jp/english/products/color-notebook/",
+      "title": "MIDORI Color Notebook — A5 Color Dot Grid Blue ring notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A18",
+      "url": "https://plotterusa.com/pages/about-plotter-and-japan-blue-project",
+      "title": "PLOTTER — Japan Blue quadrant memo refill",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A19",
+      "url": "https://en.canson.com/xlr-black",
+      "title": "Canson — XL Black paper range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A20",
+      "url": "https://www.strathmoreartist.com/toned-paper/400-series-toned-sketch",
+      "title": "Strathmore — 400 Series Toned Sketch Steel Blue",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A21",
+      "url": "https://adaptiveartsstationery.com/products/blue-tinted-paper-notebook-sunflower-design",
+      "title": "Adaptive Arts — Blue Paper Notebook Sunflower",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "A22",
+      "url": "https://www.notebookpost.com/product/black-pages-notebook-with-black-cover-256-pages/",
+      "title": "Notebookpost — Black Pages Notebook256",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    },
+    {
+      "id": "A23",
+      "url": "https://the-gadgeteer.com/2018/10/03/take-well-constructed-notes-in-this-blueprint-paper-notebook/",
+      "title": "BLU Notebooks — Original blueprint-paper notebook2018",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    }
+  ],
+  "limitations": "Focused product refresh; new primary finance records separate in parent-finance.json. Historical/blocked rows remain explicitly dated; no exact private economics inferred."
+}

@@ -1,0 +1,993 @@
+{
+  "as_of": "2026-12-03",
+  "mode": "business_supplier_research",
+  "suppliers": [
+    {
+      "id": "leaf-01",
+      "name": "My Album Zone",
+      "location": "B.Narayanapura, Bengaluru; also Chittoor",
+      "location_evidence": "Own product/footer:Shop348,1stFloor,betweenCauveryWaterTankandHanumanTemple,B.Narayanapura560016",
+      "product": "Photo engraved on real Pipal leaf",
+      "leaf_type": "Natural treated Pipal",
+      "process": "Laser photo engraving; seller claim",
+      "custom_text_status": "Optional100-character text field; location on leaf versus surround needs confirmation",
+      "frame_included": true,
+      "frame_material": "Fibre/acrylic sheet front; frame described premium",
+      "dimensions": "8x12in frame, about203x305mm; outside compact100x150mm brief",
+      "advertised_price": 1200,
+      "currency": "INR",
+      "price_basis": "Retail displayRs1200/Rs1500reference; tax inclusion unverified; shippingextra",
+      "availability": "Not transaction verified",
+      "lead_time": "Leaf production not established; generic same-day claims not adopted",
+      "shipping": "IndiaPost/Professional/DTDC,3–7working-day transit; Bangalorehyperlocalextra; charges confirmed withorder",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Seller says no refunds afterprinted/ready; no courierdamage/delayrefund. Cancellation seekwithin1hour; no legal assessment.",
+      "public_contact": "+91 9986205444; myalbumzone2020@gmail.com",
+      "source_urls": [
+        "https://www.myalbumzone.com/products/leaf-art-photo-engraved-on-pupil-leaf",
+        "https://www.myalbumzone.com/shipping-policy",
+        "https://www.myalbumzone.com/refund-policy",
+        "https://www.myalbumzone.com/categories/bulk-orders-personalized-return-gifts"
+      ],
+      "source_ids": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ],
+      "confidence": "seller_claim_primary",
+      "limitations": [
+        "Photo artwork differs from short handwritten phrase",
+        "No compact quote or bulk capacity",
+        "No checkout or accepted sample"
+      ]
+    },
+    {
+      "id": "leaf-02",
+      "name": "OmCarve Laser Crafts",
+      "location": "Yelahanka, Bengaluru",
+      "location_evidence": "Official indexed homepage names YelahankaBengaluru",
+      "product": "Bespoke natural leaf art",
+      "leaf_type": "Natural leaves, seller claim",
+      "process": "CO2laser engraving, bespoke artwork approval",
+      "custom_text_status": "Photo/name/sketch custom design offered; exact phrase-only leaf not proved",
+      "frame_included": true,
+      "frame_material": "Indexed natural leaf framed portrait shown; material not established",
+      "dimensions": "Not disclosed",
+      "advertised_price": null,
+      "currency": "INR",
+      "price_basis": "Quote required",
+      "availability": "Not transaction verified",
+      "lead_time": "Generic mostorders3–5days; not leaf-specific",
+      "shipping": "IndexedIndia shipping promise; rateunknown",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "+91 9663075125; craftbyomcarve@gmail.com",
+      "source_urls": [
+        "https://omcarvelasercrafts.com/"
+      ],
+      "source_ids": [
+        "L05"
+      ],
+      "confidence": "primary_indexed",
+      "limitations": [
+        "Direct site open failed",
+        "No price, exactunitaddress, leafsize or capacity",
+        "No handwriting proof"
+      ]
+    },
+    {
+      "id": "leaf-03",
+      "name": "Giggling Gifts",
+      "location": "India; workshop city unknown",
+      "location_evidence": "Own India-delivery storefront; city not established",
+      "product": "Hand-carved Peepal portrait with optional wording",
+      "leaf_type": "Natural Peepal",
+      "process": "Seller says fully hand-carved",
+      "custom_text_status": "Explicit wording ONLEAF for extra; matched singlewall variant addsRs150",
+      "frame_included": true,
+      "frame_material": "Acrylic frame;wall/tabletop variants",
+      "dimensions": "Not disclosed",
+      "advertised_price": 1949,
+      "currency": "INR",
+      "price_basis": "SinglewallWITHwordingRs1949; withoutRs1799; tabletopwithwordRs2149; couplewallwithwordRs2299/tableRs2599; taxincluded",
+      "availability": "InStocklabel and AddToCart exposed; not checkoutverified; stale calendar/template text",
+      "lead_time": "Dispatch5–6days; totalleafart12–15days stated",
+      "shipping": "FreeIndia shipping",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Customleafartno-return/refund wording; issuecontactroute; no precise damage-window established",
+      "public_contact": "+91 9079043696; hello@gigglinggifts.com",
+      "source_urls": [
+        "https://gigglinggifts.com/products/leaf-art-portrait"
+      ],
+      "source_ids": [
+        "L06"
+      ],
+      "confidence": "seller_claim_primary",
+      "limitations": [
+        "Baseprice not a standaloneword-only quote",
+        "Exactdimensions not disclosed",
+        "Lifetimeclaimnotverified",
+        "Page contains recurring/deferred template language; one-time terms need confirmation"
+      ]
+    },
+    {
+      "id": "leaf-04",
+      "name": "Giftophile",
+      "location": "India; city unknown",
+      "location_evidence": "Ownsite MadeInIndia/PanIndia claim",
+      "product": "Laser-engraved chemically preserved framed leaf",
+      "leaf_type": "Natural Peepal, sellerclaim",
+      "process": "Chemicalpreservation+laserengraving",
+      "custom_text_status": "Textinput/cleartextinstructions; exactphraseplacement sample required",
+      "frame_included": true,
+      "frame_material": "Sellerdescribesglassframewithwoodenfinish",
+      "dimensions": "Not disclosed",
+      "advertised_price": 699,
+      "currency": "INR",
+      "price_basis": "RetailRs699sale/Rs1249reference; taxes/shippingnotfullyresolved",
+      "availability": "ContradictorySoldOut/LowStock9/AddToCart",
+      "lead_time": "1–2business-dayproduction+4–5business-daytransit",
+      "shipping": "BannerfreeoverRs399; calculatedatcheckoutlinealso present; noPINtested",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "No generalcustomreturns; reportdamage/defect24hwithunboxingvideoforreplacement",
+      "public_contact": "OfficialWhatsApplinkonproduct",
+      "source_urls": [
+        "https://giftophile.com/products/laser-engraved-preserved-leaf-art-personalized"
+      ],
+      "source_ids": [
+        "L07"
+      ],
+      "confidence": "seller_claim_primary",
+      "limitations": [
+        "Sizeunknown",
+        "No validatedlifetimepreservation",
+        "No bulkprice or actualstockconfirmation"
+      ]
+    },
+    {
+      "id": "leaf-05",
+      "name": "BBD Gifts",
+      "location": "Ravulapalem, EastGodavari, AndhraPradesh533238",
+      "location_evidence": "Owncontact1-183RavulapaduMainRoad",
+      "product": "Real Raavi photo leaf plus messageleaf",
+      "leaf_type": "Natural preserved Raavi",
+      "process": "Sellerhandcrafted/etchedart; penhandwritingnotestablished",
+      "custom_text_status": "Dedicated messageleafexplicitlyincluded",
+      "frame_included": true,
+      "frame_material": "Transparent, polymer/glassnotdisclosed",
+      "dimensions": "11x14in frame, two11inleaves;about279x356mm",
+      "advertised_price": 3700,
+      "currency": "INR",
+      "price_basis": "Model1singlephoto+messageRs3700/Rs4400reference;couple+messageRs4000;threeleafRs5100",
+      "availability": "Not transaction verified",
+      "lead_time": "10–15working-daymaking",
+      "shipping": "FreeacrossIndia",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Customitemsno generalreturns; damage/defectreplacementwithuncutvideo; outofstockrefund5–7bankdays",
+      "public_contact": "Bulk+91 9177509388;support+91 9492890635;giftsbbd@gmail.com",
+      "source_urls": [
+        "https://bbdgifts.com/products/customized-leaf-art-frame",
+        "https://bbdgifts.com/pages/refund-policy",
+        "https://bbdgifts.com/pages/contact"
+      ],
+      "source_ids": [
+        "L08",
+        "L09",
+        "L10"
+      ],
+      "confidence": "seller_claim_primary",
+      "limitations": [
+        "Muchlarger thancompactkit",
+        "No shortphrase-onlybulkquote",
+        "Forevercolour/decayclaimnotverified"
+      ]
+    },
+    {
+      "id": "leaf-06",
+      "name": "Lsk Creations via DIY Baazar",
+      "location": "Not established",
+      "location_evidence": "Not established",
+      "product": "Framed customised carved leaf",
+      "leaf_type": "Originalleaf sellerclaim",
+      "process": "Handcraftedcarving indexed",
+      "custom_text_status": "Photoorquoteupload/MessageforSeller; exacttextplacementunknown",
+      "frame_included": true,
+      "frame_material": "Not disclosed",
+      "dimensions": "Not disclosed",
+      "advertised_price": 1299,
+      "currency": "INR",
+      "price_basis": "IndexedRs1299special/Rs2165reference; not openedtransaction",
+      "availability": "IndexedInStock; deliverybannerpastdated",
+      "lead_time": "Not disclosed",
+      "shipping": "Not disclosed",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "MarketplaceMessageforSeller",
+      "source_urls": [
+        "https://diybaazar.com/framed-leafs-artcustomised-leaf-art?cuid=facaf654ffe449789ad7476c0ab33d80&puid=09c635313eee4e60a30aa66e07775807&vuid=053e9ac9d4f84749a4299ad089c16558"
+      ],
+      "source_ids": [
+        "L11"
+      ],
+      "confidence": "seller_marketplace_indexed",
+      "limitations": [
+        "Directpage retrievalfailed",
+        "Sellerworkshopcity/size/termsunknown",
+        "No bulkquote"
+      ]
+    },
+    {
+      "id": "leaf-07",
+      "name": "Aralikale / Jagadish",
+      "location": "KanakapuraRoad/JP Nagar, Bengaluru, historicalreporting",
+      "location_evidence": "LBBprofile and2020WhatsHotarticle, notcurrentverifiedaddress",
+      "product": "Dried Peepal leaf decor, frames and custom products",
+      "leaf_type": "Paper-thin driedPeepal;dyedpastelsdescribed",
+      "process": "Handmadeleafcraft;oldreportthree-monthprocessingnotcurrentleadtime",
+      "custom_text_status": "Customproductsofferedhistorically; noverifiedphrase-onleaf",
+      "frame_included": null,
+      "frame_material": "Not disclosed",
+      "dimensions": "Not disclosed",
+      "advertised_price": null,
+      "currency": "INR",
+      "price_basis": "HistoricalRs150-onwardsaccessories; NOframedwrittenleafquote",
+      "availability": "Not transaction verified",
+      "lead_time": "Not disclosed",
+      "shipping": "Not disclosed",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "Historicalpublic+91 9845027539",
+      "source_urls": [
+        "https://lbb.in/bangalore/leaf-art-aralikale-by-jagadish/",
+        "https://www.whatshot.in/amp/bangalore/peepal-aralikale-leaf-art-c-18185"
+      ],
+      "source_ids": [
+        "L12",
+        "L13"
+      ],
+      "confidence": "historical_editorial_lead",
+      "limitations": [
+        "Reconfirmoperationbeforevisit",
+        "Priceappliesmixedaccessories",
+        "No stock/currentcapacity/quote"
+      ]
+    },
+    {
+      "id": "leaf-08",
+      "name": "Art by Somesh",
+      "location": "Noida/DelhiNCR; providerprofile",
+      "location_evidence": "Providerprofileonmytribe;directretrievalfailed",
+      "product": "Single-subject hand-carved treatedPeepalportrait",
+      "leaf_type": "CuredtreatedPeepal",
+      "process": "Scalpelnegative-spacecarving;preservationsprayclaim",
+      "custom_text_status": "Photo-basedart; wordingnotestablished",
+      "frame_included": true,
+      "frame_material": "Double-glassfloatingframe",
+      "dimensions": "A4orA5frame;outerdimensionsnotgiven",
+      "advertised_price": 2200,
+      "currency": "INR",
+      "price_basis": "ProviderindicativeRs2200–3500/artwork;NOTbindingquote",
+      "availability": "Not transaction verified",
+      "lead_time": "Profile5–7days",
+      "shipping": "Not disclosed",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "Providerprofileenquiryroute;nonecontacted",
+      "source_urls": [
+        "https://mytribe.in/artbysomesh/mural-painting-specialty-crafts"
+      ],
+      "source_ids": [
+        "L14"
+      ],
+      "confidence": "provider_profile_indexed",
+      "limitations": [
+        "Notliteralhandwrittenphrase",
+        "No acceptedquote/terms/stock",
+        "No bulkcapacity"
+      ]
+    },
+    {
+      "id": "leaf-09",
+      "name": "Trppaadam Handicrafts",
+      "location": "BethanyAshram,Pazhakutty,Nedumangadu,Trivandrum695561,Kerala",
+      "location_evidence": "Ownworkshopsiteaddress",
+      "product": "Hand-painted Peepal leaf greetingcards;bulkorders",
+      "leaf_type": "Naturalwater-curedskeletonPeepalleaf",
+      "process": "Hand-drawingandpaintonleaf;cardmounting/protectivesleeve",
+      "custom_text_status": "Custominsideprinted/handwrittengreetingsverified; NOTcustomwritingonleaf",
+      "frame_included": false,
+      "frame_material": "Greetingcardandsleeve, notframe",
+      "dimensions": "Not disclosed",
+      "advertised_price": null,
+      "currency": "INR",
+      "price_basis": "Quote required",
+      "availability": "Not transaction verified",
+      "lead_time": "Not disclosed",
+      "shipping": "ParcelorKeralapickup;nofixedtime/price",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "+91 9400236877 /0472 2802423; officialcontact",
+      "source_urls": [
+        "https://trppaadam.in/handicrafts"
+      ],
+      "source_ids": [
+        "L15"
+      ],
+      "confidence": "seller_claim_primary",
+      "limitations": [
+        "Potentialleaf/artisanrouteonly",
+        "Frameandtext-onleafneeddevelopment",
+        "No disclosedprice or largebatchcapacity"
+      ]
+    },
+    {
+      "id": "leaf-10",
+      "name": "J’s Quill / KC Janardhan",
+      "location": "#13,FortDStreet,Fort,Bengaluru560002",
+      "location_evidence": "Ownsiteaddress",
+      "product": "Professionalcalligraphyservice",
+      "leaf_type": "No verifiedleafproduct",
+      "process": "Handlettering/calligraphyservicesforcorporateevents/weddings",
+      "custom_text_status": "Bespokeletteringcapability; leafsubstrateworknotverified",
+      "frame_included": false,
+      "frame_material": "Not disclosed",
+      "dimensions": "Not disclosed",
+      "advertised_price": null,
+      "currency": "INR",
+      "price_basis": "Quote required",
+      "availability": "Not transaction verified",
+      "lead_time": "Not disclosed",
+      "shipping": "Not disclosed",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "+91 9845186482 /08040971996;contact@jsquill.com",
+      "source_urls": [
+        "https://jsquill.com/"
+      ],
+      "source_ids": [
+        "L16"
+      ],
+      "confidence": "primary_service_lead",
+      "limitations": [
+        "Quote/prototypepartnernotfinishedleafsupplier",
+        "No leaf-specificprice/material/throughput"
+      ]
+    },
+    {
+      "id": "leaf-11",
+      "name": "Madewall",
+      "location": "ElectronicCity,Bengaluru560100",
+      "location_evidence": "Ownworkshop/contactpage",
+      "product": "Customframingphysicalartworksandkeepsakes",
+      "leaf_type": "No leaf included",
+      "process": "Framing;leafmountingnotvalidated",
+      "custom_text_status": "Doesnotprovideverifiedleafwriting",
+      "frame_included": true,
+      "frame_material": "Not disclosed",
+      "dimensions": "DisplayedXSphoto+frameupto5x7in;leafouterquoteneeded",
+      "advertised_price": 599,
+      "currency": "INR",
+      "price_basis": "DigitalphotoPRINT+FRAMEdisplayRs599; NOTframe-only/leafquote",
+      "availability": "Not transaction verified",
+      "lead_time": "Mostframes2–4businessdays+2–6delivery",
+      "shipping": "BengalurupickupRs350orfreeaboveRs5000;dropoffnopickupfee;India shipping",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Customnochangeofmind; reportdamage/wrong/defect48h;refund5–7businessdaysifapproved",
+      "public_contact": "+91 9108259764;madewall19@gmail.com",
+      "source_urls": [
+        "https://madewall.com/photo-framing-bangalore",
+        "https://madewall.com/pricing",
+        "https://madewall.com/returns"
+      ],
+      "source_ids": [
+        "L17",
+        "L18",
+        "L19"
+      ],
+      "confidence": "primary_service_lead",
+      "limitations": [
+        "Leaf-specificspacer/mount/frame-onlyrateunknown",
+        "No batchprice/capacity"
+      ]
+    },
+    {
+      "id": "leaf-12",
+      "name": "Trig Agency",
+      "location": "ThirupalyaMainRoad,Bommasandra,Bengaluru560100",
+      "location_evidence": "Ownservicepageheader",
+      "product": "UV-printedacrylicfloatingdisplays",
+      "leaf_type": "Printedimage/natural leafnotincluded",
+      "process": "DirectUVprinting,3–8mmacrylic,standoffsorLEDbase",
+      "custom_text_status": "Artworkprinting; realleafenclosurenotverified",
+      "frame_included": false,
+      "frame_material": "Importedcastacrylic3–8mm",
+      "dimensions": "Listedcustomsizesfrom8x10in;no100x150mmoffer",
+      "advertised_price": 550,
+      "currency": "INR",
+      "price_basis": "INRperSQUAREFOOTprintedacrylic; NOTunitframequote",
+      "availability": "Not transaction verified",
+      "lead_time": "Header24hExpressdispatchclaimnotleafspecific",
+      "shipping": "Not disclosed",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "+91 8660231532;trigagencybengaluru@gmail.com",
+      "source_urls": [
+        "https://trig.agency/acrylic-photo-frame.html"
+      ],
+      "source_ids": [
+        "L20"
+      ],
+      "confidence": "primary_adjacent_service",
+      "limitations": [
+        "Cannotarea-scaleintoaminiatureleaf-framequote",
+        "Minimumpieces/setup/cavity/spacerunknown"
+      ]
+    },
+    {
+      "id": "leaf-13",
+      "name": "IKEA India compact-frame benchmark",
+      "location": "India storefront;Bengalurustocknotverified",
+      "location_evidence": "OfficialIndiaPDP;notalocalcustommanufacturer",
+      "product": "FISKBO10x15cm;RODALM10x15cmalternate",
+      "leaf_type": "No leaf included",
+      "process": "Ready-madeframeonly",
+      "custom_text_status": "Noleafwriting",
+      "frame_included": true,
+      "frame_material": "FISKBO:fibreboard/paperfoil+polystyrenefront;RODALMpaperPH-neutralmount+polystyrenefront",
+      "dimensions": "FISKBO10x15cmpicture,OUTER13x18x1cm;packaged0.11kg. RODALM8x12cmwithmount/10x15without",
+      "advertised_price": 119,
+      "currency": "INR",
+      "price_basis": "FISKBOretailRs119incltax; RODALMretailRs249incltax;deliveryextraunlesseligibleoffer",
+      "availability": "PDPCheckingavailability;noPINorstockchecked",
+      "lead_time": "Not disclosed",
+      "shipping": "OfficialpagefreeonlineaboveRs1999;noactualdeliveryquote",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Page365dayreturnsubjectterms;modifiedleafassemblyeligibilityunknown",
+      "public_contact": "OfficialIKEAIndiastore/contact",
+      "source_urls": [
+        "https://www.ikea.com/in/en/p/fiskbo-frame-white-20297420/",
+        "https://www.ikea.com/in/en/p/roedalm-frame-white-70550032/"
+      ],
+      "source_ids": [
+        "L21",
+        "L22"
+      ],
+      "confidence": "seller_claim_primary_component",
+      "limitations": [
+        "Pictureopeningnotouterdimensions",
+        "No botanicalmountingvalidation",
+        "No bulkstockorcommercialquote"
+      ]
+    },
+    {
+      "id": "leaf-14",
+      "name": "K K Enterprises",
+      "location": "Ulhasnagar,Thane,Maharashtra421003",
+      "location_evidence": "Ownseller-hostedpageGST27AASFK5572H1ZR,addressShop1C-4/13AshokaTower",
+      "product": "4x6inacrylicdeskframe;LEDalternate",
+      "leaf_type": "No leaf included",
+      "process": "Acrylicphoto/sublimationframe;openingcavityunverified",
+      "custom_text_status": "No leafwriting",
+      "frame_included": true,
+      "frame_material": "Acrylic",
+      "dimensions": "4x6in;LEDapprox4x6,10mmthickness",
+      "advertised_price": 125,
+      "currency": "INR",
+      "price_basis": "ListedRs125/pieceMOQ2;LEDRs250MOQ3;tax/freightunknown",
+      "availability": "Not transaction verified",
+      "lead_time": "Not disclosed",
+      "shipping": "Not disclosed",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "HiteshAhuja;officialform;08047553167routednumber",
+      "source_urls": [
+        "https://www.kkenterprisesindia.in/acrylic-photo-frames.html"
+      ],
+      "source_ids": [
+        "L23"
+      ],
+      "confidence": "supplier_hosted_listing",
+      "limitations": [
+        "Notacceptedlargevolumequote",
+        "Mustconfirmleafspacers/stand/mount",
+        "1000/3000/9000capacityunknown"
+      ]
+    },
+    {
+      "id": "leaf-15",
+      "name": "Faizeen.in / The Leaf Art",
+      "location": "India delivery;workshopcityunknown",
+      "location_evidence": "OwnsiteIndia-deliveryclaim",
+      "product": "LeafEngravingArtentrypluswoodenengravedframes",
+      "leaf_type": "Unresolved:siteprimarilydescribeswood/botanicalmotifs",
+      "process": "Laserengraving;actualnaturalleafnotestablished",
+      "custom_text_status": "Customsizes/personalisationoffered,substrateunproved",
+      "frame_included": null,
+      "frame_material": "Not disclosed",
+      "dimensions": "Not disclosed",
+      "advertised_price": null,
+      "currency": "INR",
+      "price_basis": "Quote required",
+      "availability": "Not transaction verified",
+      "lead_time": "Not disclosed",
+      "shipping": "Not disclosed",
+      "bulk_pricing": {
+        "1000": null,
+        "3000": null,
+        "9000": null,
+        "status": "No published accepted quantity quote"
+      },
+      "returns": "Not established",
+      "public_contact": "OfficialWhatsApp/Instagramlinks;makerAnasSidnamed",
+      "source_urls": [
+        "https://faizeen.in/"
+      ],
+      "source_ids": [
+        "L24"
+      ],
+      "confidence": "conditional_unverified_substrate",
+      "limitations": [
+        "DoNOTclassifyasconfirmednatural-leafsupplier",
+        "No price/dimensions/terms/capacity"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "L01",
+      "url": "https://www.myalbumzone.com/products/leaf-art-photo-engraved-on-pupil-leaf",
+      "title": "My Album Zone natural Pipal leaf engraving",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "L02",
+      "url": "https://www.myalbumzone.com/shipping-policy",
+      "title": "My Album Zone shipping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "L03",
+      "url": "https://www.myalbumzone.com/refund-policy",
+      "title": "My Album Zone refund policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "L04",
+      "url": "https://www.myalbumzone.com/categories/bulk-orders-personalized-return-gifts",
+      "title": "My Album Zone bulk category",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "access_limit": "Category exists but no bulk leaf quotation"
+    },
+    {
+      "id": "L05",
+      "url": "https://omcarvelasercrafts.com/",
+      "title": "OmCarve leaf art and Yelahanka contact",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand_indexed",
+      "access_limit": "Primary indexed page text; direct open failed"
+    },
+    {
+      "id": "L06",
+      "url": "https://gigglinggifts.com/products/leaf-art-portrait",
+      "title": "Giggling natural leaf portrait variant table",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "L07",
+      "url": "https://giftophile.com/products/laser-engraved-preserved-leaf-art-personalized",
+      "title": "Giftophile framed preserved leaf",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "L08",
+      "url": "https://bbdgifts.com/products/customized-leaf-art-frame",
+      "title": "BBD real Raavi photo and message leaf frame",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "L09",
+      "url": "https://bbdgifts.com/pages/refund-policy",
+      "title": "BBD refund policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "L10",
+      "url": "https://bbdgifts.com/pages/contact",
+      "title": "BBD contact",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_contact",
+      "access_limit": ""
+    },
+    {
+      "id": "L11",
+      "url": "https://diybaazar.com/framed-leafs-artcustomised-leaf-art?cuid=facaf654ffe449789ad7476c0ab33d80&puid=09c635313eee4e60a30aa66e07775807&vuid=053e9ac9d4f84749a4299ad089c16558",
+      "title": "Lsk framed leaf via DIY Baazar",
+      "accessed": "2026-12-03",
+      "evidence_type": "seller_marketplace_indexed",
+      "access_limit": "Direct retrieval failed; indexed offer and old delivery dates"
+    },
+    {
+      "id": "L12",
+      "url": "https://lbb.in/bangalore/leaf-art-aralikale-by-jagadish/",
+      "title": "Aralikale Bengaluru leaf art profile",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial",
+      "access_limit": "Article age unclear; recent crawl is not proof of current operation"
+    },
+    {
+      "id": "L13",
+      "url": "https://www.whatshot.in/amp/bangalore/peepal-aralikale-leaf-art-c-18185",
+      "title": "Aralikale dated July2020 reporting",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial_historical",
+      "access_limit": ""
+    },
+    {
+      "id": "L14",
+      "url": "https://mytribe.in/artbysomesh/mural-painting-specialty-crafts",
+      "title": "Art by Somesh treated Peepal portrait",
+      "accessed": "2026-12-03",
+      "evidence_type": "provider_profile_indexed",
+      "access_limit": "Direct open failed; indicative provider range not quote"
+    },
+    {
+      "id": "L15",
+      "url": "https://trppaadam.in/handicrafts",
+      "title": "Trppaadam cured Peepal leaf cards and bulk orders",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_workshop",
+      "access_limit": ""
+    },
+    {
+      "id": "L16",
+      "url": "https://jsquill.com/",
+      "title": "J’s Quill Bengaluru professional calligraphy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "access_limit": ""
+    },
+    {
+      "id": "L17",
+      "url": "https://madewall.com/photo-framing-bangalore",
+      "title": "Madewall physical artworks and keepsakes",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_service",
+      "access_limit": ""
+    },
+    {
+      "id": "L18",
+      "url": "https://madewall.com/pricing",
+      "title": "Madewall print and frame pricing",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_price_list",
+      "access_limit": ""
+    },
+    {
+      "id": "L19",
+      "url": "https://madewall.com/returns",
+      "title": "Madewall returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "L20",
+      "url": "https://trig.agency/acrylic-photo-frame.html",
+      "title": "Trig Bengaluru acrylic displays",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_service",
+      "access_limit": ""
+    },
+    {
+      "id": "L21",
+      "url": "https://www.ikea.com/in/en/p/fiskbo-frame-white-20297420/",
+      "title": "IKEA FISKBO10x15cm",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "L22",
+      "url": "https://www.ikea.com/in/en/p/roedalm-frame-white-70550032/",
+      "title": "IKEA RODALM10x15cm",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "L23",
+      "url": "https://www.kkenterprisesindia.in/acrylic-photo-frames.html",
+      "title": "K K Enterprises4x6acrylic frame",
+      "accessed": "2026-12-03",
+      "evidence_type": "supplier_hosted_marketplace",
+      "access_limit": ""
+    },
+    {
+      "id": "L24",
+      "url": "https://faizeen.in/",
+      "title": "Faizeen leaf and wood engraving",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "access_limit": "Natural leaf material not sufficiently established"
+    },
+    {
+      "id": "L25",
+      "url": "https://www.rhs.org.uk/science/conservation-biodiversity/conserving-garden-plants/rhs-herbarium/pressing-and-collecting-samples",
+      "title": "RHS pressing plant specimens",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "L26",
+      "url": "https://brahmsonline.kew.org/Content/Projects/msbp/resources/Training/15-making-herbarium-specimens.pdf",
+      "title": "Kew herbarium specimens drying",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "L27",
+      "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/framing-works-art-paper.html",
+      "title": "CCI framing works on paper and complex leaf materials",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "L28",
+      "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/glazing-materials-framing-works-paper.html",
+      "title": "CCI glazing materials",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "L29",
+      "url": "https://www.nedcc.org/free-resources/preservation-leaflets/4.-storage-and-handling/4.10-matting-and-framing-for-works-on-paper-and-photographs",
+      "title": "NEDCC matting and framing",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "L30",
+      "url": "https://www.instagram.com/gigglinggifts/",
+      "title": "Giggling official Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "access_limit": "Native page inaccessible"
+    },
+    {
+      "id": "L31",
+      "url": "https://twitter.com/gigglinggifts",
+      "title": "Giggling official Twitter",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "access_limit": "Empty retrieved feed; no sentiment sample"
+    },
+    {
+      "id": "L32",
+      "url": "https://www.reddit.com/r/arthelp/comments/xnx46b/",
+      "title": "Leaf preservation colour-loss discussion",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report_indexed",
+      "access_limit": "Full page inaccessible; indexed anecdote"
+    },
+    {
+      "id": "L33",
+      "url": "https://www.reddit.com/r/bookbinding/comments/1y7sexw/ode_to_autumn_with_real_leaves/",
+      "title": "Bookbinding with real leaf and paint marker",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report_indexed",
+      "access_limit": "Full page inaccessible; indexed anecdote"
+    },
+    {
+      "id": "L34",
+      "url": "https://dsource.in/resource/leaf-art-painting-warangal/products",
+      "title": "NID Warangal leaf painting craft context",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical_historical",
+      "access_limit": "Historical Rs25–40 is not a current quote"
+    }
+  ],
+  "cost_scenarios": [
+    {
+      "label": "Legacytarget",
+      "leaf_frame_input_INR": 108,
+      "kit_cogs_INR": 750,
+      "checkout_INR": 3000,
+      "net_revenue_INR": 2542.37,
+      "contribution_INR": 1091.57,
+      "contribution_margin_percent": 42.94,
+      "status": "proposed_unquoted",
+      "assumptions": "Otherkit642;18%outputtaxsensitivity;2.36%checkoutgateway;230fulfilment/exceptions;400CAC;extraassembly/inwardfreight/taxesunmodelled",
+      "method": "3000/1.18 -(642+leafcost) -3000*0.0236 -230 -400"
+    },
+    {
+      "label": "Giftophileretail",
+      "leaf_frame_input_INR": 699,
+      "kit_cogs_INR": 1341,
+      "checkout_INR": 3000,
+      "net_revenue_INR": 2542.37,
+      "contribution_INR": 500.57,
+      "contribution_margin_percent": 19.69,
+      "status": "seller_price_not_equivalent",
+      "assumptions": "Otherkit642;18%outputtaxsensitivity;2.36%checkoutgateway;230fulfilment/exceptions;400CAC;extraassembly/inwardfreight/taxesunmodelled",
+      "method": "3000/1.18 -(642+leafcost) -3000*0.0236 -230 -400"
+    },
+    {
+      "label": "MyAlbumretail",
+      "leaf_frame_input_INR": 1200,
+      "kit_cogs_INR": 1842,
+      "checkout_INR": 3000,
+      "net_revenue_INR": 2542.37,
+      "contribution_INR": -0.43,
+      "contribution_margin_percent": -0.02,
+      "status": "seller_price_not_equivalent",
+      "assumptions": "Otherkit642;18%outputtaxsensitivity;2.36%checkoutgateway;230fulfilment/exceptions;400CAC;extraassembly/inwardfreight/taxesunmodelled",
+      "method": "3000/1.18 -(642+leafcost) -3000*0.0236 -230 -400"
+    },
+    {
+      "label": "Gigglingwallwordingretail",
+      "leaf_frame_input_INR": 1949,
+      "kit_cogs_INR": 2591,
+      "checkout_INR": 3000,
+      "net_revenue_INR": 2542.37,
+      "contribution_INR": -749.43,
+      "contribution_margin_percent": -29.48,
+      "status": "seller_price_not_equivalent",
+      "assumptions": "Otherkit642;18%outputtaxsensitivity;2.36%checkoutgateway;230fulfilment/exceptions;400CAC;extraassembly/inwardfreight/taxesunmodelled",
+      "method": "3000/1.18 -(642+leafcost) -3000*0.0236 -230 -400"
+    },
+    {
+      "label": "FISKBOpluslegacy18leaf",
+      "leaf_frame_input_INR": 137,
+      "kit_cogs_INR": 779,
+      "checkout_INR": 3000,
+      "net_revenue_INR": 2542.37,
+      "contribution_INR": 1062.57,
+      "contribution_margin_percent": 41.79,
+      "status": "mixed_observed_frame_unquoted_leaf",
+      "assumptions": "Otherkit642;18%outputtaxsensitivity;2.36%checkoutgateway;230fulfilment/exceptions;400CAC;extraassembly/inwardfreight/taxesunmodelled",
+      "method": "3000/1.18 -(642+leafcost) -3000*0.0236 -230 -400"
+    },
+    {
+      "label": "RODALMpluslegacy18leaf",
+      "leaf_frame_input_INR": 267,
+      "kit_cogs_INR": 909,
+      "checkout_INR": 3000,
+      "net_revenue_INR": 2542.37,
+      "contribution_INR": 932.57,
+      "contribution_margin_percent": 36.68,
+      "status": "mixed_observed_frame_unquoted_leaf",
+      "assumptions": "Otherkit642;18%outputtaxsensitivity;2.36%checkoutgateway;230fulfilment/exceptions;400CAC;extraassembly/inwardfreight/taxesunmodelled",
+      "method": "3000/1.18 -(642+leafcost) -3000*0.0236 -230 -400"
+    }
+  ],
+  "open_questions": [
+    "Literalintactdriedleafwithhandwritten5–8wordphrase:acceptedphysicalsampleandquote",
+    "Exactouterframe,cavity/glazing,stand,mountandweight",
+    "Repeatedphraseversuspersonalnamescost",
+    "Acceptedleafyield,drying/cure,writingminutes,reject/remakeresponsibility",
+    "1000/3000/9000acceptedunitprices,tax,inwardfreight,paymenttermsandoutputperday",
+    "Customtextplacement:leafversusframebacking",
+    "Currentoperation/locationandstockforhistorical/indexedleads",
+    "Humidity/light/inkcompatibility;noifetimeguaranteewithoutevidence"
+  ],
+  "coverage_limits": [
+    "No contact, order or physical test",
+    "No acceptedlargevolumequote",
+    "NativeInstagram/Xbuyerreviewcorpusinaccessible",
+    "Mostfinishedoffersarecarved/engravedportraits,notpen-handwrittenintactleaves",
+    "Stocklabelsanddynamicdeliverytemplatesnottrustedascapacity"
+  ],
+  "reviews_social": [
+    {
+      "source_ids": [
+        "L06"
+      ],
+      "observation": "Sellerhosted40reviews;visiblepositiveappearance/packingcomments;notindependentaudit"
+    },
+    {
+      "source_ids": [
+        "L30",
+        "L31"
+      ],
+      "observation": "Instagraminaccessible;Twitterreturnedemptyfeed"
+    },
+    {
+      "source_ids": [
+        "L32",
+        "L33"
+      ],
+      "observation": "Indexedcustomeranecdotesaboutcolourloss/markeradhesiononly;fullpagesinaccessible;notproductionguidance"
+    }
+  ]
+}

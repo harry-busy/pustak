@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-06",
+  "counts": {
+    "Founders": {
+      "found": 13,
+      "qualified": 12
+    },
+    "Creators": {
+      "found": 60,
+      "qualified": 16
+    }
+  },
+  "distinct_instagram_profiles": 73,
+  "qualified_people": 28,
+  "photo_coverage": 23,
+  "missing_portraits": 5,
+  "missing_city_state": 15,
+  "qualified_niches": {
+    "art": 15,
+    "heritage/craft": 12,
+    "finance": 4,
+    "business": 16,
+    "luxury": 4,
+    "entrepreneurship": 6,
+    "founder personal branding": 2,
+    "aspirational/rich-life": 1,
+    "hospitality": 1
+  },
+  "qualified_states": {
+    "Delhi": 1,
+    "Unspecified": 25,
+    "Assam": 1,
+    "Tamil Nadu": 1
+  },
+  "excluded_legacy": 108,
+  "missing_evidence_proposed": 45,
+  "qualified_cities": {
+    "Delhi": 2,
+    "Not publicly established": 15,
+    "Bengaluru": 2,
+    "Bengaluru / Mumbai": 1,
+    "Ahmedabad": 1,
+    "Kolkata": 1,
+    "Guwahati": 2,
+    "Jaipur": 1,
+    "Mumbai": 1,
+    "Chennai": 2
+  },
+  "missing_state": 25
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Deep Research"
+  short_description: "Research brands for business decisions or sourced articles"
+  default_prompt: "Use $brand-deep-research to investigate the named brand, select business or editorial mode from my purpose, and produce a sourced comparison with clear financial and evidence limits."

@@ -1,0 +1,13 @@
+{
+  "finished_utc": "2026-11-26T08:46:21.759460+00:00",
+  "candidates": 1200,
+  "unique_com_checks": 1200,
+  "com_counts": {
+    "REGISTERED": 1132,
+    "NO_REGISTRATION_RECORD": 68
+  },
+  "in_checks": 0,
+  "in_counts": {},
+  "trademark_clearances": 0,
+  "note": "No record is an RDAP finding, not guaranteed registrability, uniqueness or legal clearance"
+}

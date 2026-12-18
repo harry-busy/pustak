@@ -1,0 +1,1034 @@
+{
+  "variants": [
+    {
+      "id": "as",
+      "name": "Assamese",
+      "autonym": "অসমীয়া",
+      "script": "Assamese (Eastern Nagari)",
+      "word": "পুস্তক",
+      "roman": "Pustak",
+      "where": "Assam",
+      "source": "https://assamesedictionary.org/word/%E0%A6%95%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%AA",
+      "note": "পুথি is another literary word; কিতাপ is the selected general term.",
+      "group": "Eighth Schedule",
+      "slug": "as-assamese",
+      "bookWord": "কিতাপ",
+      "bookReading": "kitap",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "bn",
+      "name": "Bengali",
+      "autonym": "বাংলা",
+      "script": "Bengali (Eastern Nagari)",
+      "word": "পুস্তক",
+      "roman": "Pustak",
+      "where": "West Bengal, Tripura, Assam’s Barak Valley",
+      "source": "https://dictionary.cambridge.org/bn/dictionary/english-bengali/book",
+      "note": "পুস্তক is the formal cognate. The cover uses the ordinary word বই.",
+      "group": "Eighth Schedule",
+      "slug": "bn-bengali",
+      "bookWord": "বই",
+      "bookReading": "boi",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "brx",
+      "name": "Bodo",
+      "autonym": "बर’",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Assam’s Bodoland region",
+      "source": "https://www.asau.ru/files/pdf/1710792.pdf#page=187",
+      "note": "Boro is another English spelling of Bodo.",
+      "group": "Eighth Schedule",
+      "slug": "brx-bodo",
+      "bookWord": "बिजाब",
+      "bookReading": "bijab",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "doi",
+      "name": "Dogri",
+      "autonym": "डोगरी",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Jammu region, Jammu and Kashmir",
+      "source": "https://www.youtube.com/watch?v=nt7QwFYhPz4",
+      "note": "Doordarshan Jammu gives the plural कताबां. Check voice and register with a Dogri editor before print.",
+      "group": "Eighth Schedule",
+      "slug": "doi-dogri",
+      "bookWord": "कताब",
+      "bookReading": "katāb",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "gu",
+      "name": "Gujarati",
+      "autonym": "ગુજરાતી",
+      "script": "Gujarati",
+      "word": "પુસ્તક",
+      "roman": "Pustak",
+      "where": "Gujarat, Dadra and Nagar Haveli and Daman and Diu",
+      "source": "https://www.gujaratilexicon.com/dictionary/gujarati-to-english-translation/%E0%AA%AA%E0%AB%81%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AA%95/",
+      "note": "",
+      "group": "Eighth Schedule",
+      "slug": "gu-gujarati",
+      "bookWord": "પુસ્તક",
+      "bookReading": "pustak",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "hi",
+      "name": "Hindi",
+      "autonym": "हिन्दी",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Across northern and central India and widely elsewhere",
+      "source": "https://dictionary.cambridge.org/dictionary/english-hindi/book",
+      "note": "किताब is also common. पुस्तक is the closest direct brand bridge.",
+      "group": "Eighth Schedule",
+      "slug": "hi-hindi",
+      "bookWord": "पुस्तक",
+      "bookReading": "pustak",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "kn",
+      "name": "Kannada",
+      "autonym": "ಕನ್ನಡ",
+      "script": "Kannada",
+      "word": "ಪುಸ್ತಕ್",
+      "roman": "Pustak",
+      "where": "Karnataka",
+      "source": "https://alar.ink/dictionary/kannada/english/%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95",
+      "note": "",
+      "group": "Eighth Schedule",
+      "slug": "kn-kannada",
+      "bookWord": "ಪುಸ್ತಕ",
+      "bookReading": "pustaka",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "ks",
+      "name": "Kashmiri",
+      "autonym": "کٲشُر",
+      "script": "Perso-Arabic",
+      "word": "پُسْتَک",
+      "roman": "Pustak",
+      "where": "Kashmir Valley, Jammu and Kashmir",
+      "source": "https://journals.ysu.am/JIL/article/download/12469/10493/31117#page=22",
+      "note": "Kashmiri-style form with an initial vowel mark; ک versus Sindhi ڪ. A Perso-Arabic edition, not all Kashmiri orthographies.",
+      "group": "Eighth Schedule",
+      "slug": "ks-kashmiri",
+      "bookWord": "کِتاب",
+      "bookReading": "kitāb",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "kok",
+      "name": "Konkani",
+      "autonym": "कोंकणी",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Goa, coastal Karnataka, Maharashtra and Kerala",
+      "source": "https://irgu.unigoa.ac.in/drs/bitstream/handle/unigoa/4107/Global_Wordnet_Conf_2010.pdf?isAllowed=y&sequence=1#page=2",
+      "note": "Goa's official-use Devanagari choice. Romi and other Konkani script traditions also exist.",
+      "group": "Eighth Schedule",
+      "slug": "kok-konkani",
+      "bookWord": "पुस्तक",
+      "bookReading": "pustak",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "mai",
+      "name": "Maithili",
+      "autonym": "मैथिली",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Northern Bihar, parts of Jharkhand",
+      "source": "https://scert.bihar.gov.in/public/uploads/eresources/MAITHLI.pdf#page=45",
+      "note": "Devanagari edition; Tirhuta is a separate Maithili script tradition. Formal पुस्तक is also attested.",
+      "group": "Eighth Schedule",
+      "slug": "mai-maithili",
+      "bookWord": "पोथी",
+      "bookReading": "pothī",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "ml",
+      "name": "Malayalam",
+      "autonym": "മലയാളം",
+      "script": "Malayalam",
+      "word": "പുസ്തക്",
+      "roman": "Pustak",
+      "where": "Kerala, Mahe, much of Lakshadweep",
+      "source": "https://olam.in/dictionary/english/malayalam/book",
+      "note": "",
+      "group": "Eighth Schedule",
+      "slug": "ml-malayalam",
+      "bookWord": "പുസ്തകം",
+      "bookReading": "pustakam",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "mni",
+      "name": "Manipuri (Meitei)",
+      "autonym": "ꯃꯤꯇꯩꯂꯣꯟ",
+      "script": "Meitei Mayek",
+      "word": "ꯄꯨꯁ꯭ꯇꯛ",
+      "roman": "Pustak",
+      "where": "Manipur, diaspora in Assam and Tripura",
+      "source": "https://ciil.org/primers/Manipuri_Primer.pdf#page=5",
+      "note": "This is the Meitei Mayek edition. Another attested spelling is ꯂꯥꯢꯔꯤꯛ; native editor to choose the print version.",
+      "group": "Eighth Schedule",
+      "slug": "mni-manipuri-meitei",
+      "bookWord": "ꯂꯥꯏꯔꯤꯛ",
+      "bookReading": "lairik",
+      "status": "Phonetic approximation · native review",
+      "brandEvidence": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-13/"
+    },
+    {
+      "id": "mr",
+      "name": "Marathi",
+      "autonym": "मराठी",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Maharashtra, Goa",
+      "source": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AA%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%95&searchhws=yes",
+      "note": "",
+      "group": "Eighth Schedule",
+      "slug": "mr-marathi",
+      "bookWord": "पुस्तक",
+      "bookReading": "pustak",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "ne",
+      "name": "Nepali",
+      "autonym": "नेपाली",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Sikkim, Darjeeling and adjoining West Bengal hills, other Himalayan communities",
+      "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%95%E0%A4%BE%E0%A4%A8%E0%A5%82%E0%A4%A8%E0%A5%80%20%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%95%E0%A5%8B%E0%A4%B6_hsclzr0.pdf#page=167",
+      "note": "किताब is another common option.",
+      "group": "Eighth Schedule",
+      "slug": "ne-nepali",
+      "bookWord": "पुस्तक",
+      "bookReading": "pustak",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "or",
+      "name": "Odia",
+      "autonym": "ଓଡ଼ିଆ",
+      "script": "Odia",
+      "word": "ପୁସ୍ତକ୍",
+      "roman": "Pustak",
+      "where": "Odisha and adjoining regions",
+      "source": "https://sme.odisha.gov.in/or/text-books-for-class-x",
+      "note": "",
+      "group": "Eighth Schedule",
+      "slug": "or-odia",
+      "bookWord": "ପୁସ୍ତକ",
+      "bookReading": "pustaka",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "pa",
+      "name": "Punjabi",
+      "autonym": "ਪੰਜਾਬੀ",
+      "script": "Gurmukhi",
+      "word": "ਪੁਸਤਕ",
+      "roman": "Pustak",
+      "where": "Punjab, Delhi, Haryana, Chandigarh",
+      "source": "https://pnarang.weebly.com/uploads/1/4/5/6/14563640/vocab_f.pdf#page=65",
+      "note": "ਪੁਸਤਕ is the formal cognate. This is the Gurmukhi edition, not a claim Punjabi has one script.",
+      "group": "Eighth Schedule",
+      "slug": "pa-punjabi",
+      "bookWord": "ਕਿਤਾਬ",
+      "bookReading": "kitāb",
+      "status": "Script rendering · proof",
+      "brandEvidence": "https://likhari.net/wp-content/uploads/2023/08/Panjabi-Language-and-Gurmukhi-Script-for-Future-generations.pdf#page=48"
+    },
+    {
+      "id": "sa",
+      "name": "Sanskrit",
+      "autonym": "संस्कृतम्",
+      "script": "Devanagari",
+      "word": "पुस्तक्",
+      "roman": "Pustak",
+      "where": "Pan-Indian literary and educational tradition",
+      "source": "https://avg-sanskrit.org/avgclasses/Books%26PDFs/TextBooks/Devavanipravesika-ocr.pdf#page=95",
+      "note": "Standalone neuter form; पुस्तक is the lexical stem. No claim of a Sanskrit-majority state.",
+      "group": "Eighth Schedule",
+      "slug": "sa-sanskrit",
+      "bookWord": "पुस्तकम्",
+      "bookReading": "pustakam",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "sat",
+      "name": "Santali",
+      "autonym": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "script": "Ol Chiki",
+      "word": "ᱯᱩᱥᱛᱟᱠ",
+      "roman": "Pustak",
+      "where": "Jharkhand, West Bengal, Odisha, Bihar and adjoining regions",
+      "source": "https://openputhi.blogspot.com/2024/05/bidu-chandan-santali-drama.html",
+      "note": "Ol Chiki edition. Other scripts are also used. Compare the [Ministry’s script profile](https://adivaani.tribal.gov.in/languages/sat).",
+      "group": "Eighth Schedule",
+      "slug": "sat-santali",
+      "bookWord": "ᱯᱩᱛᱷᱤ",
+      "bookReading": "puthi",
+      "status": "Phonetic approximation · native review",
+      "brandEvidence": "https://www.unicode.org/charts/PDF/U1C50.pdf"
+    },
+    {
+      "id": "sd-arab",
+      "name": "Sindhi",
+      "autonym": "سنڌي",
+      "script": "Perso-Arabic",
+      "word": "پُسْتَڪ",
+      "roman": "Pustak",
+      "where": "Sindhi communities across India, including in Gujarat, Maharashtra and Rajasthan",
+      "source": "https://dic.sindhila.edu.pk/index.php?txtsrch=%DA%AA%D8%AA%D8%A7%D8%A8",
+      "note": "Also seen fully vocalised ڪِتَابُ. This cover is the unvocalised form.",
+      "group": "Eighth Schedule",
+      "slug": "sd-arab-sindhi",
+      "bookWord": "ڪتاب",
+      "bookReading": "kitāb",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "sd-deva",
+      "name": "Sindhi",
+      "autonym": "सिन्धी",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Sindhi communities across India, including in Gujarat, Maharashtra and Rajasthan",
+      "source": "https://dic.sindhila.edu.pk/index.php?txtsrch=%DA%AA%D8%AA%D8%A7%D8%A8",
+      "note": "Second script for the same scheduled language. Final u vowel follows the cited spelling.",
+      "group": "Eighth Schedule",
+      "slug": "sd-deva-sindhi",
+      "bookWord": "किताबु",
+      "bookReading": "kitābu",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "ta",
+      "name": "Tamil",
+      "autonym": "தமிழ்",
+      "script": "Tamil",
+      "word": "புஸ்தக்",
+      "roman": "Pustak",
+      "where": "Tamil Nadu, Puducherry and Karaikal",
+      "source": "https://www.tamilvu.org/coresite/download/ABC_Tamil.pdf#page=47",
+      "note": "நூல் is a literary alternative, often a work or text.",
+      "group": "Eighth Schedule",
+      "slug": "ta-tamil",
+      "bookWord": "புத்தகம்",
+      "bookReading": "puththagam",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "te",
+      "name": "Telugu",
+      "autonym": "తెలుగు",
+      "script": "Telugu",
+      "word": "పుస్తక్",
+      "roman": "Pustak",
+      "where": "Andhra Pradesh, Telangana, Yanam",
+      "source": "https://dictionary.cambridge.org/us/dictionary/english-telugu/book",
+      "note": "",
+      "group": "Eighth Schedule",
+      "slug": "te-telugu",
+      "bookWord": "పుస్తకం",
+      "bookReading": "pustakam",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "ur",
+      "name": "Urdu",
+      "autonym": "اردو",
+      "script": "Perso-Arabic",
+      "word": "پُسْتَک",
+      "roman": "Pustak",
+      "where": "Used in several states/UTs, including Telangana, Bihar, Uttar Pradesh, Delhi and Jammu and Kashmir",
+      "source": "https://www.rekhtadictionary.com/urdu-meaning-of-book?lang=ur",
+      "note": "Use a more calligraphic Nastaliq choice for print if the native reviewer prefers it. This is a legible Arabic-script digital proof.",
+      "group": "Eighth Schedule",
+      "slug": "ur-urdu",
+      "bookWord": "کتاب",
+      "bookReading": "kitāb",
+      "status": "Script rendering · proof",
+      "brandEvidence": "https://www.rekhta.org/urdudictionary?keyword=pustak&lang=hi"
+    },
+    {
+      "id": "en",
+      "name": "English",
+      "autonym": "English",
+      "script": "Latin",
+      "word": "PUSTAK",
+      "roman": "Pustak",
+      "where": "Nationwide official and educational use, not in the Eighth Schedule",
+      "source": "https://dictionary.cambridge.org/dictionary/english/book",
+      "note": "English edition. The original brand lockup remains PUSTAK.",
+      "group": "English",
+      "slug": "en-english",
+      "bookWord": "Book",
+      "bookReading": "book",
+      "status": "Original Roman spelling"
+    },
+    {
+      "id": "kha",
+      "name": "Khasi",
+      "autonym": "Khasi",
+      "script": "Latin",
+      "word": "PUSTAK",
+      "roman": "Pustak",
+      "where": "Meghalaya",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Khasi-English_dictionary_%28IA_khasienglishdict00singrich%29.pdf#page=59",
+      "note": "Kot is the headword; ka is a noun marker included here.",
+      "group": "Regional addition",
+      "slug": "kha-khasi",
+      "bookWord": "ka kot",
+      "bookReading": "ka kot",
+      "status": "Original Roman spelling"
+    },
+    {
+      "id": "lus",
+      "name": "Mizo",
+      "autonym": "Mizo",
+      "script": "Latin",
+      "word": "PUSTAK",
+      "roman": "Pustak",
+      "where": "Mizoram",
+      "source": "https://mzu.edu.in/NAAC_DVV_2024/3.4.5/Library%20and%20Information%20Science/74.pdf#page=10",
+      "note": "",
+      "group": "Regional addition",
+      "slug": "lus-mizo",
+      "bookWord": "lehkhabu",
+      "bookReading": "lehkhabu",
+      "status": "Original Roman spelling"
+    },
+    {
+      "id": "trp",
+      "name": "Kokborok",
+      "autonym": "Kokborok",
+      "script": "Latin",
+      "word": "PUSTAK",
+      "roman": "Pustak",
+      "where": "Tripura",
+      "source": "https://tripura.gov.in/sites/default/files/Learn%20Kokborok%20Language%20Tripura%20Tribal%20Area%20Autonomous%20District%20Council.pdf#page=25",
+      "note": "Latin-script study. Laihsi is also given. Bengali-script traditions exist. Neither is presented as the sole script.",
+      "group": "Regional addition",
+      "slug": "trp-kokborok",
+      "bookWord": "bijap",
+      "bookReading": "bijap",
+      "status": "Original Roman spelling"
+    },
+    {
+      "id": "nag",
+      "name": "Nagamese",
+      "autonym": "Nagamese",
+      "script": "Latin",
+      "word": "PUSTAK",
+      "roman": "Pustak",
+      "where": "Nagaland and adjoining contact communities",
+      "source": "https://xobdo.org/dic/book",
+      "note": "A contact language, not a substitute for Nagaland’s many distinct languages.",
+      "group": "Regional addition",
+      "slug": "nag-nagamese",
+      "bookWord": "kitab",
+      "bookReading": "kitab",
+      "status": "Original Roman spelling"
+    },
+    {
+      "id": "tcy",
+      "name": "Tulu",
+      "autonym": "ತುಳು",
+      "script": "Kannada",
+      "word": "ಪುಸ್ತಕ್",
+      "roman": "Pustak",
+      "where": "Coastal Karnataka and northern Kerala",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/EnglishTulu_Dictionary_by_Rev._A._Manner_1888.pdf#page=51",
+      "note": "Kannada-script study, not Tulu-Tigalari.",
+      "group": "Regional addition",
+      "slug": "tcy-tulu",
+      "bookWord": "ಪುಸ್ತಕ",
+      "bookReading": "pustaka",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "kfa",
+      "name": "Kodava",
+      "autonym": "Kodava",
+      "script": "Kannada",
+      "word": "ಪುಸ್ತಕ್",
+      "roman": "Pustak",
+      "where": "Kodagu, Karnataka",
+      "source": "https://www.tamildigitallibrary.in/admin/assets/book/TVA_BOK_0018951_A_Grammar_of_Kodagu.pdf#page=55",
+      "note": "Kannada-script study, not a claim of a single Kodava orthography.",
+      "group": "Regional addition",
+      "slug": "kfa-kodava",
+      "bookWord": "ಪುಸ್ತಕ",
+      "bookReading": "pustaka",
+      "status": "Phonetic approximation · native review"
+    },
+    {
+      "id": "hne",
+      "name": "Chhattisgarhi",
+      "autonym": "छत्तीसगढ़ी",
+      "script": "Devanagari",
+      "word": "पुस्तक",
+      "roman": "Pustak",
+      "where": "Chhattisgarh",
+      "source": "https://scert.cg.gov.in/pdf/mle/MLE-Book-5/2-AAkhar%20Kothi%20Hindi%20Chhattisgarhi%20Shabdkosh.pdf#page=41",
+      "note": "The state SCERT dictionary also gives पाँथी.",
+      "group": "Regional addition",
+      "slug": "hne-chhattisgarhi",
+      "bookWord": "किताब",
+      "bookReading": "kitāb",
+      "status": "Script rendering · proof"
+    },
+    {
+      "id": "lbj",
+      "name": "Ladakhi",
+      "autonym": "Ladakhi",
+      "script": "Tibetan",
+      "word": "པུས་ཏག་",
+      "roman": "Pustak",
+      "where": "Ladakh",
+      "source": "https://lacito.cnrs.fr/wp-content/uploads/2023/09/TibeticLangV1_Part3-App12.pdf#page=182",
+      "note": "Codex-style book in the comparative lexicon. One Ladakhi form, not a universal Bhoti word.",
+      "group": "Regional addition",
+      "slug": "lbj-ladakhi",
+      "bookWord": "ཀི་ཏབ་",
+      "bookReading": "kitab",
+      "status": "Phonetic approximation · native review",
+      "brandEvidence": "https://www.unicode.org/charts/PDF/U0F00.pdf"
+    },
+    {
+      "id": "prx",
+      "name": "Purgi / Purik",
+      "autonym": "Purgi",
+      "script": "Tibetan",
+      "word": "པུས་ཏག་",
+      "roman": "Pustak",
+      "where": "Kargil and surrounding parts of Ladakh",
+      "source": "https://lacito.cnrs.fr/wp-content/uploads/2023/09/TibeticLangV1_Part3-App12.pdf#page=182",
+      "note": "Tibetan-script dictionary transcription. Purgi also has other written conventions. The lexicon distinguishes a notebook-specific form.",
+      "group": "Regional addition",
+      "slug": "prx-purgi-purik",
+      "bookWord": "ཤོག་པུ་",
+      "bookReading": "shog-pu",
+      "status": "Phonetic approximation · native review",
+      "brandEvidence": "https://www.unicode.org/charts/PDF/U0F00.pdf"
+    },
+    {
+      "id": "dv",
+      "name": "Mahl / Dhivehi candidate",
+      "autonym": "ދިވެހި",
+      "script": "Thaana",
+      "word": "ޕުސްތަކް",
+      "roman": "Pustak",
+      "where": "Minicoy, Lakshadweep",
+      "source": "https://infomalias.org/2019/04/19/50-popular-books-from-our-libraries-2019/",
+      "note": "Attested Dhivehi form, candidate only for Minicoy Mahal. Needs a Minicoy speaker to approve. [Lakshadweep administration](https://lakshadweep.gov.in/islands/).",
+      "group": "Regional addition",
+      "slug": "dv-mahl-dhivehi-candidate",
+      "bookWord": "ފޮތް",
+      "bookReading": "foiy",
+      "status": "Phonetic approximation · native review",
+      "brandEvidence": "https://www.unicode.org/charts/PDF/U0780.pdf"
+    },
+    {
+      "id": "grt",
+      "name": "Garo",
+      "autonym": "A·chik",
+      "script": "Latin",
+      "word": "PUSTAK",
+      "roman": "Pustak",
+      "where": "Meghalaya, adjoining Assam",
+      "source": "https://cdn-images.prepp.in/public/image/CTET_2023_Paper_1_Question_Paper_and_Answer_Key_PDF_SET_I_Garo_21_Jan_2024__00a69dbe5aee7ec9af7376b7fa68bcdd.pdf#page=2",
+      "note": "This study keeps the orthographic middle dot.",
+      "group": "Regional addition",
+      "slug": "grt-garo",
+      "bookWord": "ki·tap",
+      "bookReading": "ki·tap",
+      "status": "Original Roman spelling"
+    },
+    {
+      "id": "njo",
+      "name": "Ao",
+      "autonym": "Ao",
+      "script": "Latin",
+      "word": "PUSTAK",
+      "roman": "Pustak",
+      "where": "Nagaland, especially Mokokchung",
+      "source": "https://nagaland.nalsa.gov.in/booklets-for-awareness/",
+      "note": "An Ao language edition, not another spelling of Nagamese.",
+      "group": "Regional addition",
+      "slug": "njo-ao",
+      "bookWord": "kaket",
+      "bookReading": "kaket",
+      "status": "Original Roman spelling"
+    }
+  ],
+  "regions": [
+    {
+      "region": "North",
+      "name": "Chandigarh",
+      "type": "Union territory",
+      "languages": "English administration; Hindi and Punjabi commonly spoken",
+      "assets": [
+        "en",
+        "hi",
+        "pa"
+      ],
+      "source": "https://chandigarh.gov.in/sites/default/files/RTI/rti_statscell.pdf#page=7"
+    },
+    {
+      "region": "North",
+      "name": "Delhi",
+      "type": "Union territory",
+      "languages": "Hindi, Punjabi, Urdu and English; many other languages through migration",
+      "assets": [
+        "hi",
+        "pa",
+        "ur",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "North",
+      "name": "Haryana",
+      "type": "State",
+      "languages": "Hindi; Punjabi; Haryanvi is widely spoken",
+      "assets": [
+        "hi",
+        "pa"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "North",
+      "name": "Himachal Pradesh",
+      "type": "State",
+      "languages": "Hindi, Sanskrit; regional Pahari and other local varieties",
+      "assets": [
+        "hi",
+        "sa"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "North",
+      "name": "Jammu and Kashmir",
+      "type": "Union territory",
+      "languages": "Kashmiri, Dogri, Urdu, Hindi and English; Gojri and Pahari are examples of additional spoken languages",
+      "assets": [
+        "ks",
+        "doi",
+        "ur",
+        "hi",
+        "en"
+      ],
+      "source": "https://www.mha.gov.in/jammu-kashmir-ladakh-affairs"
+    },
+    {
+      "region": "North",
+      "name": "Ladakh",
+      "type": "Union territory",
+      "languages": "Bhoti, Purgi, Hindi, Urdu and English in official list; local varieties include Ladakhi and Balti",
+      "assets": [
+        "lbj",
+        "prx",
+        "hi",
+        "ur",
+        "en"
+      ],
+      "source": "https://egazette.gov.in/WriteReadData/2025/263538.pdf#page=2"
+    },
+    {
+      "region": "North",
+      "name": "Punjab",
+      "type": "State",
+      "languages": "Punjabi, Gurmukhi; English in some official uses",
+      "assets": [
+        "pa",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "North",
+      "name": "Uttar Pradesh",
+      "type": "State",
+      "languages": "Hindi and Urdu; also Awadhi, Bhojpuri, Braj and others",
+      "assets": [
+        "hi",
+        "ur"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "North",
+      "name": "Uttarakhand",
+      "type": "State",
+      "languages": "Hindi and Sanskrit; Garhwali, Kumaoni, Jaunsari and others",
+      "assets": [
+        "hi",
+        "sa"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "West",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "type": "Union territory",
+      "languages": "Gujarati, Hindi and English; Marathi, Konkani and local Adivasi languages also occur",
+      "assets": [
+        "gu",
+        "hi",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "West",
+      "name": "Goa",
+      "type": "State",
+      "languages": "Konkani (official Devanagari edition in the pack), Marathi and English; Romi Konkani also used",
+      "assets": [
+        "kok",
+        "mr",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "West",
+      "name": "Gujarat",
+      "type": "State",
+      "languages": "Gujarati and Hindi; also Kutchi and Sindhi communities",
+      "assets": [
+        "gu",
+        "hi",
+        "sd-arab",
+        "sd-deva"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "West",
+      "name": "Maharashtra",
+      "type": "State",
+      "languages": "Marathi and English in public life; Konkani, Urdu and many others",
+      "assets": [
+        "mr",
+        "kok",
+        "ur",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "West",
+      "name": "Rajasthan",
+      "type": "State",
+      "languages": "Hindi; local literary and spoken varieties include Marwari, Mewari and Dhundhari; Sindhi communities",
+      "assets": [
+        "hi",
+        "sd-deva"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "Central",
+      "name": "Chhattisgarh",
+      "type": "State",
+      "languages": "Hindi, Chhattisgarhi and local languages including Gondi and Halbi",
+      "assets": [
+        "hi",
+        "hne"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "Central",
+      "name": "Madhya Pradesh",
+      "type": "State",
+      "languages": "Hindi; Bundeli, Bagheli, Malvi, Nimadi, Bhili, Gondi and others",
+      "assets": [
+        "hi"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "East",
+      "name": "Bihar",
+      "type": "State",
+      "languages": "Hindi and Urdu in official use; Maithili, Bhojpuri, Magahi, Angika and others in everyday use",
+      "assets": [
+        "hi",
+        "ur",
+        "mai"
+      ],
+      "source": "https://biharfoundation.bihar.gov.in/know-your-bihar/art-culture/culture"
+    },
+    {
+      "region": "East",
+      "name": "Jharkhand",
+      "type": "State",
+      "languages": "Hindi, Santali, Mundari, Ho, Kurukh, Nagpuri, Khortha and others",
+      "assets": [
+        "hi",
+        "sat"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "East",
+      "name": "Odisha",
+      "type": "State",
+      "languages": "Odia, Santali and other Indigenous languages; Sambalpuri/Kosali in western Odisha",
+      "assets": [
+        "or",
+        "sat"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "East",
+      "name": "West Bengal",
+      "type": "State",
+      "languages": "Bengali; Nepali in the hills; Santali and other regional languages",
+      "assets": [
+        "bn",
+        "ne",
+        "sat"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "Northeast",
+      "name": "Arunachal Pradesh",
+      "type": "State",
+      "languages": "English in administration; Hindi in wider communication; Nyishi, Adi, Galo, Apatani and many others",
+      "assets": [
+        "en",
+        "hi"
+      ],
+      "source": "https://www.mdoner.gov.in/ministry/ner-states/details/arunachal-pradesh-YTO2ITMtQWa"
+    },
+    {
+      "region": "Northeast",
+      "name": "Assam",
+      "type": "State",
+      "languages": "Assamese; Bengali in Barak Valley and Bodo in Bodoland; many other local languages",
+      "assets": [
+        "as",
+        "bn",
+        "brx"
+      ],
+      "source": "https://dgcd.assam.gov.in/sites/default/files/swf_utility_folder/departments/hp_assam_webcomindia_org_oid_3/menu/document/notification-use_of_assamese.pdf#page=1"
+    },
+    {
+      "region": "Northeast",
+      "name": "Manipur",
+      "type": "State",
+      "languages": "Meitei (Manipuri), English; Tangkhul, Thadou, Paite and others",
+      "assets": [
+        "mni",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "Northeast",
+      "name": "Meghalaya",
+      "type": "State",
+      "languages": "English, Khasi and Garo in public/literary use; Pnar and others. This is not a commencement statement for the 2026 official-language ordinance.",
+      "assets": [
+        "en",
+        "kha",
+        "grt"
+      ],
+      "source": "https://meglaw.gov.in/pdf/LL_%28B%29_36_2005_139_Dated_Shillong_the_27th_April_2026.pdf#page=2"
+    },
+    {
+      "region": "Northeast",
+      "name": "Mizoram",
+      "type": "State",
+      "languages": "Mizo and English; also Lai, Mara, Hmar and Chakma",
+      "assets": [
+        "lus",
+        "en"
+      ],
+      "source": "https://protocol.mizoram.gov.in/page/profile-of-mizoram"
+    },
+    {
+      "region": "Northeast",
+      "name": "Nagaland",
+      "type": "State",
+      "languages": "English in administration, Nagamese as a bridge, Ao, Angami, Konyak, Sümi and many other languages",
+      "assets": [
+        "en",
+        "nag",
+        "njo"
+      ],
+      "source": "https://ipr.nagaland.gov.in/index.php/NAGALAND-NOTIFIES-19-LOCAL-LANGUAGES-FOR-ENGAGEMENT-OF-GRAMIN-DAK-SEVAKS"
+    },
+    {
+      "region": "Northeast",
+      "name": "Sikkim",
+      "type": "State",
+      "languages": "Nepali, Sikkimese/Bhutia, Lepcha, English and languages including Limbu and Sherpa",
+      "assets": [
+        "ne",
+        "en"
+      ],
+      "source": "https://www.sikkimtourism.gov.in/about/sikkim"
+    },
+    {
+      "region": "Northeast",
+      "name": "Tripura",
+      "type": "State",
+      "languages": "Bengali, Kokborok, English and other local languages",
+      "assets": [
+        "bn",
+        "trp",
+        "en"
+      ],
+      "source": "https://kokborokoml.tripura.gov.in/sites/default/files/2023-10/55th%20REPORT%202019.pdf#page=3"
+    },
+    {
+      "region": "South",
+      "name": "Andhra Pradesh",
+      "type": "State",
+      "languages": "Telugu, Urdu and English; other local languages are also spoken",
+      "assets": [
+        "te",
+        "ur",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "South",
+      "name": "Karnataka",
+      "type": "State",
+      "languages": "Kannada, with Tulu along the coast and Kodava in Kodagu; Urdu, Konkani and others",
+      "assets": [
+        "kn",
+        "tcy",
+        "kfa",
+        "ur",
+        "kok"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "South",
+      "name": "Kerala",
+      "type": "State",
+      "languages": "Malayalam; Tamil, Kannada and Tulu are used in some communities",
+      "assets": [
+        "ml",
+        "ta",
+        "kn",
+        "tcy"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "South",
+      "name": "Puducherry",
+      "type": "Union territory",
+      "languages": "Tamil in Puducherry/Karaikal, Telugu in Yanam, Malayalam in Mahe; English administration",
+      "assets": [
+        "ta",
+        "te",
+        "ml",
+        "en"
+      ],
+      "source": "https://www.py.gov.in/sites/default/files/lawvol1.pdf#page=444"
+    },
+    {
+      "region": "South",
+      "name": "Tamil Nadu",
+      "type": "State",
+      "languages": "Tamil; English in official/public use; Telugu, Kannada and other community languages",
+      "assets": [
+        "ta",
+        "en",
+        "te",
+        "kn"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "South",
+      "name": "Telangana",
+      "type": "State",
+      "languages": "Telugu and Urdu, with English in official/public use; Lambadi and Gondi are examples of other languages",
+      "assets": [
+        "te",
+        "ur",
+        "en"
+      ],
+      "source": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19"
+    },
+    {
+      "region": "Islands",
+      "name": "Andaman and Nicobar Islands",
+      "type": "Union territory",
+      "languages": "Hindi and English official; Bengali, Tamil, Telugu, Malayalam and distinct Nicobarese languages and others in local use",
+      "assets": [
+        "hi",
+        "en",
+        "bn",
+        "ta",
+        "te",
+        "ml"
+      ],
+      "source": "https://andamannicobar.gov.in/about"
+    },
+    {
+      "region": "Islands",
+      "name": "Lakshadweep",
+      "type": "Union territory",
+      "languages": "Malayalam across most islands, Mahl on Minicoy. Minicoy wording shown as a draft candidate derived from Dhivehi.",
+      "assets": [
+        "ml",
+        "dv"
+      ],
+      "source": "https://lakshadweep.gov.in/islands/"
+    }
+  ],
+  "sources": {
+    "constitution": "https://www.mea.gov.in/constitution-of-india.htm",
+    "act": "https://socialjustice.gov.in/common/64581",
+    "census": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf#page=6",
+    "c16": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+    "states": "https://www.eoiukraine.gov.in/polity.php",
+    "sc": "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf#page=19",
+    "mha": "https://www.mha.gov.in/jammu-kashmir-ladakh-affairs",
+    "ladakh": "https://egazette.gov.in/WriteReadData/2025/263538.pdf#page=2",
+    "laksh": "https://lakshadweep.gov.in/islands/",
+    "andaman": "https://andamannicobar.gov.in/about",
+    "pudu": "https://www.py.gov.in/sites/default/files/lawvol1.pdf#page=444",
+    "cnext": "https://censusindia.gov.in/census.website/data/CGAZ"
+  }
+}

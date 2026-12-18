@@ -1,0 +1,2717 @@
+{
+  "brand": "Smythson",
+  "brands": [
+    "Smythson"
+  ],
+  "as_of": "2026-12-03",
+  "mode": "business",
+  "research_owner": "/root/smythson_research",
+  "peer_verification": {
+    "reviewer": "/root/aspinal_research",
+    "file": "peer-smythson.md",
+    "parent_visual_check": "smythson-finance-visual-check.md",
+    "scope": "Sampled critical claims; not every source or SKU"
+  },
+  "summary": "Distinctive British luxury writing/gifting brand. Holdsmyth group FY2025 gross margin 70.6% but loss-making; exceptional GBP4.513m lease-surrender income materially affects headline operating loss. No reliable public notebook unit-cost or India landed-price evidence.",
+  "identity": {
+    "brand_founded": 1887,
+    "founder": "Frank Smythson",
+    "founder_prior_career": {
+      "status": "unknown",
+      "limitation": "not_found_in_primary_sample"
+    },
+    "operating_company": {
+      "name": "Frank Smythson Limited",
+      "number": "03594597",
+      "incorporated": "1998-07-08",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    "reporting_group": {
+      "name": "Holdsmyth Limited",
+      "number": "05371149",
+      "incorporated": "2005-02-21",
+      "source_ids": [
+        "S03"
+      ]
+    },
+    "owner": {
+      "name": "Oakley Fund III / Iconic BrandCo",
+      "investment": "July 2025",
+      "source_ids": [
+        "S04",
+        "S05"
+      ]
+    },
+    "valuation": {
+      "status": "unknown",
+      "limitation": "not_disclosed"
+    },
+    "source_ids": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ]
+  },
+  "products": [
+    {
+      "name": "Wafer Notebook in Panama, Nile Blue",
+      "sku": "1204811",
+      "price": 45,
+      "currency": "GBP",
+      "storefront": "United Kingdom",
+      "width_mm": 70,
+      "height_mm": 105,
+      "leaves": 96,
+      "page_faces_derived": 192,
+      "cover": "crossgrain lambskin",
+      "paper": "pale-blue ruled Featherweight; gilt edges",
+      "manufactured_in": "England",
+      "source_ids": [
+        "S13"
+      ],
+      "status": "seller_claim",
+      "observed_at": "2026-12-03",
+      "price_type": "advertised full price; promotion not redeemed",
+      "page_conversion": "leaves multiplied by two; writable page faces not separately verified",
+      "availability": "not_checkout_verified; HTML includes competing stock/button states",
+      "personalisation": "offered; applicable fee not verified",
+      "standard_packaging_source_ids": [
+        "S19"
+      ]
+    },
+    {
+      "name": "Panama Notebook, Cerulean",
+      "sku": "1204766",
+      "price": 60,
+      "currency": "GBP",
+      "storefront": "United Kingdom",
+      "width_mm": 90,
+      "height_mm": 140,
+      "leaves": 128,
+      "page_faces_derived": 256,
+      "cover": "crossgrain lambskin",
+      "paper": "pale-blue ruled Featherweight; gilt edges",
+      "manufactured_in": "England",
+      "source_ids": [
+        "S14"
+      ],
+      "status": "seller_claim",
+      "observed_at": "2026-12-03",
+      "price_type": "advertised full price; promotion not redeemed",
+      "page_conversion": "leaves multiplied by two; writable page faces not separately verified",
+      "availability": "not_checkout_verified; HTML includes competing stock/button states",
+      "personalisation": "offered; applicable fee not verified",
+      "standard_packaging_source_ids": [
+        "S19"
+      ]
+    },
+    {
+      "name": "Panama Notebook, Navy",
+      "sku": "1204770",
+      "price": 60,
+      "currency": "GBP",
+      "storefront": "United Kingdom",
+      "width_mm": 90,
+      "height_mm": 140,
+      "leaves": 128,
+      "page_faces_derived": 256,
+      "cover": "crossgrain lambskin",
+      "paper": "pale-blue ruled Featherweight; gilt edges",
+      "manufactured_in": "England",
+      "regional_alternative": {
+        "price": 90,
+        "currency": "USD",
+        "storefront": "United States",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      "source_ids": [
+        "S15"
+      ],
+      "status": "seller_claim",
+      "observed_at": "2026-12-03",
+      "price_type": "advertised full price; promotion not redeemed",
+      "page_conversion": "leaves multiplied by two; writable page faces not separately verified",
+      "availability": "not_checkout_verified; HTML includes competing stock/button states",
+      "personalisation": "offered; applicable fee not verified",
+      "standard_packaging_source_ids": [
+        "S19"
+      ]
+    },
+    {
+      "name": "Soho Notebook in Mara, Navy",
+      "sku": "1205000",
+      "price": 195,
+      "currency": "GBP",
+      "storefront": "United Kingdom",
+      "width_mm": 140,
+      "height_mm": 190,
+      "leaves": 192,
+      "page_faces_derived": 384,
+      "cover": "crocodile-embossed calfskin",
+      "paper": "pale-blue ruled Featherweight; gilt edges",
+      "manufactured_in": "England",
+      "source_ids": [
+        "S17"
+      ],
+      "status": "seller_claim",
+      "observed_at": "2026-12-03",
+      "price_type": "advertised full price; promotion not redeemed",
+      "page_conversion": "leaves multiplied by two; writable page faces not separately verified",
+      "availability": "not_checkout_verified; HTML includes competing stock/button states",
+      "personalisation": "offered; applicable fee not verified",
+      "standard_packaging_source_ids": [
+        "S19"
+      ]
+    },
+    {
+      "name": "Portobello Notebook in Mara, Navy",
+      "sku": "1205021",
+      "price": 250,
+      "currency": "GBP",
+      "storefront": "United Kingdom",
+      "width_mm": 210,
+      "height_mm": 260,
+      "leaves": 192,
+      "page_faces_derived": 384,
+      "cover": "crocodile-embossed calfskin",
+      "paper": "pale-blue ruled Featherweight; gilt edges",
+      "details": [
+        "silk lining",
+        "grosgrain ribbon marker"
+      ],
+      "manufactured_in": "England",
+      "source_ids": [
+        "S18"
+      ],
+      "status": "seller_claim",
+      "observed_at": "2026-12-03",
+      "price_type": "advertised full price; promotion not redeemed",
+      "page_conversion": "leaves multiplied by two; writable page faces not separately verified",
+      "availability": "not_checkout_verified; HTML includes competing stock/button states",
+      "personalisation": "offered; applicable fee not verified",
+      "standard_packaging_source_ids": [
+        "S19"
+      ]
+    }
+  ],
+  "financials": [
+    {
+      "metric": "revenue",
+      "value": 32.107,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "metric": "cost_of_sales",
+      "value": 9.918,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "metric": "gross_profit",
+      "value": 22.189,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "metric": "operating_profit",
+      "value": -7.657,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "metric": "pretax_profit",
+      "value": -8.032,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "metric": "net_profit",
+      "value": -8.094,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "metric": "gross_margin",
+      "value": 69.11,
+      "unit": "percent",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "derived",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "source_ids": [
+        "S07"
+      ],
+      "method": "gross_profit / revenue * 100"
+    },
+    {
+      "metric": "revenue",
+      "value": 28.473,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "cost_of_sales",
+      "value": 8.011,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "gross_profit",
+      "value": 20.462,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "operating_profit",
+      "value": -5.722,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "pretax_profit",
+      "value": -6.687,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "net_profit",
+      "value": -6.687,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "gross_margin",
+      "value": 71.86,
+      "unit": "percent",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "derived",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ],
+      "method": "gross_profit / revenue * 100"
+    },
+    {
+      "metric": "revenue",
+      "value": 24.2,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "cost_of_sales",
+      "value": 7.113,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "gross_profit",
+      "value": 17.087,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "operating_profit",
+      "value": -0.479,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "pretax_profit",
+      "value": -1.465,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "net_profit",
+      "value": -1.465,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "gross_margin",
+      "value": 70.61,
+      "unit": "percent",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "derived",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ],
+      "method": "gross_profit / revenue * 100"
+    },
+    {
+      "metric": "cash",
+      "value": 0.64,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "inventory",
+      "value": 6.94,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "receivables",
+      "value": 2.556,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "fixed_assets",
+      "value": 2.363,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "current_creditors",
+      "value": 15.112,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "noncurrent_creditors",
+      "value": 13.666,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "provisions",
+      "value": 0.437,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "net_assets",
+      "value": -16.716,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "cash",
+      "value": 1.135,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "inventory",
+      "value": 4.639,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "receivables",
+      "value": 2.218,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "fixed_assets",
+      "value": 1.741,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "current_creditors",
+      "value": 11.563,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "noncurrent_creditors",
+      "value": 14.863,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "provisions",
+      "value": 0.408,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "net_assets",
+      "value": -17.101,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "reported_EBITDA",
+      "value": -4.3,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "reported_EBITDA",
+      "value": -4.9,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "lease_surrender_other_operating_income",
+      "value": 4.513,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "metric": "revenue",
+      "value": 23.293,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "gross_profit",
+      "value": 16.607,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "operating_profit",
+      "value": -0.283,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "net_profit",
+      "value": -1.037,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "cash",
+      "value": 0.917,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "net_assets",
+      "value": -15.698,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "lease_surrender_other_operating_income",
+      "value": 4.513,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "revenue",
+      "value": 27.26,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "metric": "net_profit",
+      "value": -6.632,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "source_ids": [
+        "S08"
+      ]
+    }
+  ],
+  "financial_caveats": [
+    "Historical whole-business accounts, not notebook segment results.",
+    "Exceptional GBP4.513m flagship lease-surrender income included in FY2025 operating result.",
+    "Latest accounts located ended 30 March 2025, filed 24 December 2025; before July 2025 Oakley investment.",
+    "Gross margin is gross profit/revenue, not net profit or factory markup.",
+    "Current/noncurrent creditors must not be labelled all bank debt.",
+    "2024 strategic KPI text conflicts with formal income statement's 2023 revenue; formal GBP32.107m used.",
+    "Going concern relies on committed parent support."
+  ],
+  "manufacturing": {
+    "paper": {
+      "gsm": 50,
+      "description": "Featherweight pale blue",
+      "origin": "Scotland",
+      "status": "seller_claim",
+      "scope": "diary craft article; product pages identify relevant Featherweight books",
+      "source_ids": [
+        "S09"
+      ]
+    },
+    "book_workshop": "Hertfordshire, England",
+    "wider_leather_workshops": [
+      "UK",
+      "Italy",
+      "Spain",
+      "Romania"
+    ],
+    "process": "Diary sections sewn/glued, pressed, trimmed, gilded and cased; exact artisan/stage statement applies to diaries.",
+    "source_ids": [
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ]
+  },
+  "packaging": {
+    "included": [
+      "Nile Blue box",
+      "navy grosgrain ribbon",
+      "care instructions"
+    ],
+    "optional": [
+      "gift message"
+    ],
+    "not_established": [
+      "Sakura or other pen",
+      "stickers",
+      "framed dried leaf",
+      "founder letter",
+      "dust bag for every notebook"
+    ],
+    "materials": {
+      "boxes_and_bags": "minimum 40 percent recycled paper/card",
+      "ribbon": "100 percent recycled polyester",
+      "dust_bags": "60 percent recycled cotton; inclusion SKU-dependent"
+    },
+    "source_ids": [
+      "S10",
+      "S19"
+    ]
+  },
+  "logistics": {
+    "uk": {
+      "currency": "GBP",
+      "standard_fee": 5,
+      "free_standard_threshold": 200,
+      "standard_business_days": "2-3",
+      "express_fee": 8,
+      "express_business_days": "1-2",
+      "personalised_leather_standard": "4-6 business days",
+      "personalised_leather_express": "2-4 business days",
+      "stationery_standard": "10-11 business days; proof-approval dependency",
+      "cutoff": "1pm GMT business days",
+      "source_ids": [
+        "S20"
+      ]
+    },
+    "international": {
+      "standard_business_days": "10-12",
+      "express_business_days": "7-11",
+      "personalised_leather_standard": "13-15",
+      "personalised_leather_express": "10-13",
+      "personalised_stationery_standard": "15-21",
+      "fee": "destination-specific checkout",
+      "warning": "Checkout processing/transit excludes additional personalisation production; listed personalised table already extends time. Confirm rather than double count.",
+      "source_ids": [
+        "S21"
+      ]
+    },
+    "india": {
+      "status": "unknown",
+      "eligibility": "not_checkout_verified",
+      "fee": "unknown",
+      "landed_cost": "unknown",
+      "limitation": "Fetched international default not India quote"
+    },
+    "outbound_carrier": "not established as one exclusive carrier; dispatch email supplies details",
+    "returns": {
+      "window": "28 days from purchase",
+      "condition": "saleable, original packaging and documentation",
+      "uk_shipping": "complimentary prepaid DHL",
+      "personalised": "excluded except faults/statutory rights",
+      "processing_target": "within 28 days after receipt",
+      "festive": "purchases from 3 November 2026 return until 10 January 2027",
+      "source_ids": [
+        "S22"
+      ]
+    }
+  },
+  "social": [
+    {
+      "platform": "Instagram",
+      "handle": "@smythson",
+      "url": "https://www.instagram.com/smythson/",
+      "access": "official-link verified; native feed/reviews inaccessible",
+      "source_ids": [
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "platform": "X",
+      "handle": "@Smythson",
+      "url": "https://x.com/Smythson",
+      "access": "official-link verified; no defensible review corpus",
+      "source_ids": [
+        "S23",
+        "S25"
+      ]
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/user/SmythsonOfficial",
+      "example": "https://www.youtube.com/watch?v=2lJpYeqmDOs",
+      "example_date": "2026-03-02",
+      "inspection": "metadata/description, not full video",
+      "source_ids": [
+        "S26",
+        "S27"
+      ]
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/smythsonlondon/",
+      "access": "official-link verified; no systematic comment review",
+      "source_ids": [
+        "S23",
+        "S28"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "source_ids": [
+        "S29"
+      ],
+      "observed_at": "2026-12-03",
+      "rating": 4.2,
+      "scale": 5,
+      "count": 93,
+      "scope": "brand-wide categories; visible excerpts, not all reviews",
+      "themes": [
+        "personal service and bespoke diary praise",
+        "briefcase seam/repair complaint separate from notebooks",
+        "helpful notebook return report"
+      ]
+    },
+    {
+      "source_ids": [
+        "S30",
+        "S31",
+        "S32"
+      ],
+      "sample_period": "2024-2026 threads, selected 2025-2026 comments",
+      "scope": "three accessible discussion threads, anecdotal",
+      "themes": [
+        "leather and portability praise",
+        "thin paper appreciated by some",
+        "price concerns",
+        "mixed bleed, line spread, blue-paper and ruling preferences",
+        "refill compatibility and longevity questions"
+      ],
+      "inference_limit": "No defect rate, representative sentiment or controlled paper comparison."
+    },
+    {
+      "source_ids": [
+        "S33"
+      ],
+      "date": "2022-12-12",
+      "scope": "historical independent notebook pen test",
+      "inference_limit": "Ink- and model-specific; not current range-wide."
+    }
+  ],
+  "unknowns": [
+    {
+      "topic": "unit_economics",
+      "status": "unknown",
+      "limitation": "not_disclosed",
+      "details": "SKU cost, factory price, paper price, labour, CAC, ad spend, wholesale margin and unit profit."
+    },
+    {
+      "topic": "valuation",
+      "status": "unknown",
+      "limitation": "not_disclosed",
+      "details": "Acquisition price, current equity/enterprise valuation."
+    },
+    {
+      "topic": "logistics",
+      "status": "unknown",
+      "limitation": "not_tested",
+      "details": "India checkout, duties and landed quote; outbound carrier by destination."
+    },
+    {
+      "topic": "social",
+      "status": "unknown",
+      "limitation": "blocked_or_login",
+      "details": "Native Instagram/X conversation and video inspection."
+    },
+    {
+      "topic": "finance",
+      "status": "unknown",
+      "limitation": "not_found_in_sample",
+      "details": "Post-acquisition results; full bank versus shareholder debt breakdown."
+    }
+  ],
+  "implications": [
+    {
+      "status": "proposed",
+      "recommendation": "Build a consistent signature and gifting ritual around cobalt sewn hardcover, authentic Sakura pen, stickers, founder letter and framed real dried leaf.",
+      "assumptions": "Pustak full-kit concept from parent brief; not competitor standard contents or validated demand."
+    },
+    {
+      "status": "proposed",
+      "recommendation": "Test actual paper/pen combinations and frame transit, moisture and handling before a 1000-unit drop.",
+      "assumptions": "Full kit requires supplier samples, QC and itemised BOM."
+    },
+    {
+      "status": "proposed",
+      "recommendation": "Use original Indian local writing/provenance and a carefully chosen bilingual insert rather than borrowed heritage.",
+      "assumptions": "Edition geography/language and sourcing are founder decisions."
+    },
+    {
+      "status": "proposed",
+      "recommendation": "Scale 1000 to 3000 to 9000 only against paid conversion, sell-through, contribution, returns and cash collection gates.",
+      "assumptions": "Drop sizes and approximately INR3000 trial price are hypotheses; waitlist does not establish paid demand."
+    },
+    {
+      "status": "proposed",
+      "recommendation": "Do not import Smythson's 70.6 percent group gross margin into a Pustak forecast.",
+      "assumptions": "Pustak costs and channel economics require its own quotes and tests."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "brand": "Smythson",
+      "topic": "identity",
+      "statement": "Brand founded by Frank Smythson in 1887; legal operating company incorporated in 1998.",
+      "status": "verified",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C002",
+      "brand": "Smythson",
+      "topic": "funding",
+      "statement": "Oakley Fund III's Iconic BrandCo invested in July 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C003",
+      "brand": "Smythson",
+      "topic": "valuation",
+      "statement": "Current valuation and Smythson acquisition price not established.",
+      "status": "unknown",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "observed_at": "2026-12-03",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "C004",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: revenue = 32.107 GBP_million, period ended 2 April 2023.",
+      "status": "verified",
+      "source_ids": [
+        "S07"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 32.107,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C005",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: cost_of_sales = 9.918 GBP_million, period ended 2 April 2023.",
+      "status": "verified",
+      "source_ids": [
+        "S07"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 9.918,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C006",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: gross_profit = 22.189 GBP_million, period ended 2 April 2023.",
+      "status": "verified",
+      "source_ids": [
+        "S07"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 22.189,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C007",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: operating_profit = -7.657 GBP_million, period ended 2 April 2023.",
+      "status": "verified",
+      "source_ids": [
+        "S07"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -7.657,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C008",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: pretax_profit = -8.032 GBP_million, period ended 2 April 2023.",
+      "status": "verified",
+      "source_ids": [
+        "S07"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -8.032,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C009",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: net_profit = -8.094 GBP_million, period ended 2 April 2023.",
+      "status": "verified",
+      "source_ids": [
+        "S07"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -8.094,
+      "unit": "GBP_million",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C010",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: gross_margin = 69.11 percent, period ended 2 April 2023.",
+      "status": "derived",
+      "source_ids": [
+        "S07"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 69.11,
+      "unit": "percent",
+      "period": "period ended 2 April 2023",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "method": "gross_profit / revenue * 100"
+    },
+    {
+      "id": "C011",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: revenue = 28.473 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 28.473,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C012",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: cost_of_sales = 8.011 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 8.011,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C013",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: gross_profit = 20.462 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 20.462,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C014",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: operating_profit = -5.722 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -5.722,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C015",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: pretax_profit = -6.687 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -6.687,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C016",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: net_profit = -6.687 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -6.687,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C017",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: gross_margin = 71.86 percent, period ended 31 March 2024.",
+      "status": "derived",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 71.86,
+      "unit": "percent",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "method": "gross_profit / revenue * 100"
+    },
+    {
+      "id": "C018",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: revenue = 24.2 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 24.2,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C019",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: cost_of_sales = 7.113 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 7.113,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C020",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: gross_profit = 17.087 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 17.087,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C021",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: operating_profit = -0.479 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -0.479,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C022",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: pretax_profit = -1.465 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -1.465,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C023",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: net_profit = -1.465 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -1.465,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C024",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: gross_margin = 70.61 percent, period ended 30 March 2025.",
+      "status": "derived",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 70.61,
+      "unit": "percent",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group",
+      "method": "gross_profit / revenue * 100"
+    },
+    {
+      "id": "C025",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: cash = 0.64 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 0.64,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C026",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: inventory = 6.94 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 6.94,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C027",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: receivables = 2.556 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2.556,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C028",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: fixed_assets = 2.363 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2.363,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C029",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: current_creditors = 15.112 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 15.112,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C030",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: noncurrent_creditors = 13.666 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 13.666,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C031",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: provisions = 0.437 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 0.437,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C032",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: net_assets = -16.716 GBP_million, 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -16.716,
+      "unit": "GBP_million",
+      "period": "31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C033",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: cash = 1.135 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1.135,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C034",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: inventory = 4.639 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 4.639,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C035",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: receivables = 2.218 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2.218,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C036",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: fixed_assets = 1.741 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1.741,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C037",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: current_creditors = 11.563 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 11.563,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C038",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: noncurrent_creditors = 14.863 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 14.863,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C039",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: provisions = 0.408 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 0.408,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C040",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: net_assets = -17.101 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -17.101,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C041",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: reported_EBITDA = -4.3 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -4.3,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C042",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: reported_EBITDA = -4.9 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -4.9,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C043",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Holdsmyth Limited: lease_surrender_other_operating_income = 4.513 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 4.513,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Holdsmyth Limited",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C044",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: revenue = 23.293 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 23.293,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C045",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: gross_profit = 16.607 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 16.607,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C046",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: operating_profit = -0.283 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -0.283,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C047",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: net_profit = -1.037 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -1.037,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C048",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: cash = 0.917 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 0.917,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C049",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: net_assets = -15.698 GBP_million, 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -15.698,
+      "unit": "GBP_million",
+      "period": "30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C050",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: lease_surrender_other_operating_income = 4.513 GBP_million, period ended 30 March 2025.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 4.513,
+      "unit": "GBP_million",
+      "period": "period ended 30 March 2025",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C051",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: revenue = 27.26 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 27.26,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C052",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "Frank Smythson Limited: net_profit = -6.632 GBP_million, period ended 31 March 2024.",
+      "status": "verified",
+      "source_ids": [
+        "S08"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -6.632,
+      "unit": "GBP_million",
+      "period": "period ended 31 March 2024",
+      "entity": "Frank Smythson Limited",
+      "scope": "company_only"
+    },
+    {
+      "id": "C053",
+      "brand": "Smythson",
+      "topic": "financials",
+      "statement": "The lease-surrender income is exceptional; creditors are not established as all bank debt. Unit economics are not public in the inspected evidence.",
+      "status": "verified",
+      "source_ids": [
+        "S06",
+        "S08"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C054",
+      "brand": "Smythson",
+      "topic": "products",
+      "statement": "Wafer Notebook in Panama, Nile Blue, 1204811: advertised GBP45, 70x105mm, 96 leaves, crossgrain lambskin, made in England.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S13"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C055",
+      "brand": "Smythson",
+      "topic": "products",
+      "statement": "Panama Notebook, Cerulean, 1204766: advertised GBP60, 90x140mm, 128 leaves, crossgrain lambskin, made in England.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S14"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C056",
+      "brand": "Smythson",
+      "topic": "products",
+      "statement": "Panama Notebook, Navy, 1204770: advertised GBP60, 90x140mm, 128 leaves, crossgrain lambskin, made in England.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S15"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C057",
+      "brand": "Smythson",
+      "topic": "products",
+      "statement": "Soho Notebook in Mara, Navy, 1205000: advertised GBP195, 140x190mm, 192 leaves, crocodile-embossed calfskin, made in England.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S17"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C058",
+      "brand": "Smythson",
+      "topic": "products",
+      "statement": "Portobello Notebook in Mara, Navy, 1205021: advertised GBP250, 210x260mm, 192 leaves, crocodile-embossed calfskin, made in England.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S18"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C059",
+      "brand": "Smythson",
+      "topic": "manufacturing",
+      "statement": "Diary craft source describes 50gsm Featherweight milled in Scotland and sewing/gluing, pressing, gilding, ribbon and covering stages; the artisan/stage count is diary-specific.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S09"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C060",
+      "brand": "Smythson",
+      "topic": "manufacturing",
+      "statement": "Broader leather workshops are in UK, Italy, Spain and Romania; that list does not override made-in-England notebook claims.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S10",
+        "S14",
+        "S17"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C061",
+      "brand": "Smythson",
+      "topic": "products",
+      "statement": "Standard presentation includes Nile Blue box, navy ribbon and care instructions, with optional gift message. Pen, stickers, framed leaf and founder letter are not established standard inclusions.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S19"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C062",
+      "brand": "Smythson",
+      "topic": "logistics",
+      "statement": "UK standard costs GBP5, free above GBP200, advertised 2-3 business days; UK express GBP8, 1-2 days. Personalisation has longer timelines.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S20"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C063",
+      "brand": "Smythson",
+      "topic": "logistics",
+      "statement": "International standard/express advertised 10-12/7-11 business days; fees and services vary at checkout.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S21"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C064",
+      "brand": "Smythson",
+      "topic": "logistics",
+      "statement": "India destination eligibility and India landed costs were not verified through checkout.",
+      "status": "unknown",
+      "source_ids": [
+        "S21"
+      ],
+      "observed_at": "2026-12-03",
+      "limitation": "not_tested"
+    },
+    {
+      "id": "C065",
+      "brand": "Smythson",
+      "topic": "logistics",
+      "statement": "UK returns normally 28 days from purchase; personalised goods excluded except faults/statutory rights; UK prepaid DHL returns. Festive extension to 10 January 2027 for purchases from 3 November 2026.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S22"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C066",
+      "brand": "Smythson",
+      "topic": "website",
+      "statement": "Official site exposes size families, material/price filtering, personalisation, gifting, corporate gifting and collaboration merchandising.",
+      "status": "verified",
+      "source_ids": [
+        "S23",
+        "S34"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C067",
+      "brand": "Smythson",
+      "topic": "marketing",
+      "statement": "Craft-led official YouTube marketing example found; metadata and description inspected, not entire video.",
+      "status": "verified",
+      "source_ids": [
+        "S26"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C068",
+      "brand": "Smythson",
+      "topic": "social",
+      "statement": "Official Instagram, X, Facebook and YouTube links established from official site; native Instagram/X review sampling unavailable.",
+      "status": "verified",
+      "source_ids": [
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C069",
+      "brand": "Smythson",
+      "topic": "growth",
+      "statement": "Investor portfolio claims 57 percent digital revenue without period; this is channel mix, not a growth rate.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S04"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C070",
+      "brand": "Smythson",
+      "topic": "growth",
+      "statement": "Brand history records a Madison Avenue flagship opening in 2026.",
+      "status": "seller_claim",
+      "source_ids": [
+        "S01"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C071",
+      "brand": "Smythson",
+      "topic": "reviews",
+      "statement": "Trustpilot observed 4.2/5 across 93 brand-wide reviews; a few visible excerpts mix service and different product categories.",
+      "status": "customer_report",
+      "source_ids": [
+        "S29"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C072",
+      "brand": "Smythson",
+      "topic": "reviews",
+      "statement": "Sampled Reddit threads contain conflicting paper/ink experiences and price concerns; they do not establish defect rates or all customer views.",
+      "status": "customer_report",
+      "source_ids": [
+        "S30",
+        "S31",
+        "S32"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C073",
+      "brand": "Smythson",
+      "topic": "reviews",
+      "statement": "Historical independent 2022 notebook test gives ink-specific observations, not all-current-SKU conclusions.",
+      "status": "reported",
+      "source_ids": [
+        "S33"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C074",
+      "brand": "Smythson",
+      "topic": "funding",
+      "statement": "OCI annual report reports £9m for the July2025 Smythson investment on its own look-through basis; total acquisition consideration and valuation remain unknown.",
+      "status": "verified",
+      "source_ids": [
+        "S05"
+      ],
+      "observed_at": "2026-12-03",
+      "basis": "OCI look-through investment",
+      "value": 9000000,
+      "unit": "GBP",
+      "period": "July 2025",
+      "entity": "Oakley Capital Investments / Smythson",
+      "scope": "investor_look_through"
+    },
+    {
+      "id": "C075",
+      "brand": "Smythson",
+      "topic": "manufacturing",
+      "statement": "FY25 strategic report describes group-owned/operated paper factories in Swindon and Hoddesdon, and leather manufacture almost entirely by a group-owned Italian company during the period.",
+      "status": "verified",
+      "source_ids": [
+        "S06"
+      ],
+      "observed_at": "2026-12-03"
+    }
+  ],
+  "coverage": [
+    {
+      "brand": "Smythson",
+      "topic": "identity",
+      "status": "covered",
+      "claim_ids": [
+        "C001"
+      ]
+    },
+    {
+      "brand": "Smythson",
+      "topic": "financials",
+      "status": "limited",
+      "claim_ids": [
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C026",
+        "C027",
+        "C028",
+        "C029",
+        "C030",
+        "C031",
+        "C032",
+        "C033",
+        "C034",
+        "C035",
+        "C036",
+        "C037",
+        "C038",
+        "C039",
+        "C040",
+        "C041",
+        "C042",
+        "C043",
+        "C044",
+        "C045",
+        "C046",
+        "C047",
+        "C048",
+        "C049",
+        "C050",
+        "C051",
+        "C052",
+        "C053"
+      ],
+      "limitation": "Historical whole-business accounts; private SKU economics and full debt composition unresolved."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "products",
+      "status": "covered",
+      "claim_ids": [
+        "C054",
+        "C055",
+        "C056",
+        "C057",
+        "C058",
+        "C061"
+      ]
+    },
+    {
+      "brand": "Smythson",
+      "topic": "manufacturing",
+      "status": "limited",
+      "claim_ids": [
+        "C059",
+        "C060"
+      ],
+      "limitation": "Seller disclosures; no supplier cost, capacity or factory audit."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "logistics",
+      "status": "limited",
+      "claim_ids": [
+        "C062",
+        "C063",
+        "C064",
+        "C065"
+      ],
+      "limitation": "India checkout not tested; exclusive outward carrier not disclosed."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "website",
+      "status": "limited",
+      "claim_ids": [
+        "C066"
+      ],
+      "limitation": "Text/HTML observation; performance and conversion not tested."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "marketing",
+      "status": "limited",
+      "claim_ids": [
+        "C067"
+      ],
+      "limitation": "No spend, attribution or complete campaign inventory."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "reviews",
+      "status": "limited",
+      "claim_ids": [
+        "C071",
+        "C072",
+        "C073"
+      ],
+      "limitation": "Small nonrepresentative sample; Instagram/X access incomplete."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "funding",
+      "status": "covered",
+      "claim_ids": [
+        "C002",
+        "C074"
+      ]
+    },
+    {
+      "brand": "Smythson",
+      "topic": "valuation",
+      "status": "limited",
+      "claim_ids": [
+        "C003"
+      ],
+      "limitation": "Transaction value and present valuation not established."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "growth",
+      "status": "limited",
+      "claim_ids": [
+        "C069",
+        "C070"
+      ],
+      "limitation": "No post-acquisition accounts or dated social growth series."
+    },
+    {
+      "brand": "Smythson",
+      "topic": "social",
+      "status": "limited",
+      "claim_ids": [
+        "C068"
+      ],
+      "limitation": "Direct Instagram/X feed and comment inspection unavailable."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.smythson.com/pages/the-smythson-story",
+      "title": "The Smythson Story",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_history",
+      "claims": [
+        "Brand founded 1887; Frank Smythson; 1908 diary; 2013 Panama collection; 2024 warrants; 2026 New York flagship"
+      ]
+    },
+    {
+      "id": "S02",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03594597",
+      "title": "Frank Smythson Limited register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Operating company identity; incorporation 8 July 1998; latest accounts period"
+      ]
+    },
+    {
+      "id": "S03",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05371149",
+      "title": "Holdsmyth Limited register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Holding company identity and latest accounts period"
+      ]
+    },
+    {
+      "id": "S04",
+      "url": "https://www.oakleycapital.com/our-companies/smythson",
+      "title": "Oakley portfolio: Smythson",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_investor",
+      "claims": [
+        "Oakley Fund III / Iconic BrandCo investment; 57 percent digital revenue claim without period"
+      ]
+    },
+    {
+      "id": "S05",
+      "url": "https://www.oakleycapitalinvestments.com/2025-annual-report/portfolio-activity-in-2025-18653.html",
+      "title": "Oakley portfolio activity 2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_investor",
+      "claims": [
+        "July 2025 investment; no established Smythson transaction valuation"
+      ]
+    },
+    {
+      "id": "S06",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "title": "Holdsmyth 2025 filed accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "2025 and 2024 consolidated income and balance sheet; exceptional lease income; EBITDA; parent support"
+      ],
+      "access_limit": "Income and balance tables visually checked from downloaded filed PDF; web reader intermittently inaccessible."
+    },
+    {
+      "id": "S07",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "title": "Holdsmyth 2024 filed accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "2024 and 2023 formal income statement; strategic KPI inconsistency"
+      ],
+      "access_limit": "Indexed/extracted filing tables inspected."
+    },
+    {
+      "id": "S08",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "title": "Frank Smythson 2025 filed accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "Company-only results and balance; lease-surrender income"
+      ],
+      "access_limit": "Indexed filing tables and notes inspected; direct web reader intermittently inaccessible."
+    },
+    {
+      "id": "S09",
+      "url": "https://www.smythson.com/blogs/smythson-stories/smythson-diary-craftsmanship",
+      "title": "Details of a Diary",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "50 gsm paper milled Scotland; diary production stages; fifteen artisans and twenty-two stages are diary-specific"
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://www.smythson.com/pages/our-sustainability-story-product",
+      "title": "Sustainability: Product",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_sustainability",
+      "claims": [
+        "Wider leather workshops; tannery certification qualifications; packaging materials; paper claims"
+      ]
+    },
+    {
+      "id": "S11",
+      "url": "https://www.smythson.com/collections/all-diaries-and-books",
+      "title": "All Diaries and Books",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_collection",
+      "claims": [
+        "Hertfordshire book workshop; book range"
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://www.smythson.com/pages/craftsmanship",
+      "title": "Craftsmanship",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "Leather/stationery processes; hand stamping and engraving"
+      ]
+    },
+    {
+      "id": "S13",
+      "url": "https://www.smythson.com/products/wafer-notebook-in-panama-1204811",
+      "title": "Wafer Notebook in Panama, Nile Blue",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP45; 96 leaves; 70x105 mm; lambskin; England"
+      ]
+    },
+    {
+      "id": "S14",
+      "url": "https://www.smythson.com/products/cerulean-panama-notebook-1204766",
+      "title": "Panama Notebook, Cerulean",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP60; 128 leaves; 90x140 mm; lambskin; England; gift box"
+      ]
+    },
+    {
+      "id": "S15",
+      "url": "https://www.smythson.com/products/navy-panama-notebook-1204770",
+      "title": "Panama Notebook, Navy, UK",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP60; pocket notebook specifications"
+      ]
+    },
+    {
+      "id": "S16",
+      "url": "https://www.smythson.com/en-us/products/navy-panama-notebook-1204770",
+      "title": "Panama Notebook, Navy, US",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "USD90 regional price"
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://www.smythson.com/products/soho-notebook-in-mara",
+      "title": "Soho Notebook in Mara",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP195; 192 leaves; 140x190 mm; embossed calfskin"
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://www.smythson.com/products/navy-portobello-notebook-in-mara",
+      "title": "Portobello Notebook in Mara",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP250; 192 leaves; 210x260 mm; embossed calfskin; lining and marker"
+      ]
+    },
+    {
+      "id": "S19",
+      "url": "https://www.smythson.com/pages/gift-wrapping",
+      "title": "Gift Wrapping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Nile Blue fitted box, ribbon, care instructions, gift message"
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://www.smythson.com/pages/delivery",
+      "title": "UK Delivery",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "UK fees, timing, cut-off, duties caveat"
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "https://www.smythson.com/en-int/pages/delivery",
+      "title": "International Delivery",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "International advertised timelines, checkout pricing, destination availability, personalised production caveat"
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "https://www.smythson.com/pages/returns",
+      "title": "Returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "28 days from purchase; UK DHL returns; exclusions; festive extension"
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://www.smythson.com/",
+      "title": "Smythson homepage",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_website",
+      "claims": [
+        "Navigation, gifting and collaboration mechanisms; official social links"
+      ],
+      "access_limit": "HTML/text observed; no interactive checkout, mobile performance or conversion test."
+    },
+    {
+      "id": "S24",
+      "url": "https://www.instagram.com/smythson/",
+      "title": "Smythson Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official account link only"
+      ],
+      "access_limit": "Official-link verification; native feed, comments and reels unavailable."
+    },
+    {
+      "id": "S25",
+      "url": "https://x.com/Smythson",
+      "title": "Smythson X",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official account link only"
+      ],
+      "access_limit": "Official-link verification; no defensible current X conversation sample."
+    },
+    {
+      "id": "S26",
+      "url": "https://www.youtube.com/watch?v=2lJpYeqmDOs",
+      "title": "The Craft Series | Smythson Presents",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_video",
+      "claims": [
+        "Craft-led marketing example; publication metadata 2 March 2026"
+      ],
+      "access_limit": "Metadata/description inspected; not full video."
+    },
+    {
+      "id": "S27",
+      "url": "https://www.youtube.com/user/SmythsonOfficial",
+      "title": "Smythson YouTube",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official channel"
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://www.facebook.com/smythsonlondon/",
+      "title": "Smythson Facebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official account link"
+      ],
+      "access_limit": "No systematic comment review."
+    },
+    {
+      "id": "S29",
+      "url": "https://www.trustpilot.com/review/smythson.com",
+      "title": "Smythson Trustpilot",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_reviews",
+      "claims": [
+        "4.2/5 across 93 reviews; sampled service, diary and briefcase reports"
+      ],
+      "access_limit": "Visible excerpts; mixed product categories; not all reviews exported."
+    },
+    {
+      "id": "S30",
+      "url": "https://www.reddit.com/r/notebooks/comments/1d5xk5l/what_do_we_think_about_smythson/",
+      "title": "Reddit: What do we think about Smythson?",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_reviews",
+      "claims": [
+        "Anecdotal paper, leather, price and colour preferences"
+      ],
+      "access_limit": "2024 thread; sampled 2025 comments; not representative."
+    },
+    {
+      "id": "S31",
+      "url": "https://www.reddit.com/r/fountainpens/comments/1oz0ddw/smythson_papernotebooks/",
+      "title": "Reddit: Smythson paper/notebooks",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_reviews",
+      "claims": [
+        "Conflicting ink/paper experiences"
+      ],
+      "access_limit": "Sampled January 2026 comments; individual instruments and preferences."
+    },
+    {
+      "id": "S32",
+      "url": "https://www.reddit.com/r/notebooks/comments/1w4bugc/smythson_evergreen_refillable_notebookdiary/",
+      "title": "Reddit: Evergreen refillable notebook/diary",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_reviews",
+      "claims": [
+        "Refill and leather preferences, longevity questions"
+      ],
+      "access_limit": "Sampled September 2026 comments; not a durability study."
+    },
+    {
+      "id": "S33",
+      "url": "https://www.notebookstories.com/2022/12/12/review-unlined-smythson-notebook/",
+      "title": "Notebook Stories: Unlined Smythson review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_review",
+      "claims": [
+        "Historical ink-specific notebook test"
+      ],
+      "access_limit": "12 December 2022 model; cannot generalise to current range."
+    },
+    {
+      "id": "S34",
+      "url": "https://www.smythson.com/collections/notebooks",
+      "title": "Luxury Leather Notebooks",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_collection",
+      "claims": [
+        "Size families, collaboration range and navigation"
+      ]
+    }
+  ]
+}

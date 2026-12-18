@@ -1,0 +1,30 @@
+[
+  {
+    "name": "google",
+    "domain": "google.in",
+    "status": "UNKNOWN_ERROR(429)",
+    "original_status": "ERROR(429)",
+    "url": "https://rdap.nixiregistry.in/rdap/domain/google.in",
+    "checked_utc": "2026-11-26T08:46:21.251070+00:00",
+    "http_status": 429,
+    "final_url": "https://rdap.nixiregistry.in/rdap/domain/google.in",
+    "object_class": null,
+    "ldh_name": null,
+    "error_code": 429,
+    "retry_after": "60"
+  },
+  {
+    "name": "bb01netcontrolnov26xqv",
+    "domain": "bb01netcontrolnov26xqv.in",
+    "status": "UNKNOWN_ERROR(429)",
+    "original_status": "ERROR(429)",
+    "url": "https://rdap.nixiregistry.in/rdap/domain/bb01netcontrolnov26xqv.in",
+    "checked_utc": "2026-11-26T08:46:21.733156+00:00",
+    "http_status": 429,
+    "final_url": "https://rdap.nixiregistry.in/rdap/domain/bb01netcontrolnov26xqv.in",
+    "object_class": null,
+    "ldh_name": null,
+    "error_code": 429,
+    "retry_after": "60"
+  }
+]

@@ -1,0 +1,1588 @@
+{
+  "brand": "Nina Campbell",
+  "as_of": "2026-12-03",
+  "mode": "business",
+  "summary": "Designer/homewarebrandwithdecorativedeskrange;notverifiedcurrentblanknotebookpeer.",
+  "identity": {
+    "founder": "Henrietta Nina Sylvia Campbell",
+    "brand_shop_opened": 1970,
+    "company_incorporated": "1971-09-09",
+    "entity": "NINA CAMPBELL LIMITED01023529",
+    "website": "https://shop.ninacampbell.com/",
+    "ownership": "Founder75%ormore shares;exactpercentageunknown",
+    "management": "MaxKonigMDsince1999;Alicecommunicationssince2009",
+    "funding": null,
+    "valuation": null
+  },
+  "products": [
+    {
+      "name": "A5 Keepsake Ginko Tulips Blue/Green",
+      "price": 46.5,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "N06"
+      ],
+      "status": "seller_claim",
+      "type": "storagebox",
+      "size": "A5;externalmmunknown",
+      "pages": null,
+      "gsm": null,
+      "binding": "not_applicable_or_unverified",
+      "contents": "Board,paper,basepad;England;90%recycledsellerclaim",
+      "gift_packaging": "notverified"
+    },
+    {
+      "name": "Aster Post It Pad Blue",
+      "price": 28.5,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "N09"
+      ],
+      "status": "seller_claim",
+      "type": "memopad",
+      "size": null,
+      "pages": null,
+      "gsm": null,
+      "binding": "not_applicable_or_unverified",
+      "contents": "Sheetcount/GSM/originnotverified",
+      "gift_packaging": "notverified"
+    },
+    {
+      "name": "Jester A5 Keepsake Blue",
+      "price": 49,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "N08"
+      ],
+      "status": "seller_claim",
+      "type": "storagebox",
+      "size": "A5",
+      "pages": null,
+      "gsm": null,
+      "binding": "not_applicable_or_unverified",
+      "contents": "Exactmaterials/originnotcarriedoverfromGinko",
+      "gift_packaging": "notverified"
+    },
+    {
+      "name": "A4 Clipboard Bud Trellis Aqua",
+      "price": 26.5,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "N07"
+      ],
+      "status": "seller_claim",
+      "type": "clipboard",
+      "size": "A4name;A5URLconflict",
+      "pages": null,
+      "gsm": null,
+      "binding": "not_applicable_or_unverified",
+      "contents": "Soldoutcategory;noincludedpapersconfirmed",
+      "gift_packaging": "notverified"
+    },
+    {
+      "name": "Stationery Set Merida Natural Set",
+      "price": 220,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "N10"
+      ],
+      "status": "seller_claim",
+      "type": "deskset",
+      "size": null,
+      "pages": null,
+      "gsm": null,
+      "binding": "not_applicable_or_unverified",
+      "contents": "Rattanfilter;soldout;componentsunknown",
+      "gift_packaging": "notverified"
+    },
+    {
+      "name": "Harris & Jones Decorative Journal, Hedgerow / Nina Campbell",
+      "price": 25,
+      "currency": "GBP",
+      "storefront": "Harris & Jones UK; separate maker/store",
+      "price_type": "unconfigured display; final options unverified",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "N18",
+        "N19"
+      ],
+      "status": "seller_claim",
+      "type": "designer_range_journal",
+      "size": "A5 outer150x210x15mm; A4outer220x310x15mm",
+      "pages": "A5ruled72/plain80; A4both96; seller wording",
+      "gsm": 100,
+      "binding": "unknown",
+      "contents": "Ivory paper, attributed NinaCampbell cover option; handmade Britain sellerclaim; corner protectors optional",
+      "gift_packaging": "not_verified"
+    }
+  ],
+  "financials": [
+    {
+      "metric": "fixed_assets",
+      "value": 895873,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "fixed_assets",
+      "value": 1027195,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "stocks",
+      "value": 642115,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "stocks",
+      "value": 716955,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "debtors",
+      "value": 529094,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "debtors",
+      "value": 1144361,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "cash",
+      "value": 82428,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "cash",
+      "value": 360812,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "current_assets",
+      "value": 1253637,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "current_assets",
+      "value": 2222128,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "current_liabilities",
+      "value": 1441482,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "current_liabilities",
+      "value": 2146947,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "net_current_assets",
+      "value": -187845,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "net_current_assets",
+      "value": 75181,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "long_liabilities",
+      "value": 493367,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "long_liabilities",
+      "value": 54017,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "deferred_tax_liability",
+      "value": 86048,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "deferred_tax_liability",
+      "value": 0,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "equity",
+      "value": 128613,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "equity",
+      "value": 1048359,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "total_loans",
+      "value": 533367,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "total_loans",
+      "value": 149360,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "N04"
+    },
+    {
+      "metric": "revenue",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "unknown",
+      "source": "N04"
+    },
+    {
+      "metric": "gross_profit",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "unknown",
+      "source": "N04"
+    },
+    {
+      "metric": "operating_profit",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "unknown",
+      "source": "N04"
+    },
+    {
+      "metric": "annual_net_profit",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "unknown",
+      "source": "N04"
+    },
+    {
+      "metric": "notebook_unit_cost",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "unknown",
+      "source": "N04"
+    },
+    {
+      "metric": "valuation",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "status": "unknown",
+      "source": "N04"
+    }
+  ],
+  "logistics": {
+    "source_ids": [
+      "N06",
+      "N11"
+    ],
+    "status": "seller_claim",
+    "india": "WorldwideaccessorylanguagebutIndianotcheckoutverified",
+    "uk_accessories": "3–5workingdays;pricebasket;processing/transitnotsplit",
+    "carrier": "FedExgeneralpolicy",
+    "duties": "Internationalchargesmayapply;Indiaamountunknown",
+    "returns": "30daysreceipt;unusedoriginalpack;customerreturncostunlessfaulty;salepolicyexceptions;14daycancellationalsostated"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/ninacampbellltd/",
+    "source_ids": [
+      "N01",
+      "N12",
+      "N13",
+      "N14"
+    ],
+    "native_instagram": "blocked_or_login",
+    "video": "Captionmirroronly;nativeunwatched",
+    "x": "not_found_in_sample",
+    "marketing": [
+      "Designcollaborations",
+      "Weeklynewsletter/firstorderoffer",
+      "Seasonalstationeryemail",
+      "Affiliateprogramme",
+      "Londonflagship"
+    ]
+  },
+  "reviews": {
+    "source_ids": [
+      "N15",
+      "N16",
+      "N17"
+    ],
+    "sample": "TargetedbrandstationeryReddit/Xqueries;2editorialguides;genericaggregator;officialproducts",
+    "status": "unknown",
+    "limitation": "not_found_in_sample",
+    "finding": "Noverifiedusablepurchaserreviewcorpusorstationeryaggregateadopted;editorialvisibilityisnotbuyerreview"
+  },
+  "unknowns": [
+    "Revenue/GP/annualprofitomittedfromsmallcompanyfiling",
+    "FactoryandSKUcost",
+    "Currenttransactionvaluation/privatefunding",
+    "Indiaeligibility/landedtotal",
+    "Meridasetcontents",
+    "CurrentboundblanknotebookGSM/page/binding",
+    "NativeInstagram/Xpurchaserevidence",
+    "2023numericaccounts"
+  ],
+  "implications": [
+    {
+      "status": "proposed",
+      "statement": "CommissionoriginalIndianbotanicalvisualworldforstickers/letter/leafprovenancearoundplaincobaltnotebook"
+    },
+    {
+      "status": "proposed",
+      "statement": "Test₹3000paidwhole-kitdemandbeforeinventoryscales",
+      "assumptions": "Founderconcept;notestablishedmarketprice"
+    },
+    {
+      "status": "proposed",
+      "statement": "Makeshowpieceplacementsattributabletopaidorders;do nottreatdisplayasvalidation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "N01",
+      "url": "https://shop.ninacampbell.com/pages/about",
+      "title": "Nina Campbell history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "JohnFowlerbackground;1970shop;familyroles;partners"
+      ]
+    },
+    {
+      "id": "N02",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529",
+      "title": "Nina Campbell register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Entity;1971incorporation;formername;address"
+      ]
+    },
+    {
+      "id": "N03",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529/persons-with-significant-control",
+      "title": "Nina Campbell PSC",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "NinaCampbell75%ormore shares"
+      ]
+    },
+    {
+      "id": "N04",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529/filing-history/MzQ5NjA1NDEwMGFkaXF6a2N4/document",
+      "title": "FY2025 Nina accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "Companyonly2025/24BS;smallcompanyincomeomission;aud itexemption;loans"
+      ]
+    },
+    {
+      "id": "N05",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529/filing-history",
+      "title": "Nina filing history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Latest2025accounts;2024and2023filingsavailable"
+      ]
+    },
+    {
+      "id": "N06",
+      "url": "https://shop.ninacampbell.com/products/a5-keepsake-ginko-yulips-blue-green?variant=42781382443224",
+      "title": "Ginko A5 keepsake",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP46.50;boardpaper;90%recycled;England;UK3–5days;internationalbasketpricing"
+      ]
+    },
+    {
+      "id": "N07",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery",
+      "title": "Desk category",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "A4clipboardGBP26.50;name/URLsizeconflict;stockflags"
+      ]
+    },
+    {
+      "id": "N08",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery/material_paper",
+      "title": "Paper desk range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "JesterA5GBP49;AsterpadGBP28.50"
+      ]
+    },
+    {
+      "id": "N09",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery-notecards",
+      "title": "Notecards category",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "Actuallycontainsmemo/stickynotepads;GBP28.50Aster"
+      ]
+    },
+    {
+      "id": "N10",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery/material_rattan",
+      "title": "Rattan desk range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "MeridaSetGBP220;soldout;contentsunverified"
+      ]
+    },
+    {
+      "id": "N11",
+      "url": "https://shop.ninacampbell.com/pages/delivery-returns",
+      "title": "Delivery and returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "FedEx;worldwideclaim;duties;returns30days;exceptions"
+      ]
+    },
+    {
+      "id": "N12",
+      "url": "https://ui.awin.com/merchant-profile/24525",
+      "title": "Nina affiliate programme",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_channel",
+      "claims": [
+        "Affiliatemarketing;stationeryamongcategories"
+      ]
+    },
+    {
+      "id": "N13",
+      "url": "https://milled.com/ninacampbell/heading-back-to-school-0dAaYXe8EE8qBv1o",
+      "title": "Archived back-to-school email",
+      "accessed": "2026-12-03",
+      "evidence_type": "marketing_archive",
+      "claims": [
+        "Seasonalstationerypromotion"
+      ]
+    },
+    {
+      "id": "N14",
+      "url": "https://www.findglocal.com/GB/London/227761967336637/Nina-Campbell",
+      "title": "Nina social mirror",
+      "accessed": "2026-12-03",
+      "evidence_type": "social_mirror",
+      "claims": [
+        "September2026Focus/26reelcaption;team/showroomthemes;notnativevideo"
+      ]
+    },
+    {
+      "id": "N15",
+      "url": "https://origin-www.theenglishhome.co.uk/buyers-guide/shopping/best-stationery-brands/",
+      "title": "English Home stationery guide",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial",
+      "claims": [
+        "Deskaccessoryrange;notpurchaserreview"
+      ]
+    },
+    {
+      "id": "N16",
+      "url": "https://www.countryandtownhouse.com/style/best-stationery/",
+      "title": "Country and Town House guide",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial",
+      "claims": [
+        "Stationeryextension;notmaterialtest"
+      ]
+    },
+    {
+      "id": "N17",
+      "url": "https://www.reviewgorillas.com/uk/nina-campbell/",
+      "title": "Review Gorilla landing",
+      "accessed": "2026-12-03",
+      "evidence_type": "review_aggregator",
+      "claims": [
+        "Locatedonly;nostationeryratingadopted"
+      ]
+    },
+    {
+      "id": "N18",
+      "url": "https://harrisandjones.co.uk/products/decorative-journals",
+      "title": "Harris & Jones decorative journal configurator",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_designer_range"
+    },
+    {
+      "id": "N19",
+      "url": "https://harrisandjones.co.uk/pages/nina-campbell",
+      "title": "Harris & Jones Nina Campbell design range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_designer_range"
+    }
+  ],
+  "claims": [
+    {
+      "id": "nina-campbell-F01",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "fixed_assets = 895873 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 895873,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F02",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "fixed_assets = 1027195 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1027195,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F03",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "stocks = 642115 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 642115,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F04",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "stocks = 716955 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 716955,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F05",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "debtors = 529094 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 529094,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F06",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "debtors = 1144361 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1144361,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F07",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "cash = 82428 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 82428,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F08",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "cash = 360812 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 360812,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F09",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "current_assets = 1253637 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1253637,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F10",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "current_assets = 2222128 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2222128,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F11",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "current_liabilities = 1441482 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1441482,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F12",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "current_liabilities = 2146947 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2146947,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F13",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "net_current_assets = -187845 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -187845,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F14",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "net_current_assets = 75181 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 75181,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F15",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "long_liabilities = 493367 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 493367,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F16",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "long_liabilities = 54017 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 54017,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F17",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "deferred_tax_liability = 86048 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 86048,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F18",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "deferred_tax_liability = 0 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 0,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F19",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "equity = 128613 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 128613,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F20",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "equity = 1048359 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1048359,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F21",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "total_loans = 533367 GBP (31 March2025; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 533367,
+      "unit": "GBP",
+      "period": "31 March2025",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F22",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "total_loans = 149360 GBP (31 March2024; company_only)",
+      "status": "verified",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 149360,
+      "unit": "GBP",
+      "period": "31 March2024",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only"
+    },
+    {
+      "id": "nina-campbell-F23",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "revenue = None GBP (Latestdisclosurechecked3Dec2026; company_only)",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-F24",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "gross_profit = None GBP (Latestdisclosurechecked3Dec2026; company_only)",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-F25",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "operating_profit = None GBP (Latestdisclosurechecked3Dec2026; company_only)",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-F26",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "annual_net_profit = None GBP (Latestdisclosurechecked3Dec2026; company_only)",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-F27",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "notebook_unit_cost = None GBP (Latestdisclosurechecked3Dec2026; company_only)",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-F28",
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "statement": "valuation = None GBP (Latestdisclosurechecked3Dec2026; company_only)",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": null,
+      "unit": "GBP",
+      "period": "Latestdisclosurechecked3Dec2026",
+      "entity": "NINA CAMPBELL LIMITED01023529",
+      "scope": "company_only",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-P01",
+      "brand": "Nina Campbell",
+      "topic": "products",
+      "statement": "A5 Keepsake Ginko Tulips Blue/Green specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "N06"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "A5 Keepsake Ginko Tulips Blue/Green",
+        "price": 46.5,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "source_ids": [
+          "N06"
+        ],
+        "status": "seller_claim",
+        "type": "storagebox",
+        "size": "A5;externalmmunknown",
+        "pages": null,
+        "gsm": null,
+        "binding": "not_applicable_or_unverified",
+        "contents": "Board,paper,basepad;England;90%recycledsellerclaim",
+        "gift_packaging": "notverified"
+      }
+    },
+    {
+      "id": "nina-campbell-P02",
+      "brand": "Nina Campbell",
+      "topic": "products",
+      "statement": "Aster Post It Pad Blue specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "N09"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "Aster Post It Pad Blue",
+        "price": 28.5,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "source_ids": [
+          "N09"
+        ],
+        "status": "seller_claim",
+        "type": "memopad",
+        "size": null,
+        "pages": null,
+        "gsm": null,
+        "binding": "not_applicable_or_unverified",
+        "contents": "Sheetcount/GSM/originnotverified",
+        "gift_packaging": "notverified"
+      }
+    },
+    {
+      "id": "nina-campbell-P03",
+      "brand": "Nina Campbell",
+      "topic": "products",
+      "statement": "Jester A5 Keepsake Blue specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "N08"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "Jester A5 Keepsake Blue",
+        "price": 49,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "source_ids": [
+          "N08"
+        ],
+        "status": "seller_claim",
+        "type": "storagebox",
+        "size": "A5",
+        "pages": null,
+        "gsm": null,
+        "binding": "not_applicable_or_unverified",
+        "contents": "Exactmaterials/originnotcarriedoverfromGinko",
+        "gift_packaging": "notverified"
+      }
+    },
+    {
+      "id": "nina-campbell-P04",
+      "brand": "Nina Campbell",
+      "topic": "products",
+      "statement": "A4 Clipboard Bud Trellis Aqua specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "N07"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "A4 Clipboard Bud Trellis Aqua",
+        "price": 26.5,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "source_ids": [
+          "N07"
+        ],
+        "status": "seller_claim",
+        "type": "clipboard",
+        "size": "A4name;A5URLconflict",
+        "pages": null,
+        "gsm": null,
+        "binding": "not_applicable_or_unverified",
+        "contents": "Soldoutcategory;noincludedpapersconfirmed",
+        "gift_packaging": "notverified"
+      }
+    },
+    {
+      "id": "nina-campbell-P05",
+      "brand": "Nina Campbell",
+      "topic": "products",
+      "statement": "Stationery Set Merida Natural Set specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "N10"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "Stationery Set Merida Natural Set",
+        "price": 220,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "source_ids": [
+          "N10"
+        ],
+        "status": "seller_claim",
+        "type": "deskset",
+        "size": null,
+        "pages": null,
+        "gsm": null,
+        "binding": "not_applicable_or_unverified",
+        "contents": "Rattanfilter;soldout;componentsunknown",
+        "gift_packaging": "notverified"
+      }
+    },
+    {
+      "id": "nina-campbell-C01",
+      "brand": "Nina Campbell",
+      "topic": "identity",
+      "statement": "The designer business opened Campbell & Birley in 1970; Nina Campbell Limited was incorporated in September1971.",
+      "status": "verified",
+      "source_ids": [
+        "N01",
+        "N02"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-C02",
+      "brand": "Nina Campbell",
+      "topic": "identity",
+      "statement": "Henrietta Nina Sylvia Campbell has 75% or more of company shares according to the PSC register.",
+      "status": "verified",
+      "source_ids": [
+        "N03"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-C03",
+      "brand": "Nina Campbell",
+      "topic": "manufacturing",
+      "statement": "Ginko A5 keepsake box is described as handmade in England using board, paper, a base pad and 90% recycled material.",
+      "status": "seller_claim",
+      "source_ids": [
+        "N06"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-C04",
+      "brand": "Nina Campbell",
+      "topic": "manufacturing",
+      "statement": "No verified current blank bound notebook specification was found in Nina Campbell’s own sampled shop; a separately attributed Harris & Jones designer-range journal is documented inHJ01. Exact factory cost remains unknown.",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_found_in_sample"
+    },
+    {
+      "id": "nina-campbell-C05",
+      "brand": "Nina Campbell",
+      "topic": "logistics",
+      "statement": "Accessories tab quotes UK delivery in three to five working days; India basket eligibility was not verified.",
+      "status": "seller_claim",
+      "source_ids": [
+        "N06"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-C06",
+      "brand": "Nina Campbell",
+      "topic": "logistics",
+      "statement": "General policy names FedEx and 30-day returns in unused original condition, with stated exceptions.",
+      "status": "seller_claim",
+      "source_ids": [
+        "N11"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-C07",
+      "brand": "Nina Campbell",
+      "topic": "social",
+      "statement": "The brand uses design collaborations, newsletter offers, an affiliate programme and seasonal stationery email.",
+      "status": "verified",
+      "source_ids": [
+        "N01",
+        "N12",
+        "N13"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-C08",
+      "brand": "Nina Campbell",
+      "topic": "social",
+      "statement": "Secondary social mirror contains a September2026 Focus/26 reel caption; native video was not watched.",
+      "status": "reported",
+      "source_ids": [
+        "N14"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-C09",
+      "brand": "Nina Campbell",
+      "topic": "reviews",
+      "statement": "Editorial stationery guides were found; no usable verified stationery purchaser-review corpus was established.",
+      "status": "unknown",
+      "source_ids": [
+        "N15",
+        "N16",
+        "N17"
+      ],
+      "observed_at": "2026-12-03",
+      "limitation": "not_found_in_sample"
+    },
+    {
+      "id": "nina-campbell-C10",
+      "brand": "Nina Campbell",
+      "topic": "valuation",
+      "statement": "No verified current funding valuation was located.",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_found_in_sample"
+    },
+    {
+      "id": "nina-campbell-A01",
+      "brand": "Nina Campbell",
+      "topic": "funding",
+      "statement": "No verified venture round was located; company balance-sheet loans do not establish a valuation.",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-A02",
+      "brand": "Nina Campbell",
+      "topic": "growth",
+      "statement": "No current revenue growth rate was disclosed in the reviewed small-company accounts.",
+      "status": "unknown",
+      "source_ids": [
+        "N04"
+      ],
+      "observed_at": "2026-12-03",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "nina-campbell-A03",
+      "brand": "Nina Campbell",
+      "topic": "website",
+      "statement": "Shop includes material/category filters, wishlist, basket and shipping tabs; browser performance was not tested.",
+      "status": "verified",
+      "source_ids": [
+        "N06",
+        "N07"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-A04",
+      "brand": "Nina Campbell",
+      "topic": "marketing",
+      "statement": "Design partnerships, newsletter, seasonal stationery emails and affiliate distribution are evidenced.",
+      "status": "verified",
+      "source_ids": [
+        "N01",
+        "N12",
+        "N13"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "nina-campbell-HJ01",
+      "brand": "Nina Campbell",
+      "topic": "products",
+      "statement": "Separate Harris & Jones decorative journal configurator offers Hedgerow attributed to Nina Campbell; £25 unconfigured display,100gsm,A5ruled72/plain80pages; no factory relationship to Nina-shop boxes established.",
+      "status": "seller_claim",
+      "source_ids": [
+        "N18",
+        "N19"
+      ],
+      "observed_at": "2026-12-03"
+    }
+  ],
+  "coverage": [
+    {
+      "brand": "Nina Campbell",
+      "topic": "identity",
+      "status": "covered",
+      "claim_ids": [
+        "nina-campbell-C01",
+        "nina-campbell-C02"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "products",
+      "status": "covered",
+      "claim_ids": [
+        "nina-campbell-P01",
+        "nina-campbell-P02",
+        "nina-campbell-P03",
+        "nina-campbell-P04",
+        "nina-campbell-P05",
+        "nina-campbell-HJ01"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "financials",
+      "status": "limited",
+      "claim_ids": [
+        "nina-campbell-F01",
+        "nina-campbell-F02",
+        "nina-campbell-F03",
+        "nina-campbell-F04",
+        "nina-campbell-F05",
+        "nina-campbell-F06",
+        "nina-campbell-F07",
+        "nina-campbell-F08",
+        "nina-campbell-F09",
+        "nina-campbell-F10",
+        "nina-campbell-F11",
+        "nina-campbell-F12",
+        "nina-campbell-F13",
+        "nina-campbell-F14",
+        "nina-campbell-F15",
+        "nina-campbell-F16",
+        "nina-campbell-F17",
+        "nina-campbell-F18",
+        "nina-campbell-F19",
+        "nina-campbell-F20",
+        "nina-campbell-F21",
+        "nina-campbell-F22",
+        "nina-campbell-F23",
+        "nina-campbell-F24",
+        "nina-campbell-F25",
+        "nina-campbell-F26",
+        "nina-campbell-F27",
+        "nina-campbell-F28"
+      ],
+      "limitation": "Not disclosed or not established in reviewed sources; see dossier."
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "logistics",
+      "status": "covered",
+      "claim_ids": [
+        "nina-campbell-C05",
+        "nina-campbell-C06"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "social",
+      "status": "limited",
+      "claim_ids": [
+        "nina-campbell-C07",
+        "nina-campbell-C08"
+      ],
+      "limitation": "Not disclosed or not established in reviewed sources; see dossier."
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "reviews",
+      "status": "limited",
+      "claim_ids": [
+        "nina-campbell-C09"
+      ],
+      "limitation": "Not disclosed or not established in reviewed sources; see dossier."
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "manufacturing",
+      "status": "limited",
+      "claim_ids": [
+        "nina-campbell-C03",
+        "nina-campbell-C04"
+      ],
+      "limitation": "Not disclosed or not established in reviewed sources; see dossier."
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "valuation",
+      "status": "limited",
+      "claim_ids": [
+        "nina-campbell-C10"
+      ],
+      "limitation": "Not disclosed or not established in reviewed sources; see dossier."
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "funding",
+      "status": "limited",
+      "claim_ids": [
+        "nina-campbell-A01"
+      ],
+      "limitation": "Not disclosed or not established in reviewed sources; see dossier."
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "growth",
+      "status": "limited",
+      "claim_ids": [
+        "nina-campbell-A02"
+      ],
+      "limitation": "Not disclosed or not established in reviewed sources; see dossier."
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "website",
+      "status": "covered",
+      "claim_ids": [
+        "nina-campbell-A03"
+      ]
+    },
+    {
+      "brand": "Nina Campbell",
+      "topic": "marketing",
+      "status": "covered",
+      "claim_ids": [
+        "nina-campbell-A04"
+      ]
+    }
+  ],
+  "brands": [
+    "Nina Campbell"
+  ],
+  "independent_verification": "Completed: /root/midori_research, peer-nina-campbell.md; root visual accounts check; sampled critical claims only."
+}

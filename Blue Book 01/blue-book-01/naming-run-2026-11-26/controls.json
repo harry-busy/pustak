@@ -1,0 +1,30 @@
+[
+  {
+    "name": "example",
+    "domain": "example.com",
+    "status": "REGISTERED",
+    "original_status": "TAKEN",
+    "url": "https://rdap.verisign.com/com/v1/domain/example.com",
+    "checked_utc": "2026-11-26T08:42:45.129045+00:00",
+    "http_status": 200,
+    "final_url": "https://rdap.verisign.com/com/v1/domain/example.com",
+    "object_class": "domain",
+    "ldh_name": "EXAMPLE.COM",
+    "error_code": null,
+    "retry_after": null
+  },
+  {
+    "name": "bb01netcontrolnov26xqv",
+    "domain": "bb01netcontrolnov26xqv.com",
+    "status": "NO_REGISTRATION_RECORD",
+    "original_status": "AVAILABLE",
+    "url": "https://rdap.verisign.com/com/v1/domain/bb01netcontrolnov26xqv.com",
+    "checked_utc": "2026-11-26T08:42:48.135380+00:00",
+    "http_status": 404,
+    "final_url": "https://rdap.verisign.com/com/v1/domain/bb01netcontrolnov26xqv.com",
+    "object_class": null,
+    "ldh_name": null,
+    "error_code": null,
+    "retry_after": null
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "name": "Pustak",
+  "internalProject": "Blue Book 01",
+  "version": "0.1.1",
+  "date": "2026-12-03",
+  "status": {
+    "name": "Founder-approved",
+    "identity": "Proposed; not trademark-cleared or print-approved",
+    "site3D": "On hold"
+  },
+  "positioning": "A plain cobalt notebook for people who think by writing.",
+  "tokens": {
+    "colors": {
+      "cobalt": "#1A41B3",
+      "ink": "#141821",
+      "stone": "#F3EEE5",
+      "white": "#FFFFFF",
+      "muted": "#555B66"
+    },
+    "contrast": {
+      "white_on_cobalt": "8.57",
+      "ink_on_stone": "15.37",
+      "muted_on_stone": "5.91",
+      "ink_on_cobalt": "2.07"
+    },
+    "typography": {
+      "ui": "Inter, system-ui, sans-serif",
+      "availableFallback": "system-ui, sans-serif",
+      "packagedFont": false
+    },
+    "spacing": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96
+    ]
+  },
+  "identity": {
+    "wordmark": "PUSTAK",
+    "status": "Type study only",
+    "clearSpace": "At least cap height of the P",
+    "minDigitalWidthPx": 88,
+    "minPrintWidthMm": 25,
+    "allowedPairs": [
+      "white / cobalt",
+      "ink / stone",
+      "ink / white"
+    ],
+    "physicalBlue": "Sample-approved paper and cover, recorded independently. No stock or dye specified by HEX."
+  },
+  "product": {
+    "comparisonOnly": false,
+    "trimMm": {
+      "width": 165,
+      "height": 220
+    },
+    "interior": "Blank vivid cobalt; no dots or ruled lines",
+    "cover": "Rigid hardcover",
+    "pen": "Sakura Gelly Roll White 08",
+    "paperTargetGsm": 120,
+    "writablePagesTarget": 144,
+    "paperOriginPlan": "Indian-milled first; imported fallback permitted; bind and assemble in Bengaluru"
+  },
+  "assets": [
+    {
+      "path": "images/01-pustak-cover-hero.png",
+      "title": "Closed cover hero",
+      "status": "AI concept, not manufactured photography"
+    },
+    {
+      "path": "images/02-pustak-plain-cobalt-spread.png",
+      "title": "Plain cobalt spread",
+      "status": "AI concept, not manufactured photography"
+    },
+    {
+      "path": "images/03-pustak-binding-edge-macro.png",
+      "title": "Binding and paper-edge macro",
+      "status": "AI concept, not manufactured photography"
+    },
+    {
+      "path": "images/04-pustak-white-ink-in-use.png",
+      "title": "White ink in use",
+      "status": "AI concept, not manufactured photography"
+    },
+    {
+      "path": "images/05-pustak-unboxing-concept.png",
+      "title": "Unboxing concept",
+      "status": "AI concept, not manufactured photography"
+    },
+    {
+      "path": "images/06-pustak-wordmark-cover-macro.png",
+      "title": "Cover mark and texture",
+      "status": "AI concept, not manufactured photography"
+    },
+    {
+      "path": "images/07-pustak-white-ink-angle.png",
+      "title": "White ink in use, angled",
+      "status": "AI concept, not manufactured photography"
+    }
+  ]
+}

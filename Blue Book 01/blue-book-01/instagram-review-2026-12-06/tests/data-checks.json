@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "distinct_handles": 73,
+  "qualified_people": 28,
+  "founders": 12,
+  "creators": 16,
+  "qualified_photos": 23,
+  "qualified_placeholders": 5,
+  "alias_duplicates_counted": false,
+  "follower_filter": null
+}

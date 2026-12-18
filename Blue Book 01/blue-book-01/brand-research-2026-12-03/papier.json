@@ -1,0 +1,1576 @@
+{
+  "brand": "Papier",
+  "as_of": "2026-12-03",
+  "mode": "business",
+  "summary": "Modern funded stationery comparator; substantial gross margin does not imply net profit.",
+  "identity": {
+    "founder": "Taymoor Atighetchi",
+    "founded": 2015,
+    "entity": "PAPIER LTD09534860",
+    "website": "https://www.papier.com/",
+    "ownership": "No currently registrable PSC; exact cap table unknown",
+    "funding": "USD50m SeriesC2022 ledSingular",
+    "valuation": null
+  },
+  "products": [
+    {
+      "name": "Il Giardino",
+      "source_ids": [
+        "P06"
+      ],
+      "status": "seller_claim",
+      "regular_price": 23,
+      "sale_price": 20.7,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "size": "155x215mm",
+      "binding": "hardback;sewingnotverified",
+      "writable_sides": 192,
+      "leaves": 96,
+      "gsm": 100,
+      "included": [
+        "notebook",
+        "freepersonalisation",
+        "ordinarypackaging"
+      ],
+      "optional": [
+        "freegiftnote",
+        "paidgiftboxwhereoffered"
+      ],
+      "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+    },
+    {
+      "name": "Modern Photo",
+      "source_ids": [
+        "P07"
+      ],
+      "status": "seller_claim",
+      "regular_price": 23,
+      "sale_price": 20.7,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "size": "155x215mm",
+      "binding": "hardback;sewingnotverified",
+      "writable_sides": 192,
+      "leaves": 96,
+      "gsm": 100,
+      "included": [
+        "notebook",
+        "freepersonalisation",
+        "ordinarypackaging"
+      ],
+      "optional": [
+        "freegiftnote",
+        "paidgiftboxwhereoffered"
+      ],
+      "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+    },
+    {
+      "name": "In the Grid",
+      "source_ids": [
+        "P08"
+      ],
+      "status": "seller_claim",
+      "regular_price": 23,
+      "sale_price": null,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "size": "178x228mm",
+      "binding": "softbackspiral",
+      "writable_sides": 192,
+      "leaves": 96,
+      "gsm": 100,
+      "included": [
+        "notebook",
+        "freepersonalisation",
+        "ordinarypackaging"
+      ],
+      "optional": [
+        "freegiftnote",
+        "paidgiftboxwhereoffered"
+      ],
+      "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+    },
+    {
+      "name": "Monogram blue leather",
+      "source_ids": [
+        "P09"
+      ],
+      "status": "seller_claim",
+      "regular_price": 40,
+      "sale_price": 32,
+      "currency": "GBP",
+      "storefront": "UK",
+      "observed_at": "2026-12-03",
+      "size": "153x215mm",
+      "binding": "flexileather",
+      "writable_sides": 192,
+      "leaves": null,
+      "gsm": 100,
+      "included": [
+        "notebook",
+        "freepersonalisation",
+        "ordinarypackaging"
+      ],
+      "optional": [
+        "freegiftnote",
+        "paidgiftboxwhereoffered"
+      ],
+      "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+    },
+    {
+      "name": "Memo",
+      "source_ids": [
+        "P10"
+      ],
+      "status": "seller_claim",
+      "regular_price": 27,
+      "sale_price": 24.3,
+      "currency": "EUR",
+      "storefront": "EU",
+      "observed_at": "2026-12-03",
+      "size": "153x215mm",
+      "binding": "hardback",
+      "writable_sides": 192,
+      "leaves": 96,
+      "gsm": 100,
+      "included": [
+        "notebook",
+        "freepersonalisation",
+        "ordinarypackaging"
+      ],
+      "optional": [
+        "freegiftnote",
+        "paidgiftboxwhereoffered"
+      ],
+      "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+    }
+  ],
+  "financials": [
+    {
+      "metric": "revenue",
+      "value": 36005086,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "revenue",
+      "value": 31903310,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "cost_of_sales",
+      "value": 14230915,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "cost_of_sales",
+      "value": 14076328,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "gross_profit",
+      "value": 21774171,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "gross_profit",
+      "value": 17826982,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "operating_profit",
+      "value": 71344,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "operating_profit",
+      "value": -3596795,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "net_profit",
+      "value": -736828,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "net_profit",
+      "value": -4708109,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "cash",
+      "value": 2324411,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "stocks",
+      "value": 2108484,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "debtors",
+      "value": 1839497,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "current_assets",
+      "value": 6272392,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "current_liabilities",
+      "value": 7436868,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "long_liabilities",
+      "value": 151332,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "equity",
+      "value": -1075137,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "operating_cashflow",
+      "value": 1181742,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "verified",
+      "source": "P05"
+    },
+    {
+      "metric": "gross_margin",
+      "value": 60.47526452235109,
+      "unit": "percent",
+      "period": "FY26",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "derived",
+      "source": "P05",
+      "method": "grossprofit/revenue*100"
+    },
+    {
+      "metric": "gross_margin",
+      "value": 55.87815809707519,
+      "unit": "percent",
+      "period": "FY25 restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "derived",
+      "source": "P05",
+      "method": "grossprofit/revenue*100"
+    },
+    {
+      "metric": "operating_margin",
+      "value": 0.19814978361668126,
+      "unit": "percent",
+      "period": "FY26",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "status": "derived",
+      "source": "P05",
+      "method": "operatingprofit/revenue*100"
+    },
+    {
+      "metric": "SeriesC",
+      "value": 50000000,
+      "unit": "USD",
+      "period": "February2022",
+      "entity": "Papier Ltd",
+      "scope": "transaction",
+      "status": "verified",
+      "source": "P04"
+    }
+  ],
+  "logistics": {
+    "source_ids": [
+      "P13",
+      "P14"
+    ],
+    "status": "seller_claim",
+    "india": "Absent from published UK/EU destination list; checkout not tested",
+    "uk_standard": {
+      "carrier": "Evri",
+      "from_GBP": 4.99,
+      "transit_business_days": 2,
+      "processing": "additional;productspecific"
+    },
+    "uk_express": {
+      "carrier": "DPD/Evri",
+      "from_GBP": 6.99,
+      "transit_business_days": 1,
+      "processing": "additional"
+    },
+    "returns": "Personalised generallynotaccepted; contactwithin30daysorderdate. Unpersonalised30daysfreevia service."
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/papier/",
+    "tiktok": "https://www.tiktok.com/@papier",
+    "campaign_source_ids": [
+      "P17",
+      "P25"
+    ],
+    "native_instagram": "blocked_or_login",
+    "native_video": "not_tested;captionindexonly",
+    "x": "not_found_in_sample"
+  },
+  "reviews": {
+    "source_ids": [
+      "P18",
+      "P19",
+      "P20",
+      "P21",
+      "P22"
+    ],
+    "sample": "4Redditthreads2024–26;oneTrustpilotoverview/recentvisible review;sellerwidgets",
+    "status": "customer_report",
+    "trustpilot": {
+      "rating": 4.0,
+      "count": 13824,
+      "observed_at": "2026-12-03"
+    },
+    "limits": "Selfselected;notrepresentative;differentplatformwidgetsnotpooled",
+    "themes": [
+      "Design/personalisation praise",
+      "Mixed pen/paper experience",
+      "Cover/ribbon durability",
+      "Packaging/transit damage"
+    ]
+  },
+  "unknowns": [
+    "Exactcurrentvaluation/captable",
+    "Factory/mill/fullorigins",
+    "SKUcost/CAC/contribution/returns",
+    "Indiaeligibility/landedprice",
+    "NativeInstagram/Xsample",
+    "Thirdcomparablefinancialyear"
+  ],
+  "implications": [
+    {
+      "status": "proposed",
+      "statement": "Test₹3000fullPustakkitwithnotebook,genuineSakura,realleaf,letter,stickers",
+      "assumptions": "Founderconcept;notvalidatedwillingnesstopay"
+    },
+    {
+      "status": "proposed",
+      "statement": "Protectcornersandframedleaf;inkandbindingtestbeforeinventorytripling"
+    }
+  ],
+  "sources": [
+    {
+      "id": "P01",
+      "url": "https://www.papier.com/about-us/",
+      "title": "Papier About",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "Founded 2015; personalisation; design; official Instagram"
+      ]
+    },
+    {
+      "id": "P02",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09534860",
+      "title": "Papier corporate register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Legal entity"
+      ]
+    },
+    {
+      "id": "P03",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09534860/persons-with-significant-control",
+      "title": "Papier PSC",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "No current registrable PSC; founder former PSC ceased January2022"
+      ]
+    },
+    {
+      "id": "P04",
+      "url": "https://www.lw.com/en/news/latham-advises-singular-on-papiers-series-c",
+      "title": "Series C transaction adviser",
+      "accessed": "2026-12-03",
+      "evidence_type": "transaction_participant",
+      "claims": [
+        "USD50m SeriesC; investor names"
+      ]
+    },
+    {
+      "id": "P05",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09534860/filing-history/MzU1MTcxMzkwNmFkaXF6a2N4/document#page=18",
+      "title": "Papier FY26 group accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "FY26 and restated FY25 group income; FY26 group BS; geography/channel; debt refinancing"
+      ]
+    },
+    {
+      "id": "P06",
+      "url": "https://www.papier.com/il-giardino-65138",
+      "title": "Il Giardino notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP23 regular/20.70 sale; size; 100gsm;192sides;giftboxGBP6"
+      ]
+    },
+    {
+      "id": "P07",
+      "url": "https://www.papier.com/modern-photo-23498",
+      "title": "Modern Photo notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP23 regular/20.70 sale; size;100gsm;192sides;giftboxGBP6"
+      ]
+    },
+    {
+      "id": "P08",
+      "url": "https://www.papier.com/in-the-grid-64297",
+      "title": "In the Grid spiral",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP23;178x228mm;100gsm;192sides;dividersGBP6"
+      ]
+    },
+    {
+      "id": "P09",
+      "url": "https://www.papier.com/monogram-64131",
+      "title": "Monogram leather notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP40 regular/32 sale;192pages;100gsm;UK finishing;giftboxGBP6"
+      ]
+    },
+    {
+      "id": "P10",
+      "url": "https://www.papier.com/eu/memo-61848",
+      "title": "Memo EU notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "EUR27 regular/24.30 sale;153x215mm;100gsm;192sides"
+      ]
+    },
+    {
+      "id": "P11",
+      "url": "https://papier.zendesk.com/hc/en-gb/articles/211452989-How-many-pages-do-the-notebooks-have",
+      "title": "Notebook pages help",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_help",
+      "claims": [
+        "Leaves versus sides;Meiji leather paper"
+      ]
+    },
+    {
+      "id": "P12",
+      "url": "https://www.papier.com/sustainability/",
+      "title": "Sustainability",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "Seller FSC/material/packaging claims;cover recycling limits"
+      ]
+    },
+    {
+      "id": "P13",
+      "url": "https://www.papier.com/shipping/",
+      "title": "Shipping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "UK carriers/cost/transit;destination list excludesIndia"
+      ]
+    },
+    {
+      "id": "P14",
+      "url": "https://www.papier.com/returns/",
+      "title": "Returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Personalised restrictions;unpersonalised30daysfree"
+      ]
+    },
+    {
+      "id": "P15",
+      "url": "https://www.papier.com/business/",
+      "title": "Business stationery",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_channel",
+      "claims": [
+        "Up to49orders automatically processed;larger approval"
+      ]
+    },
+    {
+      "id": "P16",
+      "url": "https://www.papier.com/wholesale/",
+      "title": "Wholesale",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_channel",
+      "claims": [
+        "Faire;enquiryroute"
+      ]
+    },
+    {
+      "id": "P17",
+      "url": "https://www.papier.com/designers/damson-madder-x-papier",
+      "title": "Damson Madder collection",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_campaign",
+      "claims": [
+        "Cross-category design collaboration"
+      ]
+    },
+    {
+      "id": "P18",
+      "url": "https://www.trustpilot.com/review/papier.com",
+      "title": "Papier Trustpilot",
+      "accessed": "2026-12-03",
+      "evidence_type": "review_platform",
+      "claims": [
+        "4.0/13824retrieved;claimed paid profile;reviews invited"
+      ]
+    },
+    {
+      "id": "P19",
+      "url": "https://www.reddit.com/r/notebooks/comments/1g1y9m4/papier/",
+      "title": "Reddit October2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "Design appeal;paper and ribbon mixed;referral incentives"
+      ]
+    },
+    {
+      "id": "P20",
+      "url": "https://www.reddit.com/r/notebooks/comments/1n21qg5",
+      "title": "Reddit August2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "Design/personalisation/everyday pen praise"
+      ]
+    },
+    {
+      "id": "P21",
+      "url": "https://www.reddit.com/r/notebooks/comments/1de2b9y/papier_is_bad_quality_and_overrated/",
+      "title": "Reddit June2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "Edges/value/paper complaints;mixed products"
+      ]
+    },
+    {
+      "id": "P22",
+      "url": "https://www.reddit.com/r/notebooks/comments/1v9dtmz/papier_sucks/",
+      "title": "Reddit July2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "One order of3recipejournals:damage/packaging/service complaint"
+      ]
+    },
+    {
+      "id": "P23",
+      "url": "https://www.hoart.cam.ac.uk/admissions/undergraduate-study-1/careers-in-art-history-1/alumni-profiles",
+      "title": "Cambridge alumni",
+      "accessed": "2026-12-03",
+      "evidence_type": "university_primary",
+      "claims": [
+        "Founder education/antiques/Bain"
+      ]
+    },
+    {
+      "id": "P24",
+      "url": "https://www.dmgventures.co.uk/portfolio/why-we-invested-in-d2c-stationery-brand-papier/",
+      "title": "Why DMG invested",
+      "accessed": "2026-12-03",
+      "evidence_type": "investor_primary",
+      "claims": [
+        "Team;founderTheTab;background;brand/design"
+      ]
+    },
+    {
+      "id": "P25",
+      "url": "https://ttanon.com/%40papier",
+      "title": "Papier public TikTok index",
+      "accessed": "2026-12-03",
+      "evidence_type": "social_mirror",
+      "claims": [
+        "Caption-only 2026adventcalendar and Selfridgescollaboration video;notnativewatched"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "papier-F01",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "revenue = 36005086 GBP (52 weeks 4 May2025–2 May2026; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 36005086,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F02",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "revenue = 31903310 GBP (53 weeks 28 Apr2024–3 May2025, restated; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 31903310,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F03",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "cost_of_sales = 14230915 GBP (52 weeks 4 May2025–2 May2026; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 14230915,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F04",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "cost_of_sales = 14076328 GBP (53 weeks 28 Apr2024–3 May2025, restated; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 14076328,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F05",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "gross_profit = 21774171 GBP (52 weeks 4 May2025–2 May2026; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 21774171,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F06",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "gross_profit = 17826982 GBP (53 weeks 28 Apr2024–3 May2025, restated; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 17826982,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F07",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "operating_profit = 71344 GBP (52 weeks 4 May2025–2 May2026; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 71344,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F08",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "operating_profit = -3596795 GBP (53 weeks 28 Apr2024–3 May2025, restated; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -3596795,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F09",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "net_profit = -736828 GBP (52 weeks 4 May2025–2 May2026; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -736828,
+      "unit": "GBP",
+      "period": "52 weeks 4 May2025–2 May2026",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F10",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "net_profit = -4708109 GBP (53 weeks 28 Apr2024–3 May2025, restated; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -4708109,
+      "unit": "GBP",
+      "period": "53 weeks 28 Apr2024–3 May2025, restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F11",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "cash = 2324411 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2324411,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F12",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "stocks = 2108484 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2108484,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F13",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "debtors = 1839497 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1839497,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F14",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "current_assets = 6272392 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 6272392,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F15",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "current_liabilities = 7436868 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 7436868,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F16",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "long_liabilities = 151332 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 151332,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F17",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "equity = -1075137 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -1075137,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F18",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "operating_cashflow = 1181742 GBP (2 May2026 / FY26 cashflow; consolidated_group)",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1181742,
+      "unit": "GBP",
+      "period": "2 May2026 / FY26 cashflow",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "papier-F19",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "gross_margin = 60.47526452235109 percent (FY26; consolidated_group)",
+      "status": "derived",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 60.47526452235109,
+      "unit": "percent",
+      "period": "FY26",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "method": "grossprofit/revenue*100"
+    },
+    {
+      "id": "papier-F20",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "gross_margin = 55.87815809707519 percent (FY25 restated; consolidated_group)",
+      "status": "derived",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 55.87815809707519,
+      "unit": "percent",
+      "period": "FY25 restated",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "method": "grossprofit/revenue*100"
+    },
+    {
+      "id": "papier-F21",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "operating_margin = 0.19814978361668126 percent (FY26; consolidated_group)",
+      "status": "derived",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 0.19814978361668126,
+      "unit": "percent",
+      "period": "FY26",
+      "entity": "PAPIER LTD09534860",
+      "scope": "consolidated_group",
+      "method": "operatingprofit/revenue*100"
+    },
+    {
+      "id": "papier-F22",
+      "brand": "Papier",
+      "topic": "financials",
+      "statement": "SeriesC = 50000000 USD (February2022; transaction)",
+      "status": "verified",
+      "source_ids": [
+        "P04"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 50000000,
+      "unit": "USD",
+      "period": "February2022",
+      "entity": "Papier Ltd",
+      "scope": "transaction"
+    },
+    {
+      "id": "papier-P01",
+      "brand": "Papier",
+      "topic": "products",
+      "statement": "Il Giardino specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "P06"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "Il Giardino",
+        "source_ids": [
+          "P06"
+        ],
+        "status": "seller_claim",
+        "regular_price": 23,
+        "sale_price": 20.7,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "size": "155x215mm",
+        "binding": "hardback;sewingnotverified",
+        "writable_sides": 192,
+        "leaves": 96,
+        "gsm": 100,
+        "included": [
+          "notebook",
+          "freepersonalisation",
+          "ordinarypackaging"
+        ],
+        "optional": [
+          "freegiftnote",
+          "paidgiftboxwhereoffered"
+        ],
+        "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+      }
+    },
+    {
+      "id": "papier-P02",
+      "brand": "Papier",
+      "topic": "products",
+      "statement": "Modern Photo specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "P07"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "Modern Photo",
+        "source_ids": [
+          "P07"
+        ],
+        "status": "seller_claim",
+        "regular_price": 23,
+        "sale_price": 20.7,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "size": "155x215mm",
+        "binding": "hardback;sewingnotverified",
+        "writable_sides": 192,
+        "leaves": 96,
+        "gsm": 100,
+        "included": [
+          "notebook",
+          "freepersonalisation",
+          "ordinarypackaging"
+        ],
+        "optional": [
+          "freegiftnote",
+          "paidgiftboxwhereoffered"
+        ],
+        "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+      }
+    },
+    {
+      "id": "papier-P03",
+      "brand": "Papier",
+      "topic": "products",
+      "statement": "In the Grid specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "P08"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "In the Grid",
+        "source_ids": [
+          "P08"
+        ],
+        "status": "seller_claim",
+        "regular_price": 23,
+        "sale_price": null,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "size": "178x228mm",
+        "binding": "softbackspiral",
+        "writable_sides": 192,
+        "leaves": 96,
+        "gsm": 100,
+        "included": [
+          "notebook",
+          "freepersonalisation",
+          "ordinarypackaging"
+        ],
+        "optional": [
+          "freegiftnote",
+          "paidgiftboxwhereoffered"
+        ],
+        "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+      }
+    },
+    {
+      "id": "papier-P04",
+      "brand": "Papier",
+      "topic": "products",
+      "statement": "Monogram blue leather specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "P09"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "Monogram blue leather",
+        "source_ids": [
+          "P09"
+        ],
+        "status": "seller_claim",
+        "regular_price": 40,
+        "sale_price": 32,
+        "currency": "GBP",
+        "storefront": "UK",
+        "observed_at": "2026-12-03",
+        "size": "153x215mm",
+        "binding": "flexileather",
+        "writable_sides": 192,
+        "leaves": null,
+        "gsm": 100,
+        "included": [
+          "notebook",
+          "freepersonalisation",
+          "ordinarypackaging"
+        ],
+        "optional": [
+          "freegiftnote",
+          "paidgiftboxwhereoffered"
+        ],
+        "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+      }
+    },
+    {
+      "id": "papier-P05",
+      "brand": "Papier",
+      "topic": "products",
+      "statement": "Memo specifications and native storefront price",
+      "status": "seller_claim",
+      "source_ids": [
+        "P10"
+      ],
+      "observed_at": "2026-12-03",
+      "product": {
+        "name": "Memo",
+        "source_ids": [
+          "P10"
+        ],
+        "status": "seller_claim",
+        "regular_price": 27,
+        "sale_price": 24.3,
+        "currency": "EUR",
+        "storefront": "EU",
+        "observed_at": "2026-12-03",
+        "size": "153x215mm",
+        "binding": "hardback",
+        "writable_sides": 192,
+        "leaves": 96,
+        "gsm": 100,
+        "included": [
+          "notebook",
+          "freepersonalisation",
+          "ordinarypackaging"
+        ],
+        "optional": [
+          "freegiftnote",
+          "paidgiftboxwhereoffered"
+        ],
+        "limits": "No pen/sticker/leaf bundle promised. In the Grid product £23/category£20.70 promotion conflict."
+      }
+    },
+    {
+      "id": "papier-C01",
+      "brand": "Papier",
+      "topic": "identity",
+      "statement": "Founded in 2015 by Taymoor Atighetchi; operator is Papier Ltd 09534860.",
+      "status": "verified",
+      "source_ids": [
+        "P01",
+        "P02",
+        "P23"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C02",
+      "brand": "Papier",
+      "topic": "identity",
+      "statement": "No active registrable PSC; founder cessation does not imply no founder shares.",
+      "status": "verified",
+      "source_ids": [
+        "P03"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C03",
+      "brand": "Papier",
+      "topic": "manufacturing",
+      "statement": "Most personalised products are made to order; exact factory costs and supplier chain were not disclosed.",
+      "status": "seller_claim",
+      "source_ids": [
+        "P14"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C04",
+      "brand": "Papier",
+      "topic": "manufacturing",
+      "statement": "Seller describes upcycled leather with latex and a thin acrylic coating, and limits on cover recycling.",
+      "status": "seller_claim",
+      "source_ids": [
+        "P12"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C05",
+      "brand": "Papier",
+      "topic": "logistics",
+      "statement": "UK personalised standard transit is two business days after dispatch with Evri from GBP4.99; printing is additional.",
+      "status": "seller_claim",
+      "source_ids": [
+        "P13"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C06",
+      "brand": "Papier",
+      "topic": "logistics",
+      "statement": "India is absent from the published UK/EU shipping list; Indian checkout was not tested.",
+      "status": "verified",
+      "source_ids": [
+        "P13"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C07",
+      "brand": "Papier",
+      "topic": "logistics",
+      "statement": "Personalised returns generally not accepted; unpersonalised goods have a 30-day free-return policy.",
+      "status": "seller_claim",
+      "source_ids": [
+        "P14"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C08",
+      "brand": "Papier",
+      "topic": "social",
+      "statement": "Damson Madder partnership spans notebooks, journals, planners and diaries.",
+      "status": "verified",
+      "source_ids": [
+        "P17"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C09",
+      "brand": "Papier",
+      "topic": "social",
+      "statement": "A public TikTok mirror indexes advent-calendar and Selfridges collaboration video captions; native videos were not watched.",
+      "status": "reported",
+      "source_ids": [
+        "P25"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C10",
+      "brand": "Papier",
+      "topic": "reviews",
+      "statement": "Four sampled Reddit discussions contain design praise and mixed reports about paper, durability and packaging.",
+      "status": "customer_report",
+      "source_ids": [
+        "P19",
+        "P20",
+        "P21",
+        "P22"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C11",
+      "brand": "Papier",
+      "topic": "reviews",
+      "statement": "Trustpilot overview displayed 4.0 from 13,824 reviews at retrieval; platform widgets are not pooled.",
+      "status": "reported",
+      "source_ids": [
+        "P18"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-C12",
+      "brand": "Papier",
+      "topic": "valuation",
+      "statement": "A current whole-company transaction valuation was not verified.",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_found_in_sample"
+    },
+    {
+      "id": "papier-A01",
+      "brand": "Papier",
+      "topic": "funding",
+      "statement": "US$50m Series C confirmed by transaction adviser in February2022.",
+      "status": "verified",
+      "source_ids": [
+        "P04"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-A02",
+      "brand": "Papier",
+      "topic": "growth",
+      "statement": "Group reported revenue increased from GBP31,903,310 to GBP36,005,086 across unequal 53/52-week periods.",
+      "status": "verified",
+      "source_ids": [
+        "P05"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-A03",
+      "brand": "Papier",
+      "topic": "website",
+      "statement": "Product journey offers format, paper, colour, personalisation and paid add-ons; browser performance was not tested.",
+      "status": "verified",
+      "source_ids": [
+        "P06",
+        "P08",
+        "P09"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "papier-A04",
+      "brand": "Papier",
+      "topic": "marketing",
+      "statement": "Design collaborations, gifting, seasonal offers, wholesale and business stationery are observable channels.",
+      "status": "verified",
+      "source_ids": [
+        "P01",
+        "P15",
+        "P16",
+        "P17"
+      ],
+      "observed_at": "2026-12-03"
+    }
+  ],
+  "coverage": [
+    {
+      "brand": "Papier",
+      "topic": "identity",
+      "status": "covered",
+      "claim_ids": [
+        "papier-C01",
+        "papier-C02"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "products",
+      "status": "covered",
+      "claim_ids": [
+        "papier-P01",
+        "papier-P02",
+        "papier-P03",
+        "papier-P04",
+        "papier-P05"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "financials",
+      "status": "limited",
+      "claim_ids": [
+        "papier-F01",
+        "papier-F02",
+        "papier-F03",
+        "papier-F04",
+        "papier-F05",
+        "papier-F06",
+        "papier-F07",
+        "papier-F08",
+        "papier-F09",
+        "papier-F10",
+        "papier-F11",
+        "papier-F12",
+        "papier-F13",
+        "papier-F14",
+        "papier-F15",
+        "papier-F16",
+        "papier-F17",
+        "papier-F18",
+        "papier-F19",
+        "papier-F20",
+        "papier-F21",
+        "papier-F22"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "logistics",
+      "status": "covered",
+      "claim_ids": [
+        "papier-C05",
+        "papier-C06",
+        "papier-C07"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "social",
+      "status": "limited",
+      "claim_ids": [
+        "papier-C08",
+        "papier-C09"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "reviews",
+      "status": "limited",
+      "claim_ids": [
+        "papier-C10",
+        "papier-C11"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "manufacturing",
+      "status": "limited",
+      "claim_ids": [
+        "papier-C03",
+        "papier-C04"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "valuation",
+      "status": "limited",
+      "claim_ids": [
+        "papier-C12"
+      ],
+      "limitation": "See dossier and explicitunknowns for disclosure/access boundaries"
+    },
+    {
+      "brand": "Papier",
+      "topic": "funding",
+      "status": "covered",
+      "claim_ids": [
+        "papier-A01"
+      ]
+    },
+    {
+      "brand": "Papier",
+      "topic": "growth",
+      "status": "covered",
+      "claim_ids": [
+        "papier-A02"
+      ]
+    },
+    {
+      "brand": "Papier",
+      "topic": "website",
+      "status": "covered",
+      "claim_ids": [
+        "papier-A03"
+      ]
+    },
+    {
+      "brand": "Papier",
+      "topic": "marketing",
+      "status": "covered",
+      "claim_ids": [
+        "papier-A04"
+      ]
+    }
+  ],
+  "brands": [
+    "Papier"
+  ],
+  "independent_verification": "Completed: /root/smythson_research, peer-papier.md; actual scanned accounts visually checked plus sampled products/policies."
+}

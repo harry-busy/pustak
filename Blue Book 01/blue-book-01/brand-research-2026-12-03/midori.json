@@ -1,0 +1,1958 @@
+{
+  "as_of": "2026-12-03",
+  "mode": "business",
+  "brand": "MIDORI / MD PRODUCT",
+  "brands": [
+    "MIDORI",
+    "MD PRODUCT"
+  ],
+  "researcher": "midori_research primary pass",
+  "peer_verification": {
+    "reviewer": "/root/papier_nina_research",
+    "file": "peer-midori.md",
+    "scope": "Entity/rebrand, sampled specs, regional policies, company-sales scope; native social limits remain"
+  },
+  "summary": "MD notebooks moved into the separate MD PRODUCT brand in January2026. Useful benchmark for writing performance, transparent specifications and community; competitor unit costs, current audited margins and valuation remain unavailable.",
+  "identity": {
+    "operating_entity": "Designphil Inc. / 株式会社デザインフィル",
+    "established": "1950-12-26",
+    "original_name": "Midori Shokai",
+    "renamed_designphil": 2007,
+    "headquarters": "Ebisu,Shibuya,Tokyo,Japan",
+    "factory": "Nagareyama,Chiba,Japan",
+    "president": "Yuri Aida",
+    "chairman": "Ichiro Aida",
+    "employees": {
+      "value": 230,
+      "period": "June2026",
+      "status": "verified",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    "holding_owner": {
+      "name": "Designphil Holdings",
+      "stake_percent": 100,
+      "status": "reported",
+      "source_ids": [
+        "S08"
+      ],
+      "limitation": "Recruiter statement; shareholder register not obtained"
+    },
+    "founder_personal_name": {
+      "value": null,
+      "status": "unknown",
+      "limitation": "not_found_in_sample"
+    },
+    "brand_events": [
+      {
+        "event": "MD Notebook launched within MIDORI",
+        "year": 2008,
+        "source_ids": [
+          "S03",
+          "S04"
+        ]
+      },
+      {
+        "event": "TRAVELER'S COMPANY separate brand",
+        "year": 2014,
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "event": "MD PRODUCT separate brand launched",
+        "date": "2026-01-22",
+        "source_ids": [
+          "S03"
+        ]
+      }
+    ],
+    "source_ids": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ]
+  },
+  "products": [
+    {
+      "name": "MD Notebook A5",
+      "sku": "15384006 blank;15385006 lined;15386006 grid;15387006 dot;91804420 Frame",
+      "price": {
+        "value": 1210,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 176,
+      "leaves": {
+        "value": 88,
+        "status": "derived",
+        "method": "pages divided by two"
+      },
+      "gsm": 80,
+      "dimensions_mm": [
+        210,
+        148,
+        10
+      ],
+      "binding": "Thread stitched",
+      "material": "Original MD PAPER",
+      "included": [
+        "Glassine wrapper",
+        "Ribbon bookmark",
+        "Index/bookplate labels"
+      ],
+      "optional": [
+        "Protective cover",
+        "Pens and additional sticker packs"
+      ],
+      "manufacturing_country": "Japan",
+      "status": "seller_claim",
+      "source_ids": [
+        "S09"
+      ]
+    },
+    {
+      "name": "MD Notebook Cotton A5",
+      "sku": "15392006 blank",
+      "price": {
+        "value": 1650,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 176,
+      "leaves": {
+        "value": 88,
+        "status": "derived",
+        "method": "pages divided by two"
+      },
+      "gsm": 75,
+      "dimensions_mm": [
+        210,
+        148,
+        10
+      ],
+      "binding": "Thread stitched",
+      "material": "MD PAPER Cotton;20% cotton pulp",
+      "included": [
+        "Glassine wrapper",
+        "Bookmark",
+        "Index labels"
+      ],
+      "optional": [
+        "Protective cover",
+        "Pens and additional sticker packs"
+      ],
+      "manufacturing_country": "Japan",
+      "status": "seller_claim",
+      "source_ids": [
+        "S10"
+      ]
+    },
+    {
+      "name": "MD Notebook Thick A5",
+      "sku": null,
+      "price": {
+        "value": 1760,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 96,
+      "leaves": {
+        "value": 48,
+        "status": "derived",
+        "method": "pages divided by two"
+      },
+      "gsm": 141,
+      "dimensions_mm": [
+        210,
+        148,
+        10
+      ],
+      "binding": "Codex exposed-spine binding",
+      "material": "Thick MD PAPER",
+      "included": [
+        "Bookmark",
+        "Index labels"
+      ],
+      "optional": [
+        "Protective cover",
+        "Pens and additional sticker packs"
+      ],
+      "manufacturing_country": "Japan",
+      "status": "seller_claim",
+      "source_ids": [
+        "S11"
+      ]
+    },
+    {
+      "name": "MD Notebook1Day1Page A5",
+      "sku": "15389006 blank;15390006 dot",
+      "price": {
+        "value": 2750,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 368,
+      "leaves": {
+        "value": 184,
+        "status": "derived",
+        "method": "pages divided by two"
+      },
+      "gsm": 80,
+      "dimensions_mm": [
+        210,
+        148,
+        20
+      ],
+      "binding": "Codex binding",
+      "material": "Original MD PAPER",
+      "included": [
+        "Corner perforations",
+        "Index labels"
+      ],
+      "optional": [
+        "Protective cover",
+        "Pens and additional sticker packs"
+      ],
+      "manufacturing_country": "Japan",
+      "status": "seller_claim",
+      "source_ids": [
+        "S12"
+      ]
+    }
+  ],
+  "regional_prices": [
+    {
+      "product": "MD Notebook A5",
+      "value": 14.4,
+      "currency": "USD",
+      "storefront": "MD PRODUCT USA",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "S13"
+      ]
+    },
+    {
+      "product": "MD Notebook Thick A5",
+      "value": 20.8,
+      "currency": "USD",
+      "storefront": "MD PRODUCT USA",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "S14"
+      ]
+    },
+    {
+      "product": "MD Notebook A6",
+      "value": 990,
+      "currency": "INR",
+      "storefront": "Artzo India",
+      "observed_at": "2026-12-03",
+      "source_ids": [
+        "S28"
+      ],
+      "limitation": "Retailer price; stock changes; not entire gift kit"
+    }
+  ],
+  "manufacturing": {
+    "status": "seller_claim",
+    "paper_history": "Original MD PAPER development since1960s",
+    "country_selected_notebooks": "Japan",
+    "capabilities": "Printing,processing,binding; traditional methods coexist with machinery",
+    "source_ids": [
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S16",
+      "S17",
+      "S18"
+    ],
+    "unknowns": [
+      "Paper mill",
+      "Fibre supplier and full formulation",
+      "SKU-specific factory routing",
+      "Unit BOM",
+      "Labour minutes",
+      "Reject rate",
+      "Wholesale transfer price"
+    ]
+  },
+  "financials": [
+    {
+      "metric": "Stated capital",
+      "value": 80000000,
+      "unit": "JPY",
+      "period": "Current profile accessed2026-12-03",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://www.designphil.co.jp/corporate-info/profile/",
+      "source_ids": [
+        "S01"
+      ],
+      "limitation": "Not revenue, funding-round size, valuation or cash balance"
+    },
+    {
+      "metric": "Sales",
+      "value": 7560000000,
+      "unit": "JPY",
+      "period": "Year ended June2025",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://job.mynavi.jp/28/pc/search/corp70651/outline.html?func=PCtop",
+      "source_ids": [
+        "S06"
+      ],
+      "limitation": "Employer recruitment self-report; audited accounts not attached; multiple brands/commercial business"
+    },
+    {
+      "metric": "Net profit",
+      "value": 26415000,
+      "unit": "JPY",
+      "period": "Year ended2021-06-30;notice2021-11-09",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "source_ids": [
+        "S07"
+      ],
+      "limitation": "Historical third-party statutory-notice transcription; original notice not independently retrieved"
+    },
+    {
+      "metric": "Retained earnings",
+      "value": 2468382000,
+      "unit": "JPY",
+      "period": "As of2021-06-30",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "source_ids": [
+        "S07"
+      ],
+      "limitation": "Cumulative earnings, not cash or current-year profit"
+    },
+    {
+      "metric": "Total assets",
+      "value": 4564020000,
+      "unit": "JPY",
+      "period": "As of2021-06-30",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "source_ids": [
+        "S07"
+      ],
+      "limitation": "Historical total; current detailed balance sheet unavailable"
+    }
+  ],
+  "financial_unknowns": {
+    "status": "unknown",
+    "limitation": "Private company; no current audited accounts or brand-segment accounts obtained",
+    "metrics": [
+      "Cost of sales",
+      "Gross profit and margin",
+      "Operating profit",
+      "Current net profit",
+      "Cash",
+      "Inventory",
+      "Receivables",
+      "Current and noncurrent liabilities",
+      "Borrowings",
+      "Current net assets/equity",
+      "Cash flow",
+      "Funding rounds",
+      "Valuation",
+      "Three-period comparable growth"
+    ],
+    "warning": "Never divide2021 net profit by2025 sales or treat capital as valuation"
+  },
+  "logistics": [
+    {
+      "seller": "MD PRODUCT Japan",
+      "destinations": "Japan only; no forwarding-agent addresses",
+      "india_eligible": false,
+      "courier": "Yamato",
+      "shipping_fees": [
+        {
+          "value": 550,
+          "currency": "JPY",
+          "method": "courier"
+        },
+        {
+          "value": 330,
+          "currency": "JPY",
+          "method": "eligible Nekopos"
+        }
+      ],
+      "free_shipping_threshold": {
+        "value": 5500,
+        "currency": "JPY",
+        "tax": "included"
+      },
+      "processing": "Qualifying business-day orders before9am normally next business day; weekends/holidays can add a business day",
+      "transit": "Destination-dependent after dispatch; no universal guaranteed total",
+      "returns": "No change-of-mind; defects/wrong item contact within7days",
+      "cancellation": "Self-service within30minutes",
+      "status": "verified",
+      "source_ids": [
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "seller": "MIDORI Japan online store",
+      "destinations": "Domestic storefront; separate from MD PRODUCT store",
+      "courier": "Yamato",
+      "shipping_fees": [
+        {
+          "value": 680,
+          "currency": "JPY"
+        }
+      ],
+      "free_shipping_threshold": {
+        "value": 3300,
+        "currency": "JPY",
+        "tax": "included"
+      },
+      "processing": "Normally within3businessdays excluding weekends/holidays",
+      "returns": "Defects/issues within7days; no customer-convenience returns",
+      "status": "verified",
+      "source_ids": [
+        "S25"
+      ]
+    },
+    {
+      "seller": "MD PRODUCT USA",
+      "destinations": [
+        "United States",
+        "Canada"
+      ],
+      "india_eligible": false,
+      "courier": [
+        "USPS",
+        "FedEx"
+      ],
+      "processing": "Base5–7businessdays; holiday banner observed7–10",
+      "transit": "Standard5–7;priority2–3businessdays after processing; Canada separate FedEx/customs terms",
+      "free_shipping_threshold": {
+        "value": 75,
+        "currency": "USD",
+        "geography": "US",
+        "tax": "excluded"
+      },
+      "duties": "Canada recipient pays applicable charges",
+      "returns": "Unopened US orders within30days of purchase; outside-US excluded; authorisation needed; customer pays except defects",
+      "refund_time": "Bank processing5–7businessdays",
+      "warranty_limit": "No direct overseas collection/support after forwarding or gifts taken abroad",
+      "status": "verified",
+      "source_ids": [
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "seller": "Independent Indian retailers",
+      "destinations": "Retailer-specific",
+      "stockists": [
+        "Artzo Church Street,Bengaluru",
+        "Artzo New BEL Road,Bengaluru",
+        "Aarcaai",
+        "Paper Planning and More",
+        "The Paper Company"
+      ],
+      "processing": null,
+      "courier": null,
+      "returns": null,
+      "status": "verified",
+      "source_ids": [
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "limitation": "MIDORI directory not confirmation of every MD SKU or consignment acceptance"
+    }
+  ],
+  "distribution": {
+    "countries_regions": 47,
+    "period": "October2026",
+    "entity": "Designphil overseas business",
+    "status": "verified",
+    "source_ids": [
+      "S19"
+    ],
+    "limitation": "Distribution presence, not direct Japan-store shipping or sell-through"
+  },
+  "growth": [
+    {
+      "event": "MD PRODUCT USA ecommerce opened",
+      "date": "2026-05-13",
+      "entity": "Designphil America",
+      "status": "verified",
+      "source_ids": [
+        "S20"
+      ]
+    },
+    {
+      "event": "MIDORI Supporters seventh cohort",
+      "date": "2026",
+      "status": "verified",
+      "source_ids": [
+        "S31"
+      ]
+    },
+    {
+      "event": "PASS THE BATON tactile/craft event",
+      "date": "2026-10-10/2026-10-11",
+      "status": "seller_claim",
+      "source_ids": [
+        "S33",
+        "S34"
+      ]
+    }
+  ],
+  "social": [
+    {
+      "platform": "Instagram",
+      "handle": "midori_designphil",
+      "url": "https://www.instagram.com/midori_designphil/",
+      "status": "verified",
+      "source_ids": [
+        "S31",
+        "S35"
+      ],
+      "access": "Official identity; live feed/reels/comments unavailable"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "mdproduct.official",
+      "url": "https://www.instagram.com/mdproduct.official/",
+      "status": "verified",
+      "source_ids": [
+        "S03",
+        "S36"
+      ],
+      "access": "Launch records rename from md_designphil; live feed/reels unavailable"
+    },
+    {
+      "platform": "YouTube",
+      "handle": "midori_official",
+      "url": "https://www.youtube.com/@midori_official",
+      "status": "verified",
+      "source_ids": [
+        "S37",
+        "S38"
+      ],
+      "access": "Channel identity; not full-channel video inspection"
+    },
+    {
+      "platform": "YouTube",
+      "handle": "DESIGNPHILchannel",
+      "url": "https://www.youtube.com/channel/UCqvnLcjAPs_cGmqefwTCdLg",
+      "status": "verified",
+      "source_ids": [
+        "S39"
+      ],
+      "access": "Corporate channel"
+    },
+    {
+      "platform": "X",
+      "handle": "MIDORI_store_jp",
+      "url": "https://x.com/MIDORI_store_jp",
+      "status": "reported",
+      "source_ids": [
+        "S40"
+      ],
+      "access": "Candidate account; primary-source authentication and direct feed unavailable"
+    }
+  ],
+  "video_examples": [
+    {
+      "url": "https://www.youtube.com/watch?v=KyO0PhfpdNI",
+      "date": "2021-05-13",
+      "owner": "Blake's Broadcast",
+      "type": "independent_review",
+      "inspection": "Indexed description only; frames/transcript not inspected",
+      "disclosure": "Affiliate links; creator says not sponsored",
+      "source_ids": [
+        "S48"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9r5qSVRhqMc",
+      "date": "2022-06-21",
+      "owner": "Stationery At4",
+      "type": "independent_review",
+      "inspection": "Indexed description only; frames/transcript not inspected",
+      "source_ids": [
+        "S49"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "source_ids": [
+        "S41"
+      ],
+      "date": "2026-09-12",
+      "platform": "Reddit",
+      "sentiment": "mixed_negative",
+      "finding": "Pre-inked stamp bled; fountain pens reportedly worked; replies discuss ink chemistry",
+      "limitation": "Anecdote; no verified batch identity or defect frequency",
+      "status": "customer_report",
+      "observed_at": "2026-12-03",
+      "url": "https://www.reddit.com/r/notebooks/comments/1weogiq/disappointed_with_midori_md_notebooks_bleeds_with/"
+    },
+    {
+      "source_ids": [
+        "S42"
+      ],
+      "date": "2026-08-02",
+      "platform": "Reddit",
+      "sentiment": "positive_mixed",
+      "finding": "Flat opening, crisp lines and consistent feel; sheen/shading preferences differ",
+      "limitation": "Anecdote; replies disagree",
+      "status": "customer_report",
+      "observed_at": "2026-12-03",
+      "url": "https://www.reddit.com/r/fountainpens/comments/1vd8h4q/finished_my_first_midori_md_journal/"
+    },
+    {
+      "source_ids": [
+        "S43"
+      ],
+      "date": "2026-05-11",
+      "platform": "Reddit",
+      "sentiment": "mixed",
+      "finding": "Informal four-pen test reports ghosting but enjoyable writing",
+      "limitation": "Not a controlled test; ghosting differs from bleeding",
+      "status": "customer_report",
+      "observed_at": "2026-12-03",
+      "url": "https://www.reddit.com/r/notebooks/comments/1ta07ao/midori_md_quick_test/"
+    },
+    {
+      "source_ids": [
+        "S44"
+      ],
+      "date": "2026-07-08",
+      "platform": "Reddit",
+      "sentiment": "changing",
+      "finding": "Initial smudging/ghosting complaint; later edit appreciates flat opening and adjusts pens",
+      "limitation": "Seller provenance and batch not verified",
+      "status": "customer_report",
+      "observed_at": "2026-12-03",
+      "url": "https://www.reddit.com/r/notebooks/comments/1uqsb0l/midori_paper/"
+    },
+    {
+      "source_ids": [
+        "S45"
+      ],
+      "date": "2026-04-24",
+      "platform": "Reddit",
+      "sentiment": "positive_mixed",
+      "finding": "Sakura Pigma Micron drawing works; heavier coverage ghosts",
+      "limitation": "Does not test Sakura opaque white gel on dark paper",
+      "status": "customer_report",
+      "observed_at": "2026-12-03",
+      "url": "https://www.reddit.com/r/notebooks/comments/1su7chy/excited_to_add_drawings_to_my_journal_again/"
+    },
+    {
+      "source_ids": [
+        "S46"
+      ],
+      "date": "Purchases July/August2026",
+      "platform": "Feefo retailer product page",
+      "sentiment": "positive_mixed",
+      "finding": "Two-review sample: enjoyment, cream colour and desire for cover",
+      "limitation": "Small retailer/product sample, not brand rating",
+      "status": "customer_report",
+      "observed_at": "2026-12-03",
+      "url": "https://www.feefo.com/en-GB/reviews/first-stop-stationers-limited/products/midori-md-notebook-b6?displayFeedbackType=PRODUCT&parentSku=15763896402304&timeFrame=YEAR"
+    },
+    {
+      "source_ids": [
+        "S47"
+      ],
+      "date": "Historical editorial",
+      "platform": "Fountain Pen Love",
+      "sentiment": "paper_test",
+      "finding": "Independent writing test adds pen-specific context",
+      "limitation": "Historical tested notebook, not every current production batch",
+      "status": "customer_report",
+      "observed_at": "2026-12-03",
+      "url": "https://fountainpenlove.com/reviews/midori-md-notebook-review/"
+    }
+  ],
+  "unknowns": [
+    "Current audited financial series and detailed balance sheet",
+    "Brand-level revenue/profit and exact unit costs",
+    "Paper mill, full fibre and sizing formula",
+    "Actual financial impact of campaigns",
+    "Full Instagram/X reviews and current social metrics",
+    "Original founder identity/education",
+    "India seller-specific current courier, timing and policy",
+    "Consignment willingness or stockist commercial terms"
+  ],
+  "implications": [
+    {
+      "topic": "Product quality",
+      "recommendation": "Test actual cobalt production paper with exact Sakura pen for opacity,drying,rub,transfer and storage",
+      "status": "proposed",
+      "assumptions": "Pustak uses dark plain pages and Sakura opaque white pen; MD cream-paper performance is not transferable proof"
+    },
+    {
+      "topic": "Framed leaf/stickers/letter",
+      "recommendation": "Retain promised genuine framed leaf and original letter; make sticker function/count explicit; prototype humidity/crush resistance",
+      "status": "proposed",
+      "assumptions": "User's planned Indian kit scope; competitor sources do not supply Pustak BOM"
+    },
+    {
+      "topic": "Pricing",
+      "recommendation": "Treat INR2500–3000 as a hypothesis to validate with paid demand and contribution",
+      "status": "proposed",
+      "assumptions": "Founder proposed retail range; no competitor private gross margin inferred"
+    },
+    {
+      "topic": "Retail",
+      "recommendation": "Explore a supervised writing trial and complete sample kit; Artzo is a relevant lead",
+      "status": "proposed",
+      "assumptions": "No partner acceptance or outreach completed"
+    },
+    {
+      "topic": "Batch scaling",
+      "recommendation": "Gate1000→3000→9000 on actual paid sell-through,defects,repeat/referral and contribution after commissions/delivery/acquisition",
+      "status": "proposed",
+      "assumptions": "Founder proposed batch progression; waitlists are not paid demand"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.designphil.co.jp/corporate-info/profile/",
+      "title": "Designphil Japanese corporate profile",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_corporate",
+      "claims": [
+        "legal identity",
+        "capital",
+        "230 employees June 2026",
+        "leadership",
+        "locations"
+      ]
+    },
+    {
+      "id": "S02",
+      "url": "https://www.designphil.co.jp/english/corporate-info/history/",
+      "title": "Designphil corporate history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_corporate",
+      "claims": [
+        "1950 establishment",
+        "2007 rename",
+        "2014 TRAVELER'S COMPANY separation",
+        "2026 MD separation"
+      ]
+    },
+    {
+      "id": "S03",
+      "url": "https://www.designphil.co.jp/english/information/press/entry-6532/",
+      "title": "MD PRODUCT launch announcement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "22 January 2026 launch",
+        "2008 notebook heritage",
+        "Instagram rename",
+        "launch event"
+      ]
+    },
+    {
+      "id": "S04",
+      "url": "https://www.midori-japan.co.jp/english/about/history/",
+      "title": "MIDORI brand history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "green name",
+        "paper development",
+        "notebook history"
+      ]
+    },
+    {
+      "id": "S05",
+      "url": "https://note.com/yurittie/n/ne1a3780b877c",
+      "title": "Yuri Aida on MD PRODUCT",
+      "accessed": "2026-12-03",
+      "evidence_type": "executive_owned_content",
+      "claims": [
+        "MD stands for Midori Diary",
+        "brand intention"
+      ]
+    },
+    {
+      "id": "S06",
+      "url": "https://job.mynavi.jp/28/pc/search/corp70651/outline.html?func=PCtop",
+      "title": "Designphil recruitment company outline",
+      "accessed": "2026-12-03",
+      "evidence_type": "employer_selfreport",
+      "claims": [
+        "FY June2025 sales"
+      ]
+    },
+    {
+      "id": "S07",
+      "url": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "title": "Designphil 71st period financial notice transcription",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_statutory_transcription",
+      "claims": [
+        "June2021 net profit",
+        "retained earnings",
+        "total assets"
+      ]
+    },
+    {
+      "id": "S08",
+      "url": "https://www.r-agent.com/viewjob/jkd2d5a3a48869d8c9/",
+      "title": "Designphil recruiter company information",
+      "accessed": "2026-12-03",
+      "evidence_type": "recruiter_report",
+      "claims": [
+        "private company",
+        "holding company ownership"
+      ]
+    },
+    {
+      "id": "S09",
+      "url": "https://md-product.com/products/md-notebook-a5",
+      "title": "MD Notebook A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY1210",
+        "176 pages",
+        "80gsm",
+        "binding",
+        "accessories"
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://md-product.com/products/md-notebook-cotton-a5",
+      "title": "MD Notebook Cotton A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY1650",
+        "176 pages",
+        "75gsm",
+        "20 percent cotton"
+      ]
+    },
+    {
+      "id": "S11",
+      "url": "https://md-product.com/en/products/md-notebook-thick-a5",
+      "title": "MD Notebook Thick A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY1760",
+        "96 pages",
+        "141gsm",
+        "codex binding"
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://md-product.com/en/products/md-notebook-1day-a5",
+      "title": "MD Notebook 1Day1Page A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY2750",
+        "368 pages",
+        "80gsm",
+        "20mm thickness"
+      ]
+    },
+    {
+      "id": "S13",
+      "url": "https://md-product-usa.com/products/md-notebook-a5",
+      "title": "MD Notebook A5 USA",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "USD14.40",
+        "conditional diary promotion"
+      ]
+    },
+    {
+      "id": "S14",
+      "url": "https://md-product-usa.com/products/md-notebook-thick-a5",
+      "title": "MD Notebook Thick A5 USA",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "USD20.80"
+      ]
+    },
+    {
+      "id": "S15",
+      "url": "https://md-product.com/en/collections/a6",
+      "title": "MD A6 collection",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_storefront",
+      "claims": [
+        "A6JPY990",
+        "separately priced covers"
+      ]
+    },
+    {
+      "id": "S16",
+      "url": "https://www.designphil.co.jp/style/manufacturing/idea/",
+      "title": "Designphil manufacturing ideas",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "paper development",
+        "binding rationale"
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://www.designphil.co.jp/english/style/manufacturing/technique/",
+      "title": "Designphil manufacturing techniques",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "industrial and traditional capabilities"
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://md-product.com/en/pages/about",
+      "title": "About MD PRODUCT",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "paper feel",
+        "brand proposition"
+      ]
+    },
+    {
+      "id": "S19",
+      "url": "https://www.designphil.co.jp/english/corporate-info/overseas/",
+      "title": "Designphil overseas business",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_corporate",
+      "claims": [
+        "47 countries and regions October2026",
+        "India distribution"
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://www.designphil.co.jp/english/information/press/entry-6645/",
+      "title": "MD PRODUCT USA store opening",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "13 May2026 opening",
+        "Designphil America operation"
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "https://md-product.com/pages/guide",
+      "title": "MD PRODUCT Japan shopping guide",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Japan shipping",
+        "Yamato",
+        "fees",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "https://md-product.com/pages/help/",
+      "title": "MD PRODUCT Japan FAQ",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "no forwarding",
+        "defect policy",
+        "gift wrapping",
+        "cancellation"
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://md-product-usa.com/policies/shipping-policy",
+      "title": "MD PRODUCT USA shipping policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "US and Canada",
+        "carriers",
+        "processing",
+        "transit"
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://md-product-usa.com/policies/refund-policy",
+      "title": "MD PRODUCT USA return policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "US unopened30days",
+        "outsideUS excluded",
+        "return costs",
+        "holiday banner"
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://www.midori-store.net/",
+      "title": "MIDORI Japan official store",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_storefront",
+      "claims": [
+        "separate delivery fees",
+        "Yamato",
+        "three-day dispatch",
+        "returns"
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://www.midori-japan.co.jp/english/where-to-buy/",
+      "title": "MIDORI official dealer directory",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_stockist_list",
+      "claims": [
+        "Artzo Bengaluru",
+        "Indian online retailers"
+      ]
+    },
+    {
+      "id": "S27",
+      "url": "https://md-product.com/en/pages/shop-list",
+      "title": "MD PRODUCT shop list",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_stockist_list",
+      "claims": [
+        "separate MD locator",
+        "dynamic results access limitation"
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://www.artzo.in/category/md-paper",
+      "title": "Artzo India MD Paper category",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "claims": [
+        "A6 INR990",
+        "drawing pen INR400"
+      ]
+    },
+    {
+      "id": "S29",
+      "url": "https://www.midori-store.net/SHOP/15305006.html",
+      "title": "Discontinued MD Notebook Light A5 grid",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "discontinued old product"
+      ]
+    },
+    {
+      "id": "S30",
+      "url": "https://www.designphil.co.jp/information/press/entry-8680/",
+      "title": "MD2027 diaries announcement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "dated diaries differ from undated notebooks"
+      ]
+    },
+    {
+      "id": "S31",
+      "url": "https://www.midori-japan.co.jp/information/news/34706/",
+      "title": "MIDORI Supporters seventh cohort",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_community",
+      "claims": [
+        "community July2020",
+        "2026 Instagram programme"
+      ]
+    },
+    {
+      "id": "S32",
+      "url": "https://www.designphil.co.jp/information/press/entry-8090/",
+      "title": "2025 stationery expo announcement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_campaign",
+      "claims": [
+        "product trial",
+        "limited gifts",
+        "colour voting"
+      ]
+    },
+    {
+      "id": "S33",
+      "url": "https://www.designphil.co.jp/information/press/entry-9014/",
+      "title": "PASS THE BATON2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_campaign",
+      "claims": [
+        "October2026 event",
+        "conditional tote gift"
+      ]
+    },
+    {
+      "id": "S34",
+      "url": "https://note.com/designphil/n/n334144bae892",
+      "title": "Official event recap",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_owned_content",
+      "claims": [
+        "craft activities",
+        "offcuts"
+      ]
+    },
+    {
+      "id": "S35",
+      "url": "https://www.instagram.com/midori_designphil/",
+      "title": "MIDORI Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account_limited_access",
+      "claims": [
+        "official account identity; feed unavailable"
+      ]
+    },
+    {
+      "id": "S36",
+      "url": "https://www.instagram.com/mdproduct.official/",
+      "title": "MD PRODUCT Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account_limited_access",
+      "claims": [
+        "account linked by launch press; feed unavailable"
+      ]
+    },
+    {
+      "id": "S37",
+      "url": "https://www.youtube.com/@midori_official",
+      "title": "MIDORI YouTube",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account",
+      "claims": [
+        "channel identity"
+      ]
+    },
+    {
+      "id": "S38",
+      "url": "https://www.designphil.co.jp/information/press/entry-7615/",
+      "title": "Official MIDORI product communication",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "official YouTube handle"
+      ]
+    },
+    {
+      "id": "S39",
+      "url": "https://www.youtube.com/channel/UCqvnLcjAPs_cGmqefwTCdLg",
+      "title": "Designphil YouTube",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account",
+      "claims": [
+        "corporate channel"
+      ]
+    },
+    {
+      "id": "S40",
+      "url": "https://x.com/MIDORI_store_jp",
+      "title": "Candidate MIDORI store X account",
+      "accessed": "2026-12-03",
+      "evidence_type": "social_account_unconfirmed",
+      "claims": [
+        "direct access unavailable; primary authentication not obtained"
+      ]
+    },
+    {
+      "id": "S41",
+      "url": "https://www.reddit.com/r/notebooks/comments/1weogiq/disappointed_with_midori_md_notebooks_bleeds_with/",
+      "title": "Reddit pre-inked stamp experience",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "12September2026 stamp bleed discussion"
+      ]
+    },
+    {
+      "id": "S42",
+      "url": "https://www.reddit.com/r/fountainpens/comments/1vd8h4q/finished_my_first_midori_md_journal/",
+      "title": "Reddit completed MD journal",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "2August2026 positive writing feel"
+      ]
+    },
+    {
+      "id": "S43",
+      "url": "https://www.reddit.com/r/notebooks/comments/1ta07ao/midori_md_quick_test/",
+      "title": "Reddit MD quick pen test",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "11May2026 ghosting"
+      ]
+    },
+    {
+      "id": "S44",
+      "url": "https://www.reddit.com/r/notebooks/comments/1uqsb0l/midori_paper/",
+      "title": "Reddit MD changing reaction",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "8July2026 smudging and later adjustment"
+      ]
+    },
+    {
+      "id": "S45",
+      "url": "https://www.reddit.com/r/notebooks/comments/1su7chy/excited_to_add_drawings_to_my_journal_again/",
+      "title": "Reddit drawing use",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "24April2026 Sakura Micron and heavy coverage"
+      ]
+    },
+    {
+      "id": "S46",
+      "url": "https://www.feefo.com/en-GB/reviews/first-stop-stationers-limited/products/midori-md-notebook-b6?displayFeedbackType=PRODUCT&parentSku=15763896402304&timeFrame=YEAR",
+      "title": "Feefo retailer MD B6 reviews",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_review_sample",
+      "claims": [
+        "two JulyAugust2026 purchases",
+        "colour and cover comments"
+      ]
+    },
+    {
+      "id": "S47",
+      "url": "https://fountainpenlove.com/reviews/midori-md-notebook-review/",
+      "title": "Fountain Pen Love MD review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_editorial",
+      "claims": [
+        "historical paper testing"
+      ]
+    },
+    {
+      "id": "S48",
+      "url": "https://www.youtube.com/watch?v=KyO0PhfpdNI",
+      "title": "Blake's Broadcast MD review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_video_indexed_description",
+      "claims": [
+        "13May2021 review",
+        "affiliate disclosure; frames not inspected"
+      ]
+    },
+    {
+      "id": "S49",
+      "url": "https://www.youtube.com/watch?v=9r5qSVRhqMc",
+      "title": "Stationery At4 MD review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_video_indexed_description",
+      "claims": [
+        "21June2022 review; frames not inspected"
+      ]
+    },
+    {
+      "id": "S50",
+      "url": "https://www.reddit.com/r/fountainpens/comments/gre0aj",
+      "title": "Older MD cover and paper discussion",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "cover protection and paper texture"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "brand": "MD PRODUCT",
+      "topic": "identity",
+      "statement": "MD PRODUCT launched as separate Designphil brand22January2026",
+      "status": "verified",
+      "source_ids": [
+        "S03"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C02",
+      "brand": "MIDORI",
+      "topic": "identity",
+      "statement": "Designphil Inc. is the operating company; MIDORI and MD PRODUCT are distinct brands",
+      "status": "verified",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C03",
+      "brand": "MIDORI",
+      "topic": "financials",
+      "statement": "Stated capital is reported for Designphil company scope",
+      "metric": "Stated capital",
+      "value": 80000000,
+      "unit": "JPY",
+      "period": "Current profile accessed2026-12-03",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://www.designphil.co.jp/corporate-info/profile/",
+      "source_ids": [
+        "S01"
+      ],
+      "limitation": "Not revenue, funding-round size, valuation or cash balance",
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C04",
+      "brand": "MIDORI",
+      "topic": "financials",
+      "statement": "Sales is reported for Designphil company scope",
+      "metric": "Sales",
+      "value": 7560000000,
+      "unit": "JPY",
+      "period": "Year ended June2025",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://job.mynavi.jp/28/pc/search/corp70651/outline.html?func=PCtop",
+      "source_ids": [
+        "S06"
+      ],
+      "limitation": "Employer recruitment self-report; audited accounts not attached; multiple brands/commercial business",
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C05",
+      "brand": "MIDORI",
+      "topic": "financials",
+      "statement": "Net profit is reported for Designphil company scope",
+      "metric": "Net profit",
+      "value": 26415000,
+      "unit": "JPY",
+      "period": "Year ended2021-06-30;notice2021-11-09",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "source_ids": [
+        "S07"
+      ],
+      "limitation": "Historical third-party statutory-notice transcription; original notice not independently retrieved",
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C06",
+      "brand": "MIDORI",
+      "topic": "financials",
+      "statement": "Retained earnings is reported for Designphil company scope",
+      "metric": "Retained earnings",
+      "value": 2468382000,
+      "unit": "JPY",
+      "period": "As of2021-06-30",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "source_ids": [
+        "S07"
+      ],
+      "limitation": "Cumulative earnings, not cash or current-year profit",
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C07",
+      "brand": "MIDORI",
+      "topic": "financials",
+      "statement": "Total assets is reported for Designphil company scope",
+      "metric": "Total assets",
+      "value": 4564020000,
+      "unit": "JPY",
+      "period": "As of2021-06-30",
+      "entity": "Designphil Inc.",
+      "scope": "company_only",
+      "status": "reported",
+      "source": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "source_ids": [
+        "S07"
+      ],
+      "limitation": "Historical total; current detailed balance sheet unavailable",
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C08",
+      "brand": "MD PRODUCT",
+      "topic": "products",
+      "statement": "MD Notebook A5 Japanese storefront specifications and price",
+      "status": "seller_claim",
+      "source_ids": [
+        "S09"
+      ],
+      "observed_at": "2026-12-03",
+      "price": {
+        "value": 1210,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 176,
+      "gsm": 80
+    },
+    {
+      "id": "C09",
+      "brand": "MD PRODUCT",
+      "topic": "products",
+      "statement": "MD Notebook Cotton A5 Japanese storefront specifications and price",
+      "status": "seller_claim",
+      "source_ids": [
+        "S10"
+      ],
+      "observed_at": "2026-12-03",
+      "price": {
+        "value": 1650,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 176,
+      "gsm": 75
+    },
+    {
+      "id": "C10",
+      "brand": "MD PRODUCT",
+      "topic": "products",
+      "statement": "MD Notebook Thick A5 Japanese storefront specifications and price",
+      "status": "seller_claim",
+      "source_ids": [
+        "S11"
+      ],
+      "observed_at": "2026-12-03",
+      "price": {
+        "value": 1760,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 96,
+      "gsm": 141
+    },
+    {
+      "id": "C11",
+      "brand": "MD PRODUCT",
+      "topic": "products",
+      "statement": "MD Notebook1Day1Page A5 Japanese storefront specifications and price",
+      "status": "seller_claim",
+      "source_ids": [
+        "S12"
+      ],
+      "observed_at": "2026-12-03",
+      "price": {
+        "value": 2750,
+        "currency": "JPY",
+        "tax": "Japanese consumption tax included",
+        "storefront": "MD PRODUCT Japan",
+        "observed_at": "2026-12-03"
+      },
+      "pages": 368,
+      "gsm": 80
+    },
+    {
+      "id": "C12",
+      "brand": "MIDORI",
+      "topic": "financials",
+      "statement": "No current audited brand margin,unit COGS or valuation was established",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_found_in_sample"
+    },
+    {
+      "id": "C13",
+      "brand": "MD PRODUCT",
+      "topic": "logistics",
+      "statement": "MD Japan store ships domestically and excludes forwarding-agent destinations",
+      "status": "verified",
+      "source_ids": [
+        "S21",
+        "S22"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C14",
+      "brand": "MD PRODUCT",
+      "topic": "reviews",
+      "statement": "2026 public sample contains praise for writing and flat opening alongside ghosting,smudging and ink-specific bleed anecdotes",
+      "status": "customer_report",
+      "source_ids": [
+        "S41",
+        "S42",
+        "S43",
+        "S44",
+        "S45"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C15",
+      "brand": "MIDORI",
+      "topic": "social",
+      "statement": "Instagram official identity verified but current feed/reels/comments not inspected",
+      "status": "verified",
+      "source_ids": [
+        "S31",
+        "S35",
+        "S03",
+        "S36"
+      ],
+      "observed_at": "2026-12-03",
+      "limitation": "blocked_or_login"
+    },
+    {
+      "id": "C16",
+      "brand": "MIDORI",
+      "topic": "manufacturing",
+      "statement": "Japan-made selected notebooks and general Designphil process capabilities are documented; mill and unit BOM unavailable",
+      "status": "seller_claim",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S16",
+        "S17"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C17",
+      "brand": "MIDORI",
+      "topic": "logistics",
+      "statement": "MIDORI Japan store policy distinct; India dealer list includes Artzo and online retailers",
+      "status": "verified",
+      "source_ids": [
+        "S25",
+        "S26"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C18",
+      "brand": "MIDORI",
+      "topic": "website",
+      "statement": "Public text pages show product education,commerce and relevant store links",
+      "status": "seller_claim",
+      "source_ids": [
+        "S25",
+        "S26"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C19",
+      "brand": "MIDORI",
+      "topic": "marketing",
+      "statement": "Supporters and stationery expo communications show community,demos and limited gifts",
+      "status": "seller_claim",
+      "source_ids": [
+        "S31",
+        "S32"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C20",
+      "brand": "MIDORI",
+      "topic": "funding",
+      "statement": "External funding rounds not established in reviewed public sources",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_found_in_sample"
+    },
+    {
+      "id": "C21",
+      "brand": "MIDORI",
+      "topic": "valuation",
+      "statement": "Current valuation not established",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "C22",
+      "brand": "MIDORI",
+      "topic": "growth",
+      "statement": "Designphil47-region footprint and seventh Supporters cohort document reach/activity",
+      "status": "verified",
+      "source_ids": [
+        "S19",
+        "S31"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C23",
+      "brand": "MD PRODUCT",
+      "topic": "manufacturing",
+      "statement": "Japan-made selected notebooks and general Designphil process capabilities are documented; mill and unit BOM unavailable",
+      "status": "seller_claim",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S16",
+        "S17"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C24",
+      "brand": "MD PRODUCT",
+      "topic": "logistics",
+      "statement": "Japan MD store domestic only; USA store US and Canada with distinct policies",
+      "status": "verified",
+      "source_ids": [
+        "S21",
+        "S22",
+        "S23",
+        "S24"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C25",
+      "brand": "MD PRODUCT",
+      "topic": "website",
+      "statement": "Public text pages show product education,commerce and relevant store links",
+      "status": "seller_claim",
+      "source_ids": [
+        "S09",
+        "S18",
+        "S21",
+        "S27"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C26",
+      "brand": "MD PRODUCT",
+      "topic": "marketing",
+      "statement": "Launch/gallery and craft-event communications show tactile/community positioning",
+      "status": "seller_claim",
+      "source_ids": [
+        "S03",
+        "S33",
+        "S34"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C27",
+      "brand": "MD PRODUCT",
+      "topic": "funding",
+      "statement": "External funding rounds not established in reviewed public sources",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_found_in_sample"
+    },
+    {
+      "id": "C28",
+      "brand": "MD PRODUCT",
+      "topic": "valuation",
+      "statement": "Current valuation not established",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "C29",
+      "brand": "MD PRODUCT",
+      "topic": "growth",
+      "statement": "MD PRODUCT USA store opening is verified distribution expansion",
+      "status": "verified",
+      "source_ids": [
+        "S20"
+      ],
+      "observed_at": "2026-12-03"
+    }
+  ],
+  "coverage": [
+    {
+      "brand": "MIDORI",
+      "topic": "identity",
+      "status": "covered",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "financials",
+      "status": "limited",
+      "claim_ids": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C12"
+      ],
+      "limitation": "Company-level public figures are not standalone brand accounts; no current audited financial series obtained"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "products",
+      "status": "limited",
+      "claim_ids": [
+        "C08",
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "limitation": "Research focuses on the MD notebook lineage; current MIDORI-only ranges are contextual, not exhaustively SKU-profiled"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "manufacturing",
+      "status": "limited",
+      "claim_ids": [
+        "C16"
+      ],
+      "limitation": "General company capability does not identify SKU routing or private supplier costs"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "logistics",
+      "status": "covered",
+      "claim_ids": [
+        "C17"
+      ]
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "website",
+      "status": "limited",
+      "claim_ids": [
+        "C18"
+      ],
+      "limitation": "Text-page inspection; no live browser performance or checkout measurement"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "marketing",
+      "status": "covered",
+      "claim_ids": [
+        "C19"
+      ]
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "reviews",
+      "status": "limited",
+      "claim_ids": [
+        "C14"
+      ],
+      "limitation": "Dated finite MD notebook sample; no universal rating or current batch identity; older MIDORI naming persists"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "funding",
+      "status": "limited",
+      "claim_ids": [
+        "C20"
+      ],
+      "limitation": "Private company; holding-company relationship is not a funding-round disclosure"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "valuation",
+      "status": "limited",
+      "claim_ids": [
+        "C21"
+      ],
+      "limitation": "Capital and historical asset totals are not valuation"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "growth",
+      "status": "limited",
+      "claim_ids": [
+        "C22"
+      ],
+      "limitation": "No comparable multi-year brand revenue/profit series or campaign ROI"
+    },
+    {
+      "brand": "MIDORI",
+      "topic": "social",
+      "status": "limited",
+      "claim_ids": [
+        "C15"
+      ],
+      "limitation": "Official Instagram/channel identity available; current IG/X feeds and full video inspection unavailable"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "identity",
+      "status": "covered",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "financials",
+      "status": "limited",
+      "claim_ids": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C12"
+      ],
+      "limitation": "Company-level public figures are not standalone brand accounts; no current audited financial series obtained"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "products",
+      "status": "covered",
+      "claim_ids": [
+        "C08",
+        "C09",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "manufacturing",
+      "status": "limited",
+      "claim_ids": [
+        "C23"
+      ],
+      "limitation": "General company capability does not identify SKU routing or private supplier costs"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "logistics",
+      "status": "covered",
+      "claim_ids": [
+        "C24"
+      ]
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "website",
+      "status": "limited",
+      "claim_ids": [
+        "C25"
+      ],
+      "limitation": "Text-page inspection; no live browser performance or checkout measurement"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "marketing",
+      "status": "covered",
+      "claim_ids": [
+        "C26"
+      ]
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "reviews",
+      "status": "limited",
+      "claim_ids": [
+        "C14"
+      ],
+      "limitation": "Dated finite MD notebook sample; no universal rating or current batch identity; older MIDORI naming persists"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "funding",
+      "status": "limited",
+      "claim_ids": [
+        "C27"
+      ],
+      "limitation": "Private company; holding-company relationship is not a funding-round disclosure"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "valuation",
+      "status": "limited",
+      "claim_ids": [
+        "C28"
+      ],
+      "limitation": "Capital and historical asset totals are not valuation"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "growth",
+      "status": "limited",
+      "claim_ids": [
+        "C29"
+      ],
+      "limitation": "No comparable multi-year brand revenue/profit series or campaign ROI"
+    },
+    {
+      "brand": "MD PRODUCT",
+      "topic": "social",
+      "status": "limited",
+      "claim_ids": [
+        "C15"
+      ],
+      "limitation": "Official Instagram/channel identity available; current IG/X feeds and full video inspection unavailable"
+    }
+  ]
+}

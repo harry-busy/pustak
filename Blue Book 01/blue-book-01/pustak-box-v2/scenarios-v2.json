@@ -1,0 +1,267 @@
+{
+  "defaults": {
+    "price": 3000,
+    "tax": 18,
+    "fee": 2.36,
+    "sellthrough": 100,
+    "seeds": 3,
+    "pen": 75,
+    "drops": [
+      {
+        "name": "Drop 1",
+        "quantity": 1000,
+        "other": 675,
+        "cac": 400,
+        "ops": 230,
+        "fixed": 350000,
+        "seedDispatch": 180
+      },
+      {
+        "name": "Drop 2",
+        "quantity": 3000,
+        "other": 615,
+        "cac": 500,
+        "ops": 215,
+        "fixed": 700000,
+        "seedDispatch": 165
+      },
+      {
+        "name": "Drop 3",
+        "quantity": 9000,
+        "other": 560,
+        "cac": 650,
+        "ops": 200,
+        "fixed": 1400000,
+        "seedDispatch": 150
+      }
+    ]
+  },
+  "bom": [
+    [
+      "Finished cobalt sewn hardcover notebook",
+      325
+    ],
+    [
+      "Genuine Sakura White 08",
+      75
+    ],
+    [
+      "Two small original sticker sheets",
+      24
+    ],
+    [
+      "Real leaf: sourcing, pressing/drying, writing",
+      18
+    ],
+    [
+      "Small protective display frame and backing",
+      90
+    ],
+    [
+      "Printed founder letter and envelope",
+      18
+    ],
+    [
+      "Bookmark",
+      12
+    ],
+    [
+      "Same-stock writing-test slip / care card",
+      6
+    ],
+    [
+      "Rigid keepsake box and fitted insert",
+      115
+    ],
+    [
+      "Tissue wrap and seal",
+      7
+    ],
+    [
+      "Inward freight, QA and accepted-yield allowance",
+      35
+    ],
+    [
+      "Final kit assembly and inspection",
+      25
+    ]
+  ],
+  "at2500": [
+    {
+      "quantity": 1000,
+      "seeds": 30,
+      "capacity": 970,
+      "sold": 970,
+      "cost": 750,
+      "net": 2118.64406779661,
+      "gateway": 59,
+      "contribution": 679.6440677966102,
+      "beforeInventory": 1429.6440677966102,
+      "seedExpense": 27900,
+      "fixedAndSeeds": 377900,
+      "profit": 281354.74576271186,
+      "inventoryPurchase": 750000,
+      "cash": 281354.74576271186,
+      "stock": 0,
+      "profitBE": 557,
+      "cashBE": 774,
+      "envelope": 1293200,
+      "initialOrderFloat": 137800,
+      "liquidity": 50000,
+      "receipts": 2425000,
+      "revenue": 2055084.7457627119,
+      "grossMargin": 0.646,
+      "contributionMargin": 0.320792,
+      "cac40": 232.18644067796617,
+      "cogs70": 635.5932203389831,
+      "cogs75": 529.6610169491526
+    },
+    {
+      "quantity": 3000,
+      "seeds": 90,
+      "capacity": 2910,
+      "sold": 2910,
+      "cost": 690,
+      "net": 2118.64406779661,
+      "gateway": 59,
+      "contribution": 654.6440677966102,
+      "beforeInventory": 1344.6440677966102,
+      "seedExpense": 76950,
+      "fixedAndSeeds": 776950,
+      "profit": 1128064.2372881358,
+      "inventoryPurchase": 2070000,
+      "cash": 1128064.2372881356,
+      "stock": 0,
+      "profitBE": 1187,
+      "cashBE": 2072,
+      "envelope": 3399250,
+      "initialOrderFloat": 464400,
+      "liquidity": 150000,
+      "receipts": 7275000,
+      "revenue": 6165254.237288136,
+      "grossMargin": 0.67432,
+      "contributionMargin": 0.308992,
+      "cac40": 307.1864406779662,
+      "cogs70": 635.5932203389831,
+      "cogs75": 529.6610169491526
+    },
+    {
+      "quantity": 9000,
+      "seeds": 270,
+      "capacity": 8730,
+      "sold": 8730,
+      "cost": 635,
+      "net": 2118.64406779661,
+      "gateway": 59,
+      "contribution": 574.6440677966102,
+      "beforeInventory": 1209.6440677966102,
+      "seedExpense": 211950,
+      "fixedAndSeeds": 1611950,
+      "profit": 3404692.711864407,
+      "inventoryPurchase": 5715000,
+      "cash": 3404692.711864408,
+      "stock": 0,
+      "profitBE": 2806,
+      "cashBE": 5916,
+      "envelope": 9241700,
+      "initialOrderFloat": 1636200,
+      "liquidity": 450000,
+      "receipts": 21825000,
+      "revenue": 18495762.711864408,
+      "grossMargin": 0.70028,
+      "contributionMargin": 0.27123200000000003,
+      "cac40": 377.1864406779662,
+      "cogs70": 635.5932203389831,
+      "cogs75": 529.6610169491526
+    }
+  ],
+  "at3000": [
+    {
+      "quantity": 1000,
+      "seeds": 30,
+      "capacity": 970,
+      "sold": 970,
+      "cost": 750,
+      "net": 2542.3728813559323,
+      "gateway": 70.8,
+      "contribution": 1091.5728813559322,
+      "beforeInventory": 1841.5728813559322,
+      "seedExpense": 27900,
+      "fixedAndSeeds": 377900,
+      "profit": 680925.6949152541,
+      "inventoryPurchase": 750000,
+      "cash": 680925.6949152541,
+      "stock": 0,
+      "profitBE": 347,
+      "cashBE": 601,
+      "envelope": 1295560,
+      "initialOrderFloat": 140160,
+      "liquidity": 50000,
+      "receipts": 2910000,
+      "revenue": 2466101.6949152546,
+      "grossMargin": 0.7050000000000001,
+      "contributionMargin": 0.42935199999999996,
+      "cac40": 474.62372881355935,
+      "cogs70": 762.7118644067797,
+      "cogs75": 635.5932203389831
+    },
+    {
+      "quantity": 3000,
+      "seeds": 90,
+      "capacity": 2910,
+      "sold": 2910,
+      "cost": 690,
+      "net": 2542.3728813559323,
+      "gateway": 70.8,
+      "contribution": 1066.5728813559322,
+      "beforeInventory": 1756.5728813559322,
+      "seedExpense": 76950,
+      "fixedAndSeeds": 776950,
+      "profit": 2326777.0847457624,
+      "inventoryPurchase": 2070000,
+      "cash": 2326777.084745763,
+      "stock": 0,
+      "profitBE": 729,
+      "cashBE": 1586,
+      "envelope": 3406330,
+      "initialOrderFloat": 471480,
+      "liquidity": 150000,
+      "receipts": 8730000,
+      "revenue": 7398305.084745763,
+      "grossMargin": 0.7286,
+      "contributionMargin": 0.41951866666666665,
+      "cac40": 549.6237288135594,
+      "cogs70": 762.7118644067797,
+      "cogs75": 635.5932203389831
+    },
+    {
+      "quantity": 9000,
+      "seeds": 270,
+      "capacity": 8730,
+      "sold": 8730,
+      "cost": 635,
+      "net": 2542.3728813559323,
+      "gateway": 70.8,
+      "contribution": 986.5728813559322,
+      "beforeInventory": 1621.5728813559322,
+      "seedExpense": 211950,
+      "fixedAndSeeds": 1611950,
+      "profit": 7000831.254237289,
+      "inventoryPurchase": 5715000,
+      "cash": 7000831.254237289,
+      "stock": 0,
+      "profitBE": 1634,
+      "cashBE": 4413,
+      "envelope": 9262940,
+      "initialOrderFloat": 1657440,
+      "liquidity": 450000,
+      "receipts": 26190000,
+      "revenue": 22194915.25423729,
+      "grossMargin": 0.7502333333333333,
+      "contributionMargin": 0.38805199999999995,
+      "cac40": 619.6237288135594,
+      "cogs70": 762.7118644067797,
+      "cogs75": 635.5932203389831
+    }
+  ]
+}

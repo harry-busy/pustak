@@ -1,0 +1,377 @@
+[
+  {
+    "Relative": "blue-book-01\\01-EXECUTION-KICKOFF.md",
+    "Length": 25590,
+    "SHA256": "32AB1BF1EC9FAE394A3DF57FEB7A9B9DA0EC9BC56C055145066B575139F5B942"
+  },
+  {
+    "Relative": "blue-book-01\\02-PRICING-AND-COSTING.md",
+    "Length": 12377,
+    "SHA256": "917E3695F9B1BE2B3782B363918593604A583ED589E88C5F37C7D02AC4D94EB5"
+  },
+  {
+    "Relative": "blue-book-01\\03-BOOK-DIARY-HISTORY-AND-NAMING-ROOTS.md",
+    "Length": 13938,
+    "SHA256": "04AC8C489F952FCC44C5A5D26A8A2A793D66EF8FA18E873DECD7D0AA02434D87"
+  },
+  {
+    "Relative": "blue-book-01\\04-INDIAN-CULTURE-NAMING-DIRECTION.md",
+    "Length": 6260,
+    "SHA256": "660774C28408932597DDDD5BAE2BC99E0A18FEC36FAF68F4D714F77BF1C27C01"
+  },
+  {
+    "Relative": "blue-book-01\\05-MODERN-PROCESS-SAMPLE-RFQ.md",
+    "Length": 4656,
+    "SHA256": "6004B39EE7A1ABB55C6F63F69F9DB34ECE5F80BE96731C04B4CD67D303FA469A"
+  },
+  {
+    "Relative": "blue-book-01\\05-PRODUCT-SOURCING-SEQUENCE.md",
+    "Length": 9705,
+    "SHA256": "0A87CCD32ADBCECFA9A93249CBD4E1967FD71FB97BB5440F14B688D9B04E0A9D"
+  },
+  {
+    "Relative": "blue-book-01\\05-SONA-SAMPLE-RFQ.md",
+    "Length": 3881,
+    "SHA256": "928D3ECC3B3365E0630D57AE73134DCDC2C3904D6CCBB2AEFB110975E9B06B3C"
+  },
+  {
+    "Relative": "blue-book-01\\06-DELIVERY-AND-PARTNER-COMPARISON.md",
+    "Length": 19564,
+    "SHA256": "18FBEB38AC59AA4C04C185C86D583864B12D9FE66E5F7216BA515517AF05DDD6"
+  },
+  {
+    "Relative": "blue-book-01\\06-delivery-quote-matrix.csv",
+    "Length": 5505,
+    "SHA256": "E0FA572DB7373F6BEFC0BAB4C6BCC973534E3D65E0B197D80FC4573728AA5E87"
+  },
+  {
+    "Relative": "blue-book-01\\07-GROWTH-BUDGET-AND-MARGINS.md",
+    "Length": 18099,
+    "SHA256": "C6BFF56A8ACFBC93F8B6E6B0CDBBC8F40DFD9DE7B48A76079499C9119227FBA4"
+  },
+  {
+    "Relative": "blue-book-01\\08-CREATOR-FOUNDER-REFERRAL-PLAYBOOK.md",
+    "Length": 19510,
+    "SHA256": "344F56E99F828443DD65F3A6F13C78F0D0C737C79F3ECABA41533E0F3B991213"
+  },
+  {
+    "Relative": "blue-book-01\\09-FOUNDER-CREATOR-PILOT-BRIEF.md",
+    "Length": 12337,
+    "SHA256": "1EECD3449C272FB3C1886E894B08C8F61B77F15BBFBFBF74E8C5C1BF732353AB"
+  },
+  {
+    "Relative": "blue-book-01\\09-NAMING-REVIEW-AND-PROJECT-MAP.md",
+    "Length": 3925,
+    "SHA256": "624D5150E4DB7D51CC2E2272C6C018F488ADEE6059AE2D0841980B33B0909584"
+  },
+  {
+    "Relative": "blue-book-01\\AGENTS.md",
+    "Length": 550,
+    "SHA256": "5C33915EF165E4E82849425ED3F32F8D90BB44F32DCF72E506F8FAD99E200FAA"
+  },
+  {
+    "Relative": "blue-book-01\\ASSET-MATRIX.md",
+    "Length": 8668,
+    "SHA256": "4F35481F1AC7D23B3AAC64B980048924E4143F32F6F4312E9D23412E1D3D2E22"
+  },
+  {
+    "Relative": "blue-book-01\\HANDOVER.md",
+    "Length": 16552,
+    "SHA256": "E209CF38D659D514713344FDDA5297E9A6F66F3F4620B53FCAF5606761B869B3"
+  },
+  {
+    "Relative": "blue-book-01\\LAUNCH-CHECKLIST.md",
+    "Length": 12228,
+    "SHA256": "639E6E3557B6585F20D6BC5C1D444097670E0953F293139AC0FAA6551FE93C0F"
+  },
+  {
+    "Relative": "blue-book-01\\PROJECT-STATE.md",
+    "Length": 12411,
+    "SHA256": "F3FE53C8A0B651B8219A88501E155030C0C33460B7929E62633E1E2764F7EB87"
+  },
+  {
+    "Relative": "blue-book-01\\SESSION-START.md",
+    "Length": 2667,
+    "SHA256": "B59BB07522293C0AF36A231EAFC8B8ABD453DFA87A12EEB9CB651B479AC09EDD"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\all-results.csv",
+    "Length": 302354,
+    "SHA256": "D044049436FE9817B5D59108C1D6CCB20DF55DE767570BF44F3EB5114FA5D0F7"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\candidates.csv",
+    "Length": 184120,
+    "SHA256": "2B849C47223198082375E80A2A108EC2C8A74A0F081998A53A3EA1D56D89E874"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\check_followups.py",
+    "Length": 2383,
+    "SHA256": "3ECA1BBF3666B81363B000A14ED7B226F9156947E627451C18069C7185F9DDE7"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\com-no-record.csv",
+    "Length": 18089,
+    "SHA256": "4D699128E30C0A4318D39B173C7B39AE1279A8571422A45B5584EB709A8FCF46"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\controls.json",
+    "Length": 988,
+    "SHA256": "A54B720A861AA4AF7D8459DFCAE7DB94C7655F5F6AFD0265611BA5EB70C982F6"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\in-controls.json",
+    "Length": 977,
+    "SHA256": "5A2666AE13EEEA8D40603A3E7513BA55189E98EF7F5FE9BA78E4F85D48A2BBB4"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\in-editorial-controls.json",
+    "Length": 979,
+    "SHA256": "E93B54414F54F00D9DB982C2072A05BD0EC75DAE8860A68155DD3FCCA8F5D469"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\in-editorial.jsonl",
+    "Length": 22481,
+    "SHA256": "E47E893429E83048CDCA0AA8698B31F6A9855A8620706AA79FC4AA599855093D"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\manifest.json",
+    "Length": 1536,
+    "SHA256": "612B7CDE78D5D45A2620831C3595B55295EBC513E2A05E1FB6AA5A70E8896F1A"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\original-domain-finder.py",
+    "Length": 7259,
+    "SHA256": "9D3089230F71425E06FC80D3FCA4B8B71AD2AA0F49969B234DCF19BABA2DD141"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\rdap-results.jsonl",
+    "Length": 459627,
+    "SHA256": "58B666F702D79E386B4817534DB7018C6DA691662100C3824D91D7074243DDB6"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\screen_names.py",
+    "Length": 17103,
+    "SHA256": "1CE1392569EC0A8A0766580650B4FE5485B921C8390CF04747AD6B165695F3AF"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\summary.json",
+    "Length": 369,
+    "SHA256": "9FA655CFEE70F63A358DB872AE50C0FAE3D31B851E946B1A7E2079C9F1C4F1E5"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\__pycache__\\original-domain-finder.cpython-313.pyc",
+    "Length": 9528,
+    "SHA256": "4AC7E1EC0D56C73B2F6DE46F56BA11558D893AE96C034781258A2645DD352C13"
+  },
+  {
+    "Relative": "blue-book-01\\naming-run-2026-11-26\\__pycache__\\screen_names.cpython-313.pyc",
+    "Length": 26455,
+    "SHA256": "D1CBE326D286AF4968B6ADCC464A40D9CFFBE2462564544DF2F2C927919D7EC7"
+  },
+  {
+    "Relative": "blue-book-01\\skill\\blue-book-india\\SKILL.md",
+    "Length": 3687,
+    "SHA256": "FCF114466523D37CC6F5C7265D46D1C68D81FBBC5188F277DDA0B97D0EA0A7EF"
+  },
+  {
+    "Relative": "blue-book-01\\skill\\blue-book-india\\references\\workspace.md",
+    "Length": 2353,
+    "SHA256": "325A2AEEE282DE822E849FA2D9AB671CEA6A11A758CF42BB593A46F1F6121E1F"
+  },
+  {
+    "Relative": "research-not-white-india\\00-reference-brand-audit.md",
+    "Length": 14432,
+    "SHA256": "B0F83A0EA71D988345A6905B70846D5A0716EBF09E82CDCE748F57EEF2808526"
+  },
+  {
+    "Relative": "research-not-white-india\\01-reference-product-matrix.csv",
+    "Length": 3416,
+    "SHA256": "0D164CA2D870876DC0D563B5BF9AC66865D36CF5F30433DE1388EC9D2FA948A3"
+  },
+  {
+    "Relative": "research-not-white-india\\02-india-competitors-and-demand.md",
+    "Length": 14223,
+    "SHA256": "95A12A5AB2E02E6B804AD2EC744AE1CB47724A4A6AA7E49662EDD8F40ED5CB90"
+  },
+  {
+    "Relative": "research-not-white-india\\03-bengaluru-sourcing-and-rfq.md",
+    "Length": 11361,
+    "SHA256": "5615F490D780364DDE687AF80D5624921CB7C2779BCE8BD26AD48BEC6B92A510"
+  },
+  {
+    "Relative": "research-not-white-india\\04-rfq-sona-papers.md",
+    "Length": 4320,
+    "SHA256": "A8D1E97E483F5A7B829692DACAC746ADDC44A56F6B105003049EFB4235DFFB28"
+  },
+  {
+    "Relative": "research-not-white-india\\05-rfq-modern-process.md",
+    "Length": 4457,
+    "SHA256": "21336082AB0E185D295B5A14B0E34DE83F13F32A3991DC8AA2E240866D8D48B5"
+  },
+  {
+    "Relative": "research-not-white-india\\06-competitor-operations.md",
+    "Length": 20302,
+    "SHA256": "33797E81F94DDF003EF712254E4C688638A37C6103E32C1321E442793BB35195"
+  },
+  {
+    "Relative": "research-not-white-india\\07-production-and-packaging.md",
+    "Length": 27627,
+    "SHA256": "6A6EC2C7CCF52D2DDE17084A4ABDEE5AB211BDDE7FA3B91C0E9B6EABC06AD3F8"
+  },
+  {
+    "Relative": "research-not-white-india\\08-bengaluru-retail-and-cafes.md",
+    "Length": 25287,
+    "SHA256": "1FB9E47DCF1AA91040C40F4361C689851D73D8D3444729B7B078EB556C67B0B3"
+  },
+  {
+    "Relative": "research-not-white-india\\09-community-and-hackathon-partners.md",
+    "Length": 24321,
+    "SHA256": "25C2EA3163C4799AE8ADD3E66B82DD10BA972F32C5626A94D3BFD8924D1C5984"
+  },
+  {
+    "Relative": "research-not-white-india\\10-demand-and-pilot.md",
+    "Length": 9910,
+    "SHA256": "F14A69091CF46EFB7A91B5E84D5BB9219E025FB263C4DECF026C564458C49220"
+  },
+  {
+    "Relative": "research-not-white-india\\11-corporate-and-gifting-partners.md",
+    "Length": 20107,
+    "SHA256": "0B5073D0921EF744E992EAB0DB9FA23454B5BD1205B6248AB8DF3592D85F9D46"
+  },
+  {
+    "Relative": "research-not-white-india\\12-region-evidence.md",
+    "Length": 9962,
+    "SHA256": "A8B88BC443B9AE9274C12ABE1B18B603A62CDBE99960BA7D67688F6E8C59C73F"
+  },
+  {
+    "Relative": "research-not-white-india\\13-additional-product-benchmarks.md",
+    "Length": 16570,
+    "SHA256": "8F045E443DE01FFF81A4CF24DB1BE9B2E20F4AEFF34997607D96A686AE0F7C3B"
+  },
+  {
+    "Relative": "research-not-white-india\\14-additional-supply-leads.md",
+    "Length": 17968,
+    "SHA256": "CC5107810D140F7630F41B4A9716D38724DAE03E3EDD8CFE7120111BAFC3B527"
+  },
+  {
+    "Relative": "research-not-white-india\\15-additional-wholesale-leads.md",
+    "Length": 12722,
+    "SHA256": "C8B0829D83BECB60E9548E2EA1E69B3A910BD57010B4327FF552A5F5DB590F19"
+  },
+  {
+    "Relative": "research-not-white-india\\16-fibre-to-notebook.md",
+    "Length": 24083,
+    "SHA256": "813D70D850E7D764385B376F36C2BB45996EA9EF9B8CF26F728621B8BF7E3F4D"
+  },
+  {
+    "Relative": "research-not-white-india\\17-bengaluru-packaging-and-labels.md",
+    "Length": 16635,
+    "SHA256": "64746B459D04DBD88FA1E54AD8412EAF9B154B07AE196C7743DC50C8CE280413"
+  },
+  {
+    "Relative": "research-not-white-india\\18-bengaluru-tree-program.md",
+    "Length": 24710,
+    "SHA256": "9F3E6C70A1A55931139BC552A30C6672EF25D602B31C9507198C2D6E9E1C17CC"
+  },
+  {
+    "Relative": "research-not-white-india\\19-india-courier-onboarding.md",
+    "Length": 26191,
+    "SHA256": "CA7BF6E34FCA01C1B1428F4CF172BA1674C5FAEAEEAF80BF190C1BF61B032F8F"
+  },
+  {
+    "Relative": "research-not-white-india\\20-operating-playbook.md",
+    "Length": 15072,
+    "SHA256": "29CD1A7449719D0F4B5B0148FF016A5AB646B0C5E456831BB5901055EF4C8E5E"
+  },
+  {
+    "Relative": "research-not-white-india\\21-public-evidence-register.md",
+    "Length": 17647,
+    "SHA256": "C0C3EA7FA184B396C99733FB14F139DC22130AB0AE5EF825B5FF1F33FDC32F25"
+  },
+  {
+    "Relative": "research-not-white-india\\22-pilot-economics-and-dispatch-test.md",
+    "Length": 20768,
+    "SHA256": "4D8FB388B05183CB0159BF847659A68CBD8F8BCF47A8107964DC05C1B47A1860"
+  },
+  {
+    "Relative": "research-not-white-india\\build-operations-chart.py",
+    "Length": 2677,
+    "SHA256": "1EF8E03022E334FDA1B45B2236B8965134F006D59D290B6B0EC536E0FB0E1148"
+  },
+  {
+    "Relative": "research-not-white-india\\build-price-chart.py",
+    "Length": 3601,
+    "SHA256": "7E0D21081F85C5B09B2BEF9EAE187AD02477D65A4855D4B1477CD7A3517032A5"
+  },
+  {
+    "Relative": "research-not-white-india\\build-research-report.py",
+    "Length": 5554,
+    "SHA256": "FD2667DA2A9124A8CB80E8B49895F613EB305F18EC0F125D3B89C6D4AD58DB8D"
+  },
+  {
+    "Relative": "research-not-white-india\\index.html",
+    "Length": 466190,
+    "SHA256": "CBC1055AA838BBFD94E3397D23909FA49BF4E75BB051C4BB06385C08BC55AC2F"
+  },
+  {
+    "Relative": "research-not-white-india\\india-price-benchmarks.csv",
+    "Length": 697,
+    "SHA256": "A28F375A2ED803935FF52177DCE1789DAC101F1B9A1893CB2800D09A3A908FB4"
+  },
+  {
+    "Relative": "research-not-white-india\\pilot-dispatch-test.csv",
+    "Length": 2780,
+    "SHA256": "8E38844F06180F3012DC9242EC0D02BC5E5AB19EBC8AB1B7534D08711BBC132C"
+  },
+  {
+    "Relative": "research-not-white-india\\README.md",
+    "Length": 9519,
+    "SHA256": "27B564C184FAD945156133288AB75D50E5ED8F75A11B4847D055381DB4CC97F0"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\delhivery-rate-calculator-2026-11-25.png",
+    "Length": 215874,
+    "SHA256": "1857F4A3781D7DB613314A13BF861F77BE50B17890FAC49CE45666052A63B16C"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\fibre-to-notebook-process.png",
+    "Length": 159760,
+    "SHA256": "BE19680F5A2971BAF9F95BD477FAE98AA6F10F928F319641846FE009EEDE7541"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\google-trends-india-access-2026-11-22.png",
+    "Length": 132903,
+    "SHA256": "ABA41FB7912E59E0D4F3B25E14BD264AB04BCE0F283B370CF6FF78D4AA9210BE"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\india-price-benchmarks.png",
+    "Length": 79217,
+    "SHA256": "67836FDF52A9D03C04411EA9FE0704EDC969A29C2A01BE9B96E35F5227DB1388"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\nexus-koramangala-footfall-2026-11-22.png",
+    "Length": 735862,
+    "SHA256": "E061462E7AC9A6E6DF761749D4436BA011CA628EC642D002747FA52094BA3899"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\notebook-construction-options.png",
+    "Length": 2051110,
+    "SHA256": "D44AA8E6BD8D1D990F8FACE091A5CA744A7F5394FB18ABA9FC9BDB2621244E66"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\sona-fed-0026-catalogue-2026-11-22.png",
+    "Length": 622805,
+    "SHA256": "DE9F3EC0FEC8D4FAED5858E797B047B644A12E318F9DC4AD13E527D32CCCAF43"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\startup-audience-by-state.png",
+    "Length": 91611,
+    "SHA256": "2C1D329CA3AB757591AD514E0B90F40B8D4F1F4182B1FDD35A684AEF7E89C53A"
+  },
+  {
+    "Relative": "research-not-white-india\\assets\\wicked-product-2026-11-22.png",
+    "Length": 632688,
+    "SHA256": "1AF34528C73B42429083D8BC4DACD215C8FD879CA41EEF8B7FDF6ED3EF57A227"
+  }
+]

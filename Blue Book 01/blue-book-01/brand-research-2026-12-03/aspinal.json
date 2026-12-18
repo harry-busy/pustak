@@ -1,0 +1,2674 @@
+{
+  "brand": "Aspinal of London",
+  "research_date": "2026-12-03",
+  "summary": "Luxury leather and gifting brand with refillable journals; group economics cannot be attributed to stationery. Loan forgiveness materially lifts FY2025 reported profit. India checkout eligibility remains unverified.",
+  "identity": {
+    "brand_start": 2001,
+    "operating_company": {
+      "name": "Aspinal of London Limited",
+      "number": "05081390",
+      "incorporated": "2004-03-23"
+    },
+    "financial_entity": {
+      "name": "Aspinal of London Group Limited",
+      "number": "06412916"
+    },
+    "founder": "Iain Burton",
+    "founder_background": "Museum audio-guide supplier; official brand history links museum relationships to leather stationery and gifts.",
+    "control": {
+      "person": "Iain Dore Burton",
+      "band": "75% or more of shares and voting rights; appointment/removal control",
+      "source": "psc"
+    },
+    "investment": {
+      "investor": "Four Seasons Ventures",
+      "relationship_status": "confirmed investor portfolio",
+      "historical_transaction": {
+        "year": 2017,
+        "reported_stake_percent": 20,
+        "reported_valuation_GBP": 75000000,
+        "source": "2017_deal",
+        "limitations": "Secondary historical report, not current valuation; primary funding versus secondary shareholder sale proceeds not established."
+      }
+    },
+    "date_conflict": "Official history says 2001; modern-slavery statement says established 2004. Brand and company milestones distinguished."
+  },
+  "products": [
+    {
+      "name": "A5 Luxury Refillable Journal",
+      "variant": "Black Soft Saffiano, plain pages",
+      "displayed_price": 140,
+      "currency": "EUR",
+      "locale": "Belgium",
+      "promotion": false,
+      "outer_dimensions_inches": [
+        9,
+        6.25
+      ],
+      "seller_count_wording": "144 pages (288 sides)",
+      "paper_options": [
+        "plain",
+        "feint-lined"
+      ],
+      "GSM": null,
+      "materials": [
+        "full-grain leather",
+        "suede lining"
+      ],
+      "refillable": true,
+      "country_of_manufacture": null,
+      "inclusions": "Cover and paper insert; personalisation and luxury wrap add-ons shown",
+      "source": "luxury_journal"
+    },
+    {
+      "name": "A5 Softback Notebook",
+      "variant": "Black Pebble",
+      "displayed_price": 110,
+      "regular_price": 140,
+      "currency": "EUR",
+      "locale": "Spain",
+      "promotion": true,
+      "outer_dimensions_inches": [
+        8.3,
+        5.7
+      ],
+      "seller_count_wording": "112 pages (224 sides)",
+      "paper_options": [
+        "lined"
+      ],
+      "GSM": null,
+      "materials": [
+        "leather"
+      ],
+      "refillable": false,
+      "country_of_manufacture": "Italy, explicitly stated for this product",
+      "inclusions": "Elastic closure and grosgrain marker",
+      "source": "softback"
+    },
+    {
+      "name": "A5 Hudson Deluxe Refillable Journal",
+      "variant": "Black Milled Pebble",
+      "displayed_price": 116,
+      "regular_price": 145,
+      "currency": "GBP",
+      "locale": "United Kingdom",
+      "promotion": true,
+      "outer_dimensions_inches": [
+        8.6,
+        6.69
+      ],
+      "seller_count_wording": "144 pages (288 sides)",
+      "paper_options": [
+        "plain",
+        "feint-lined"
+      ],
+      "GSM": null,
+      "materials": [
+        "full-grain leather",
+        "suede lining"
+      ],
+      "refillable": true,
+      "country_of_manufacture": null,
+      "inclusions": "Paper insert, dual magnetic closures, pen loop, rear pocket, business-card slot; pen explicitly excluded",
+      "source": "hudson"
+    },
+    {
+      "name": "A5 Journal Refill",
+      "variant": "Gold Edge Gilding",
+      "displayed_price": 35,
+      "regular_price": 40,
+      "currency": "USD",
+      "locale": "United States",
+      "promotion": true,
+      "dimensions_inches": [
+        8.2,
+        5.7
+      ],
+      "seller_count_wording": "144 pages (288 sides)",
+      "GSM": {
+        "min": 85,
+        "max": 90
+      },
+      "paper_options": [
+        "plain",
+        "feint-lined"
+      ],
+      "binding_claim": "hand-bound; precise structure undisclosed",
+      "country_of_manufacture": null,
+      "inclusions": "Paper insert; leather cover separate",
+      "source": "refill"
+    }
+  ],
+  "product_cautions": [
+    "Seller pages/sides terminology is ambiguous; do not silently convert to verified leaf count.",
+    "Localised currency snapshots are not Indian landed quotations.",
+    "Do not transfer refill GSM or Italian softback origin to all products."
+  ],
+  "manufacturing": {
+    "verified_product_origin": "Italy for the sampled A5 softback only",
+    "supply_chain_claims": "Supplier SEDEX/equivalent audits; LWG-certified tanneries required, as stated by company",
+    "unverified": [
+      "complete factory list",
+      "journal-specific factory cost",
+      "paper mill",
+      "paper fibre composition",
+      "binding structure",
+      "factory wages",
+      "BOM"
+    ],
+    "source": "supply_chain"
+  },
+  "financials": [
+    {
+      "metric": "revenue",
+      "value": 45240013,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "revenue",
+      "value": 38563456,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "cost_of_sales",
+      "value": 17787587,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "cost_of_sales",
+      "value": 15319421,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "gross_profit",
+      "value": 27452426,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "gross_profit",
+      "value": 23244035,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "administrative_expenses",
+      "value": 22649604,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "administrative_expenses",
+      "value": 19334711,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "reported_operating_profit",
+      "value": 8453701,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "reported_operating_profit",
+      "value": 3304156,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "interest_receivable",
+      "value": 181001,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "interest_receivable",
+      "value": 66118,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "interest_payable",
+      "value": 1486374,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "interest_payable",
+      "value": 1967926,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "profit_before_tax",
+      "value": 7148328,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "profit_before_tax",
+      "value": 1402348,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "tax_expense",
+      "value": 792707,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "tax_expense",
+      "value": 430889,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "net_profit",
+      "value": 6355621,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "net_profit",
+      "value": 971459,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "cash",
+      "value": 8486714,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "cash",
+      "value": 6742377,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "inventory",
+      "value": 9564892,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "inventory",
+      "value": 8405299,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "current_assets",
+      "value": 20583628,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "current_assets",
+      "value": 18584676,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "current_creditors",
+      "value": 11269279,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "current_creditors",
+      "value": 24817597,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "noncurrent_creditors",
+      "value": 5267090,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "noncurrent_creditors",
+      "value": 833071,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "net_assets_equity",
+      "value": 7441516,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "net_assets_equity",
+      "value": -3548258,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "net_nonrecurring_credit",
+      "value": 3637643,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "net_nonrecurring_credit",
+      "value": -606275,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "status": "filed comparative; extracted from indexed official PDF, key income/balance/exceptional rows independently visually checked; see peer-aspinal.md",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "directors_loan_forgiveness_credit",
+      "value": 5117419,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "filed note 5; indexed extraction",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "nonrecurring_expenditure",
+      "value": 1479776,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "filed note 5; indexed extraction",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "gross_margin",
+      "value": 60.6817376467,
+      "unit": "percent",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "calculated gross profit / revenue",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "derived"
+    },
+    {
+      "metric": "gross_margin",
+      "value": 60.274771535,
+      "unit": "percent",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "calculated gross profit / revenue",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "derived"
+    },
+    {
+      "metric": "revenue_growth",
+      "value": 17.3131707905,
+      "unit": "percent",
+      "period": "FY2025 versus FY2024",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "calculated",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "derived"
+    },
+    {
+      "metric": "operating_profit_before_net_nonrecurring_items_proxy",
+      "value": 4816058,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "calculated 8453701 - 3637643; not reported adjusted EBITDA",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "derived"
+    },
+    {
+      "metric": "operating_profit_before_net_nonrecurring_items_proxy",
+      "value": 3910431,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "calculated 3304156 + 606275; not reported adjusted EBITDA",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "derived"
+    },
+    {
+      "metric": "operating_proxy_margin",
+      "value": 10.6455716536,
+      "unit": "percent",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "calculated; not a notebook margin",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "derived"
+    },
+    {
+      "metric": "UK_turnover",
+      "value": 33074704,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "filed geographic turnover; indexed extraction",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "rest_Europe_turnover",
+      "value": 2261467,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "filed geographic turnover; indexed extraction",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    },
+    {
+      "metric": "rest_world_turnover",
+      "value": 9903842,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "status": "filed geographic turnover; indexed extraction",
+      "source": "accounts",
+      "scope": "consolidated_group",
+      "evidence_state": "verified"
+    }
+  ],
+  "financial_limitations": [
+    "No stationery-only segment profit or notebook unit economics verified.",
+    "FY2026 not yet located as of research date.",
+    "Official PDF direct rendering failed; indexed official figures need visual PDF cross-check.",
+    "Creditors include more than bank debt; do not label all as borrowings.",
+    "Loan forgiveness is not consumer sales or recurring operating earnings."
+  ],
+  "logistics": {
+    "shipping": [
+      {
+        "region": "UK",
+        "standard_working_days": "2–3",
+        "express_working_days": "next day on sampled PDP; general help 1–2",
+        "standard_price": 4.95,
+        "express_price": 9.95,
+        "currency": "GBP",
+        "free_threshold": 150,
+        "sources": [
+          "hudson",
+          "delivery_time"
+        ]
+      },
+      {
+        "region": "US",
+        "standard_working_days": "4–5",
+        "express_working_days": "1–2",
+        "standard_price": 20,
+        "express_price": 40,
+        "currency": "USD",
+        "free_threshold": 300,
+        "sources": [
+          "refill",
+          "delivery_time"
+        ]
+      },
+      {
+        "region": "Canada",
+        "standard_working_days": "4–5",
+        "express_working_days": "1–2",
+        "free_threshold_display": "$400; dollar currency not explicit in extracted help text",
+        "sources": [
+          "delivery_time"
+        ]
+      },
+      {
+        "region": "Europe",
+        "standard_working_days": "4–5",
+        "express_working_days": "2–3",
+        "free_threshold_display": "€200–250 by market",
+        "sources": [
+          "delivery_time"
+        ]
+      },
+      {
+        "region": "Rest of world",
+        "standard_working_days": "3–5",
+        "express_working_days": "2–3",
+        "sources": [
+          "delivery_time"
+        ]
+      },
+      {
+        "region": "India",
+        "eligibility": "unverified at official checkout",
+        "evidence": "third-party directory lists India; over-150-country official claim insufficient for PIN-specific confirmation",
+        "sources": [
+          "directory",
+          "website"
+        ]
+      }
+    ],
+    "personalisation_extra_processing_working_days": "2–3",
+    "busy_period_extra_dispatch_days": "1–2",
+    "carriers": {
+      "UK": [
+        "Royal Mail",
+        "DHL"
+      ],
+      "international": [
+        "DHL",
+        "UPS"
+      ],
+      "source": "carriers"
+    },
+    "returns": {
+      "standard_days": 30,
+      "sale_outlet_days": 14,
+      "Christmas_2026": {
+        "eligible_full_price_purchase_from": "2026-10-21",
+        "return_until": "2027-01-15"
+      },
+      "conditions": [
+        "unused",
+        "resaleable",
+        "original packaging",
+        "dust bag where applicable"
+      ],
+      "free_labels": "UK Royal Mail; international by email request",
+      "processing_working_days": "up to 10, longer during busy periods",
+      "exclusions": [
+        "gift-wrap fee",
+        "personalised/engraved unless faulty",
+        "sample-sale final",
+        "outside-EU duties/sales taxes"
+      ],
+      "source": "returns"
+    }
+  },
+  "packaging": {
+    "gift_wrap": "Optional service: tissue/paper, foil seal, box/ribbon or larger gift bag; handwritten gift message",
+    "gift_wrap_price": null,
+    "personalisation_methods": [
+      "hot-press brass blocking dies",
+      "foil or blind embossing",
+      "diamond-tip engraving"
+    ],
+    "no_evidence_standard_inclusions": [
+      "stickers",
+      "real dried leaf",
+      "Sakura pen",
+      "founder letter"
+    ],
+    "sources": [
+      "gift_wrap",
+      "personalisation",
+      "terms"
+    ]
+  },
+  "marketing": {
+    "observed": [
+      "luxury gifting",
+      "personalisation",
+      "refill cross-selling",
+      "seasonal discounts",
+      "email capture",
+      "referral",
+      "student/key-worker links",
+      "corporate gifting",
+      "celebrity/style gallery",
+      "creator gifting"
+    ],
+    "creator_example": {
+      "source": "creator_gifting",
+      "period": "September 2026",
+      "status": "disclosed gifted journal and reader code, not independent test"
+    },
+    "not_verified": [
+      "ad spend",
+      "CAC",
+      "ROAS",
+      "conversion rate",
+      "web traffic",
+      "notebook sales volume"
+    ],
+    "sources": [
+      "website",
+      "editorial",
+      "corporate"
+    ]
+  },
+  "social": [
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/aspinaloflondon/",
+      "identity": "linked by official website",
+      "access": "direct feed restricted",
+      "metrics_verified": false,
+      "source": "instagram"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/@AspinalofLondonUK",
+      "identity": "indexed channel discovery",
+      "access": "no full-channel/video audit",
+      "metrics_verified": false,
+      "source": "youtube"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://uk.linkedin.com/company/aspinaloflondon",
+      "access": "indexed posts, not full feed",
+      "example": "fashion-week collaboration mention",
+      "metrics_verified": false,
+      "source": "linkedin"
+    },
+    {
+      "platform": "X",
+      "url": null,
+      "access": "no sufficiently attributable current official account/customer sample established",
+      "metrics_verified": false
+    }
+  ],
+  "reviews": {
+    "scope": "Search-selected Trustpilot pages and three Reddit threads; not all reviews or platform-wide sentiment.",
+    "trustpilot": {
+      "observed": "2026-12-03",
+      "score": 4.2,
+      "scale": 5,
+      "reviews": 4876,
+      "last_12_months": 385,
+      "five_star_percent": 69,
+      "one_star_percent": 16,
+      "source": "trustpilot",
+      "limitations": "Dynamic snapshot; broad brand mostly leather goods; not notebook-only or representative buyer population."
+    },
+    "themes": [
+      {
+        "type": "positive",
+        "theme": "gifting, presentation and helpful service",
+        "sources": [
+          "trustpilot5",
+          "reddit_comparison"
+        ]
+      },
+      {
+        "type": "negative",
+        "theme": "selected dispatch, personalisation and problem-resolution complaints",
+        "sources": [
+          "trustpilot5",
+          "trustpilot9"
+        ]
+      },
+      {
+        "type": "mixed_notebook_specific",
+        "theme": "refillable covers valued; refill price/paper concerns",
+        "sources": [
+          "reddit_refill",
+          "reddit_comparison"
+        ]
+      }
+    ],
+    "Reddit": [
+      {
+        "source": "reddit_refill",
+        "date": "2026-08-24",
+        "claim_status": "customer anecdote; historical GSM change unverified"
+      },
+      {
+        "source": "reddit_comparison",
+        "date": "August 2025 comparison comment",
+        "claim_status": "customer anecdote"
+      },
+      {
+        "source": "reddit_price",
+        "date": "2024-06-21",
+        "claim_status": "buying-motivation discussion, not measurement"
+      }
+    ],
+    "limitations": [
+      "No verified full Instagram comments/video audit.",
+      "No attributable X review sample.",
+      "Customer claims are not independently tested defects or measured paper specifications."
+    ]
+  },
+  "unknowns": [
+    "current exact cap table",
+    "current valuation",
+    "complete funding history",
+    "notebook segment economics",
+    "journal factory map",
+    "paper mill",
+    "binding structure beyond hand-bound claim",
+    "private BOM",
+    "actual India checkout/landed price",
+    "current gift-wrap fees",
+    "live social metrics",
+    "representative social sentiment"
+  ],
+  "implications": [
+    {
+      "for": "Pustak ₹3000 kit",
+      "action": "Position a clear complete gift: cobalt sewn hardcover, exact Sakura model, protected real dried leaf, original stickers and sincere note.",
+      "status": "recommendation not competitor fact"
+    },
+    {
+      "for": "Paper",
+      "action": "Publish leaves and writable sides, GSM and dimensions; test actual Sakura tip for bleed, feathering and show-through.",
+      "status": "recommendation"
+    },
+    {
+      "for": "Leaf",
+      "action": "Use local plant story only where origin known; prototype framing against moisture, shedding and breakage.",
+      "status": "recommendation"
+    },
+    {
+      "for": "Costing",
+      "action": "Obtain own kit BOM, packing labour, shipping, fees, returns and venue commissions; Aspinal group gross margin is not target notebook margin.",
+      "status": "recommendation"
+    },
+    {
+      "for": "Sakura supplier",
+      "action": "Verify Delhi importer identity and ₹68/₹75 quote from project supplier records; this dossier has not established them.",
+      "status": "verification required"
+    }
+  ],
+  "sources": [
+    {
+      "id": "history",
+      "url": "https://www.aspinaloflondon.com/landing/about-us",
+      "title": "Official brand history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "2001 brand origin",
+        "Iain Burton founder",
+        "museum audio-guide background"
+      ]
+    },
+    {
+      "id": "operating_entity",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05081390",
+      "title": "Aspinal of London Limited",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "company 05081390",
+        "incorporated 23 March 2004"
+      ]
+    },
+    {
+      "id": "group_entity",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916",
+      "title": "Aspinal of London Group Limited",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "company 06412916",
+        "accounts status"
+      ]
+    },
+    {
+      "id": "psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916/persons-with-significant-control",
+      "title": "Group PSC register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Iain Dore Burton control band 75% or more"
+      ]
+    },
+    {
+      "id": "accounts",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916/filing-history/MzQ5NjU2NzY3OGFkaXF6a2N4/document",
+      "title": "FY2025 consolidated accounts with FY2024 comparative",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing_search_index",
+      "claims": [
+        "consolidated income statement",
+        "balance sheet",
+        "nonrecurring loan forgiveness",
+        "geographic turnover"
+      ]
+    },
+    {
+      "id": "filings",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916/filing-history",
+      "title": "Group filing history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "latest accounts filing located"
+      ]
+    },
+    {
+      "id": "investor",
+      "url": "https://www.four-seasons-ventures.com/company/company-name-8/",
+      "title": "Four Seasons Ventures portfolio",
+      "accessed": "2026-12-03",
+      "evidence_type": "investor_primary",
+      "claims": [
+        "Aspinal investment relationship"
+      ]
+    },
+    {
+      "id": "2017_deal",
+      "url": "https://app.standard.co.uk/business/meet-lisa-montague-the-new-aspinal-of-london-boss-looking-to-bag-growth-a3720501.html",
+      "title": "2017 stake-sale report",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_press_search_index",
+      "claims": [
+        "reported 20% stake sale",
+        "historical £75m valuation"
+      ]
+    },
+    {
+      "id": "2020_talks",
+      "url": "https://news.sky.com/story/luxury-group-aspinal-of-london-hires-kpmg-amid-sale-talks-11914432",
+      "title": "2020 sale talks",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_press",
+      "claims": [
+        "sale or funding talks not completed transaction"
+      ]
+    },
+    {
+      "id": "supply_chain",
+      "url": "https://www.aspinaloflondon.com/landing/modern-slavery-statement",
+      "title": "Modern-slavery statement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "supplier audits",
+        "LWG tanneries",
+        "2004 establishment wording"
+      ]
+    },
+    {
+      "id": "luxury_journal",
+      "url": "https://www.aspinaloflondon.com/products/refillable-luxury-journal-in-black-soft-saffiano?variant=Plain+Pages",
+      "title": "Luxury refillable journal",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "€140 Belgium locale",
+        "dimensions",
+        "materials",
+        "seller page count"
+      ]
+    },
+    {
+      "id": "softback",
+      "url": "https://www.aspinaloflondon.com/products/a5-softback-notebook-in-black-pebble",
+      "title": "A5 softback notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "€110 sale €140 regular Spain locale",
+        "Italy",
+        "dimensions",
+        "seller page count"
+      ]
+    },
+    {
+      "id": "hudson",
+      "url": "https://www.aspinaloflondon.com/products/a5-hudson-deluxe-refillable-journal-in-black-milled-pebble",
+      "title": "A5 Hudson Deluxe journal",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "£116 sale £145 regular UK",
+        "pen excluded",
+        "materials",
+        "dimensions",
+        "page count",
+        "UK shipping"
+      ]
+    },
+    {
+      "id": "refill",
+      "url": "https://www.aspinaloflondon.com/products/a5-journal-refill-in-gold-edge-gilding",
+      "title": "A5 journal refill",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "US$35 sale US$40 regular",
+        "85–90 gsm",
+        "hand-bound",
+        "page count",
+        "US shipping"
+      ]
+    },
+    {
+      "id": "gift_wrap",
+      "url": "https://www.aspinaloflondon.com/landing/gift-wrapping",
+      "title": "Gift wrapping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "optional presentation process",
+        "handwritten gift message"
+      ]
+    },
+    {
+      "id": "personalisation",
+      "url": "https://www.aspinaloflondon.com/landing/personalisation",
+      "title": "Personalisation",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "hot-press brass dies",
+        "foil and blind embossing",
+        "diamond-tip engraving"
+      ]
+    },
+    {
+      "id": "terms",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001639378-Terms-and-Conditions?locale=en-US",
+      "title": "Terms and conditions",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "illustrative accessories not automatically included",
+        "address restrictions"
+      ]
+    },
+    {
+      "id": "delivery_time",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001598878-How-fast-is-delivery",
+      "title": "Delivery timing",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "regional transit",
+        "personalisation lead time",
+        "busy-period delay",
+        "free shipping thresholds"
+      ]
+    },
+    {
+      "id": "delivery_cost",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360000965498-How-much-does-delivery-cost",
+      "title": "Delivery costs",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "tax and duty statement"
+      ]
+    },
+    {
+      "id": "carriers",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001584197-How-will-you-deliver-my-order",
+      "title": "Delivery carriers",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Royal Mail DHL UPS",
+        "BFPO/APO exclusion"
+      ]
+    },
+    {
+      "id": "returns",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001477937-How-do-I-return-an-item-for-refund-or-a-exchange",
+      "title": "Returns policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "30 and 14 day periods",
+        "2026 Christmas extension",
+        "personalisation exclusion",
+        "free labels"
+      ]
+    },
+    {
+      "id": "website",
+      "url": "https://www.aspinaloflondon.com",
+      "title": "Brand website",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_site_observation",
+      "claims": [
+        "navigation",
+        "promotion",
+        "gifting and cross-selling",
+        "social link"
+      ]
+    },
+    {
+      "id": "directory",
+      "url": "https://www.theindustry.fashion/the_directory/aspinal-of-london/",
+      "title": "Industry directory",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_directory",
+      "claims": [
+        "India shipping listed but checkout unverified"
+      ]
+    },
+    {
+      "id": "creator_gifting",
+      "url": "https://scandidelights.substack.com/p/stockholm-notes-september-so-far",
+      "title": "Creator September 2026 newsletter",
+      "accessed": "2026-12-03",
+      "evidence_type": "creator_primary_promotional",
+      "claims": [
+        "gifted Aspinal journal",
+        "reader code"
+      ]
+    },
+    {
+      "id": "editorial",
+      "url": "https://www.aspinaloflondon.com/landing/spotted-at-fashion-week",
+      "title": "Fashion-week editorial",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_editorial",
+      "claims": [
+        "style and creator visibility"
+      ]
+    },
+    {
+      "id": "corporate",
+      "url": "https://assets.aspinaloflondon.com/pdfs/original/277096-corporate-2024-lookbook-andrew-gordon.pdf",
+      "title": "Corporate gifting lookbook 2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_historical",
+      "claims": [
+        "corporate gifting presentation"
+      ]
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/aspinaloflondon/",
+      "title": "Instagram account",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_link_access_limited",
+      "claims": [
+        "identity only; no full-feed audit"
+      ]
+    },
+    {
+      "id": "youtube",
+      "url": "https://www.youtube.com/@AspinalofLondonUK",
+      "title": "YouTube channel",
+      "accessed": "2026-12-03",
+      "evidence_type": "search_discovery_access_limited",
+      "claims": [
+        "channel identity candidate; no metrics verified"
+      ]
+    },
+    {
+      "id": "linkedin",
+      "url": "https://uk.linkedin.com/company/aspinaloflondon",
+      "title": "LinkedIn company page",
+      "accessed": "2026-12-03",
+      "evidence_type": "search_index_access_limited",
+      "claims": [
+        "indexed fashion-week collaboration content"
+      ]
+    },
+    {
+      "id": "trustpilot",
+      "url": "https://www.trustpilot.com/review/www.aspinaloflondon.com",
+      "title": "Trustpilot brand profile",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "claims": [
+        "4.2/5 snapshot",
+        "4876 reviews",
+        "broad brand sample"
+      ]
+    },
+    {
+      "id": "trustpilot5",
+      "url": "https://www.trustpilot.com/review/www.aspinaloflondon.com?page=5",
+      "title": "Trustpilot selected page 5",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "claims": [
+        "selected gift/service/delivery experiences"
+      ]
+    },
+    {
+      "id": "trustpilot9",
+      "url": "https://ie.trustpilot.com/review/www.aspinaloflondon.com?page=9",
+      "title": "Trustpilot selected page 9",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "claims": [
+        "selected journal insert complaint"
+      ]
+    },
+    {
+      "id": "reddit_refill",
+      "url": "https://www.reddit.com/r/notebooks/comments/1vx1k1s/aspinal_of_london_a5_journal_inserts_significant/",
+      "title": "Reddit A5 inserts discussion, 24 August 2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_anecdote",
+      "claims": [
+        "refill price/paper dissatisfaction",
+        "unverified historical GSM estimate"
+      ]
+    },
+    {
+      "id": "reddit_comparison",
+      "url": "https://www.reddit.com/r/notebooks/comments/1d5xk5l/what_do_we_think_about_smythson/",
+      "title": "Reddit cross-brand comparison",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_anecdote",
+      "claims": [
+        "August 2025 Aspinal comparison comment"
+      ]
+    },
+    {
+      "id": "reddit_price",
+      "url": "https://www.reddit.com/r/notebooks/comments/1dlbv2j",
+      "title": "Reddit high-price stationery discussion, June 2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_anecdote",
+      "claims": [
+        "aspirational stationery buying motivations"
+      ]
+    }
+  ],
+  "as_of": "2026-12-03",
+  "mode": "business",
+  "workflow": {
+    "primary_researcher": "/root/aspinal_research",
+    "skill_applied": "brand-deep-research business/evidence references",
+    "independent_peer_verification": "pending",
+    "project_context": "Supplied by coordinator; authoritative state not separately read by this researcher",
+    "source_access_gaps": [
+      "Official PDF direct rendering failed; indexed text extracted",
+      "India checkout not tested",
+      "Instagram/X/full video access limited"
+    ]
+  },
+  "brands": [
+    "Aspinal of London"
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "revenue: 45240013 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 45240013,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C002",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "revenue: 38563456 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 38563456,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C003",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "cost_of_sales: 17787587 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 17787587,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C004",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "cost_of_sales: 15319421 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 15319421,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C005",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "gross_profit: 27452426 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 27452426,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C006",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "gross_profit: 23244035 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 23244035,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C007",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "administrative_expenses: 22649604 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 22649604,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C008",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "administrative_expenses: 19334711 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 19334711,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C009",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "reported_operating_profit: 8453701 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 8453701,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C010",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "reported_operating_profit: 3304156 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 3304156,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C011",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "interest_receivable: 181001 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 181001,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C012",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "interest_receivable: 66118 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 66118,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C013",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "interest_payable: 1486374 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1486374,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C014",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "interest_payable: 1967926 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1967926,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C015",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "profit_before_tax: 7148328 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 7148328,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C016",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "profit_before_tax: 1402348 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1402348,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C017",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "tax_expense: 792707 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 792707,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C018",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "tax_expense: 430889 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 430889,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C019",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "net_profit: 6355621 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 6355621,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C020",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "net_profit: 971459 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 971459,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C021",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "cash: 8486714 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 8486714,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C022",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "cash: 6742377 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 6742377,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C023",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "inventory: 9564892 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 9564892,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C024",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "inventory: 8405299 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 8405299,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C025",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "current_assets: 20583628 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 20583628,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C026",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "current_assets: 18584676 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 18584676,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C027",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "current_creditors: 11269279 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 11269279,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C028",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "current_creditors: 24817597 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 24817597,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C029",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "noncurrent_creditors: 5267090 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 5267090,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C030",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "noncurrent_creditors: 833071 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 833071,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C031",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "net_assets_equity: 7441516 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 7441516,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C032",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "net_assets_equity: -3548258 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -3548258,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C033",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "net_nonrecurring_credit: 3637643 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 3637643,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C034",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "net_nonrecurring_credit: -606275 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated, 06412916.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": -606275,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated, 06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C035",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "directors_loan_forgiveness_credit: 5117419 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 5117419,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C036",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "nonrecurring_expenditure: 1479776 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 1479776,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C037",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "gross_margin: 60.6817376467 percent, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "derived",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 60.6817376467,
+      "unit": "percent",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group",
+      "method": "calculated gross profit / revenue"
+    },
+    {
+      "id": "C038",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "gross_margin: 60.274771535 percent, year ended 2024-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "derived",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 60.274771535,
+      "unit": "percent",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group",
+      "method": "calculated gross profit / revenue"
+    },
+    {
+      "id": "C039",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "revenue_growth: 17.3131707905 percent, FY2025 versus FY2024; Aspinal of London Group Limited consolidated.",
+      "status": "derived",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 17.3131707905,
+      "unit": "percent",
+      "period": "FY2025 versus FY2024",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group",
+      "method": "calculated"
+    },
+    {
+      "id": "C040",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "operating_profit_before_net_nonrecurring_items_proxy: 4816058 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "derived",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 4816058,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group",
+      "method": "calculated 8453701 - 3637643; not reported adjusted EBITDA"
+    },
+    {
+      "id": "C041",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "operating_profit_before_net_nonrecurring_items_proxy: 3910431 GBP, year ended 2024-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "derived",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 3910431,
+      "unit": "GBP",
+      "period": "year ended 2024-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group",
+      "method": "calculated 3304156 + 606275; not reported adjusted EBITDA"
+    },
+    {
+      "id": "C042",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "operating_proxy_margin: 10.6455716536 percent, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "derived",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 10.6455716536,
+      "unit": "percent",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group",
+      "method": "calculated; not a notebook margin"
+    },
+    {
+      "id": "C043",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "UK_turnover: 33074704 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 33074704,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C044",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "rest_Europe_turnover: 2261467 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 2261467,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C045",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "rest_world_turnover: 9903842 GBP, year ended 2025-03-31; Aspinal of London Group Limited consolidated.",
+      "status": "verified",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "value": 9903842,
+      "unit": "GBP",
+      "period": "year ended 2025-03-31",
+      "entity": "Aspinal of London Group Limited consolidated",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C046",
+      "brand": "Aspinal of London",
+      "topic": "identity",
+      "statement": "2001 brand origin; Iain Burton founder; museum audio-guide background",
+      "status": "seller_claim",
+      "source_ids": [
+        "history"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C047",
+      "brand": "Aspinal of London",
+      "topic": "identity",
+      "statement": "company 05081390; incorporated 23 March 2004",
+      "status": "verified",
+      "source_ids": [
+        "operating_entity"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C048",
+      "brand": "Aspinal of London",
+      "topic": "identity",
+      "statement": "company 06412916; accounts status",
+      "status": "verified",
+      "source_ids": [
+        "group_entity"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C049",
+      "brand": "Aspinal of London",
+      "topic": "identity",
+      "statement": "Iain Dore Burton control band 75% or more",
+      "status": "verified",
+      "source_ids": [
+        "psc"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C050",
+      "brand": "Aspinal of London",
+      "topic": "funding",
+      "statement": "Aspinal investment relationship",
+      "status": "seller_claim",
+      "source_ids": [
+        "investor"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C051",
+      "brand": "Aspinal of London",
+      "topic": "valuation",
+      "statement": "reported 20% stake sale; historical £75m valuation",
+      "status": "reported",
+      "source_ids": [
+        "2017_deal"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C052",
+      "brand": "Aspinal of London",
+      "topic": "funding",
+      "statement": "sale or funding talks not completed transaction",
+      "status": "reported",
+      "source_ids": [
+        "2020_talks"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C053",
+      "brand": "Aspinal of London",
+      "topic": "manufacturing",
+      "statement": "supplier audits; LWG tanneries; 2004 establishment wording",
+      "status": "seller_claim",
+      "source_ids": [
+        "supply_chain"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C054",
+      "brand": "Aspinal of London",
+      "topic": "products",
+      "statement": "optional presentation process; handwritten gift message",
+      "status": "seller_claim",
+      "source_ids": [
+        "gift_wrap"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C055",
+      "brand": "Aspinal of London",
+      "topic": "products",
+      "statement": "hot-press brass dies; foil and blind embossing; diamond-tip engraving",
+      "status": "seller_claim",
+      "source_ids": [
+        "personalisation"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C056",
+      "brand": "Aspinal of London",
+      "topic": "logistics",
+      "statement": "illustrative accessories not automatically included; address restrictions",
+      "status": "seller_claim",
+      "source_ids": [
+        "terms"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C057",
+      "brand": "Aspinal of London",
+      "topic": "logistics",
+      "statement": "regional transit; personalisation lead time; busy-period delay; free shipping thresholds",
+      "status": "seller_claim",
+      "source_ids": [
+        "delivery_time"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C058",
+      "brand": "Aspinal of London",
+      "topic": "logistics",
+      "statement": "tax and duty statement",
+      "status": "seller_claim",
+      "source_ids": [
+        "delivery_cost"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C059",
+      "brand": "Aspinal of London",
+      "topic": "logistics",
+      "statement": "Royal Mail DHL UPS; BFPO/APO exclusion",
+      "status": "seller_claim",
+      "source_ids": [
+        "carriers"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C060",
+      "brand": "Aspinal of London",
+      "topic": "logistics",
+      "statement": "30 and 14 day periods; 2026 Christmas extension; personalisation exclusion; free labels",
+      "status": "seller_claim",
+      "source_ids": [
+        "returns"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C061",
+      "brand": "Aspinal of London",
+      "topic": "website",
+      "statement": "navigation; promotion; gifting and cross-selling; social link",
+      "status": "seller_claim",
+      "source_ids": [
+        "website"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C062",
+      "brand": "Aspinal of London",
+      "topic": "marketing",
+      "statement": "India shipping listed but checkout unverified",
+      "status": "reported",
+      "source_ids": [
+        "directory"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C063",
+      "brand": "Aspinal of London",
+      "topic": "marketing",
+      "statement": "gifted Aspinal journal; reader code",
+      "status": "reported",
+      "source_ids": [
+        "creator_gifting"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C064",
+      "brand": "Aspinal of London",
+      "topic": "marketing",
+      "statement": "style and creator visibility",
+      "status": "seller_claim",
+      "source_ids": [
+        "editorial"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C065",
+      "brand": "Aspinal of London",
+      "topic": "marketing",
+      "statement": "corporate gifting presentation",
+      "status": "seller_claim",
+      "source_ids": [
+        "corporate"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C066",
+      "brand": "Aspinal of London",
+      "topic": "social",
+      "statement": "identity only; no full-feed audit",
+      "status": "seller_claim",
+      "source_ids": [
+        "instagram"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C067",
+      "brand": "Aspinal of London",
+      "topic": "social",
+      "statement": "channel identity candidate; no metrics verified",
+      "status": "seller_claim",
+      "source_ids": [
+        "youtube"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C068",
+      "brand": "Aspinal of London",
+      "topic": "social",
+      "statement": "indexed fashion-week collaboration content",
+      "status": "seller_claim",
+      "source_ids": [
+        "linkedin"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C069",
+      "brand": "Aspinal of London",
+      "topic": "reviews",
+      "statement": "4.2/5 snapshot; 4876 reviews; broad brand sample",
+      "status": "customer_report",
+      "source_ids": [
+        "trustpilot"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C070",
+      "brand": "Aspinal of London",
+      "topic": "reviews",
+      "statement": "selected gift/service/delivery experiences",
+      "status": "customer_report",
+      "source_ids": [
+        "trustpilot5"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C071",
+      "brand": "Aspinal of London",
+      "topic": "reviews",
+      "statement": "selected journal insert complaint",
+      "status": "customer_report",
+      "source_ids": [
+        "trustpilot9"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C072",
+      "brand": "Aspinal of London",
+      "topic": "reviews",
+      "statement": "refill price/paper dissatisfaction; unverified historical GSM estimate",
+      "status": "customer_report",
+      "source_ids": [
+        "reddit_refill"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C073",
+      "brand": "Aspinal of London",
+      "topic": "reviews",
+      "statement": "August 2025 Aspinal comparison comment",
+      "status": "customer_report",
+      "source_ids": [
+        "reddit_comparison"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C074",
+      "brand": "Aspinal of London",
+      "topic": "reviews",
+      "statement": "aspirational stationery buying motivations",
+      "status": "customer_report",
+      "source_ids": [
+        "reddit_price"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C075",
+      "brand": "Aspinal of London",
+      "topic": "products",
+      "statement": "A5 Luxury Refillable Journal (Black Soft Saffiano, plain pages): 140 EUR, Belgium; 144 pages (288 sides); Cover and paper insert; personalisation and luxury wrap add-ons shown",
+      "status": "seller_claim",
+      "source_ids": [
+        "luxury_journal"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C076",
+      "brand": "Aspinal of London",
+      "topic": "products",
+      "statement": "A5 Softback Notebook (Black Pebble): 110 EUR, Spain; 112 pages (224 sides); Elastic closure and grosgrain marker",
+      "status": "seller_claim",
+      "source_ids": [
+        "softback"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C077",
+      "brand": "Aspinal of London",
+      "topic": "products",
+      "statement": "A5 Hudson Deluxe Refillable Journal (Black Milled Pebble): 116 GBP, United Kingdom; 144 pages (288 sides); Paper insert, dual magnetic closures, pen loop, rear pocket, business-card slot; pen explicitly excluded",
+      "status": "seller_claim",
+      "source_ids": [
+        "hudson"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C078",
+      "brand": "Aspinal of London",
+      "topic": "products",
+      "statement": "A5 Journal Refill (Gold Edge Gilding): 35 USD, United States; 144 pages (288 sides); Paper insert; leather cover separate",
+      "status": "seller_claim",
+      "source_ids": [
+        "refill"
+      ],
+      "observed_at": "2026-12-03"
+    },
+    {
+      "id": "C079",
+      "brand": "Aspinal of London",
+      "topic": "growth",
+      "statement": "Group revenue increased17.313% FY25 versusFY24; no causal attribution to individual campaigns or current social growth established.",
+      "status": "derived",
+      "source_ids": [
+        "accounts"
+      ],
+      "observed_at": "2026-12-03",
+      "method": "45240013 /38563456 -1",
+      "value": 17.3131707905,
+      "unit": "percent",
+      "period": "FY2025 versusFY2024",
+      "entity": "Aspinal of London Group Limited,06412916",
+      "scope": "consolidated_group"
+    },
+    {
+      "id": "C080",
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "statement": "Journal-level BOM, acquisition cost and per-unit net profit not publicly established.",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "not_disclosed"
+    },
+    {
+      "id": "C081",
+      "brand": "Aspinal of London",
+      "topic": "valuation",
+      "statement": "Current whole-company transaction valuation not established.",
+      "status": "unknown",
+      "source_ids": [],
+      "observed_at": "2026-12-03",
+      "limitation": "Historical reported2017 valuation is not current"
+    }
+  ],
+  "coverage": [
+    {
+      "brand": "Aspinal of London",
+      "topic": "identity",
+      "status": "covered",
+      "claim_ids": [
+        "C046",
+        "C047",
+        "C048",
+        "C049"
+      ]
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "financials",
+      "status": "limited",
+      "claim_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C026",
+        "C027",
+        "C028",
+        "C029",
+        "C030",
+        "C031",
+        "C032",
+        "C033",
+        "C034",
+        "C035",
+        "C036",
+        "C037",
+        "C038",
+        "C039",
+        "C040",
+        "C041",
+        "C042",
+        "C043",
+        "C044",
+        "C045",
+        "C080"
+      ],
+      "limitation": "Whole-group historical accounts; private unit economics absent."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "products",
+      "status": "covered",
+      "claim_ids": [
+        "C054",
+        "C055",
+        "C075",
+        "C076",
+        "C077",
+        "C078"
+      ]
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "manufacturing",
+      "status": "limited",
+      "claim_ids": [
+        "C053"
+      ],
+      "limitation": "Seller supply-chain statements; no complete factory BOM."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "logistics",
+      "status": "limited",
+      "claim_ids": [
+        "C056",
+        "C057",
+        "C058",
+        "C059",
+        "C060"
+      ],
+      "limitation": "India checkout untested; regional terms differ."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "website",
+      "status": "limited",
+      "claim_ids": [
+        "C061"
+      ],
+      "limitation": "Page observation only; no rendered performance/checkout audit."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "marketing",
+      "status": "limited",
+      "claim_ids": [
+        "C062",
+        "C063",
+        "C064",
+        "C065"
+      ],
+      "limitation": "Visible tactics; no attribution, budgets or CAC."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "reviews",
+      "status": "limited",
+      "claim_ids": [
+        "C069",
+        "C070",
+        "C071",
+        "C072",
+        "C073",
+        "C074"
+      ],
+      "limitation": "Finite self-selected brand-wide sample; exact Reddit post dates not peer authenticated."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "funding",
+      "status": "limited",
+      "claim_ids": [
+        "C050",
+        "C052"
+      ],
+      "limitation": "Exact current cap table and complete financing history not established."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "valuation",
+      "status": "limited",
+      "claim_ids": [
+        "C051",
+        "C081"
+      ],
+      "limitation": "Historical reported2017 valuation only."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "growth",
+      "status": "limited",
+      "claim_ids": [
+        "C079"
+      ],
+      "limitation": "Historical group sales, not category growth or platform time series."
+    },
+    {
+      "brand": "Aspinal of London",
+      "topic": "social",
+      "status": "limited",
+      "claim_ids": [
+        "C066",
+        "C067",
+        "C068"
+      ],
+      "limitation": "Native feeds/video playback inaccessible; indexed references only."
+    }
+  ],
+  "peer_verification": {
+    "reviewer": "/root/smythson_research",
+    "file": "peer-aspinal.md",
+    "scope": "Actual scanned accounts and sampled products/policies/reviews"
+  }
+}

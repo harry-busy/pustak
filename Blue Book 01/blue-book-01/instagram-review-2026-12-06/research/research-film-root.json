@@ -1,0 +1,2159 @@
+{
+  "meta": {
+    "date": "2026-12-07",
+    "source": "https://iwcc.in/members/",
+    "members_discovered": 53,
+    "qualified": 0,
+    "proposed": 40,
+    "errors": [
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "DAAMINI K",
+        "url": "https://iwcc.in/member/daamini-k/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Preetha Jayaraman",
+        "url": "https://iwcc.in/member/preetha-jayaraman/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Solanki Chakraborty",
+        "url": "https://iwcc.in/member/solanki-chakraborty/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Priya Seth",
+        "url": "https://iwcc.in/member/priya-seth/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Gautami Vegiraju",
+        "url": "https://iwcc.in/member/gautami-vegiraju/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Fowzia Fathima",
+        "url": "https://iwcc.in/member/fowzia-fathima/"
+      },
+      {
+        "error": "not a profile URL",
+        "name": "Dhawalika Singh",
+        "url": "https://iwcc.in/member/dhawalika-singh/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Rangoli Agarwal",
+        "url": "https://iwcc.in/member/rangoli-agarwal/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Uma Kumarapuram",
+        "url": "https://iwcc.in/member/uma-kumarapuram/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Ankita Yadav",
+        "url": "https://iwcc.in/member/ankita-yadav/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Sraiyanti",
+        "url": "https://iwcc.in/member/sraiyanti-haricharan/"
+      },
+      {
+        "error": "not a profile URL",
+        "name": "MODHURA PALIT",
+        "url": "https://iwcc.in/member/modhura-palit/"
+      },
+      {
+        "error": "Instagram link missing or ambiguous",
+        "name": "Priyanka Verma",
+        "url": "https://iwcc.in/member/priyanka-verma/"
+      }
+    ],
+    "stopped_for_source_block": false
+  },
+  "profiles": [
+    {
+      "id": "ig:akankshashyam",
+      "identity_key": "akankshashyam",
+      "handle": "akankshashyam",
+      "display_name": "Akanksha Shyam",
+      "instagram_url": "https://www.instagram.com/akankshashyam/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/akanksha-shyam/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/akanksha-shyam/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/akanksha-shyam/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:ritvi__shah",
+      "identity_key": "ritvi__shah",
+      "handle": "ritvi__shah",
+      "display_name": "Ritvi Shah",
+      "instagram_url": "https://www.instagram.com/ritvi__shah/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "India",
+      "india_evidence": "The collective explicitly identifies this member as an Indian cinematographer.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/ritvi-shah/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/ritvi-shah/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/ritvi-shah/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:howaboutkitsch",
+      "identity_key": "howaboutkitsch",
+      "handle": "howaboutkitsch",
+      "display_name": "Vidushi Tiwari",
+      "instagram_url": "https://www.instagram.com/howaboutkitsch/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/vidushi-tiwari/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/vidushi-tiwari/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/vidushi-tiwari/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:chehekbilgi_",
+      "identity_key": "chehekbilgi_",
+      "handle": "chehekbilgi_",
+      "display_name": "Chehek Bilgi",
+      "instagram_url": "https://www.instagram.com/chehekbilgi_/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/chehek-bilgi/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/chehek-bilgi/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/chehek-bilgi/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:framesbyaryaki",
+      "identity_key": "framesbyaryaki",
+      "handle": "framesbyaryaki",
+      "display_name": "Aryaki",
+      "instagram_url": "https://www.instagram.com/framesbyaryaki/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/aryaki/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/aryaki/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/aryaki/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:shredevdube",
+      "identity_key": "shredevdube",
+      "handle": "shredevdube",
+      "display_name": "Shreya Dev Dube",
+      "instagram_url": "https://www.instagram.com/shredevdube/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/shreya-dev-dube-2/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/shreya-dev-dube-2/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/shreya-dev-dube-2/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:poojasgupte",
+      "identity_key": "poojasgupte",
+      "handle": "poojasgupte",
+      "display_name": "Pooja Gupte",
+      "instagram_url": "https://www.instagram.com/poojasgupte/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "India",
+      "india_evidence": "The collective explicitly identifies this member as an Indian cinematographer.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/pooja-gupte/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/pooja-gupte/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/pooja-gupte/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:radiasunita",
+      "identity_key": "radiasunita",
+      "handle": "radiasunita",
+      "display_name": "Sunita Radia",
+      "instagram_url": "https://www.instagram.com/radiasunita/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "India",
+      "india_evidence": "The collective explicitly identifies this member as an Indian cinematographer.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/sunita-radia/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/sunita-radia/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/sunita-radia/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:van.devi",
+      "identity_key": "van.devi",
+      "handle": "van.devi",
+      "display_name": "Vandita Jain",
+      "instagram_url": "https://www.instagram.com/van.devi/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/vandita-jain/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/vandita-jain/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/vandita-jain/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:devunarayanan",
+      "identity_key": "devunarayanan",
+      "handle": "devunarayanan",
+      "display_name": "Devu Narayanan",
+      "instagram_url": "https://www.instagram.com/devunarayanan/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/devu-narayanan/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/devu-narayanan/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/devu-narayanan/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:apoorva_shaligram",
+      "identity_key": "apoorva_shaligram",
+      "handle": "apoorva_shaligram",
+      "display_name": "Apoorva Shaligram",
+      "instagram_url": "https://www.instagram.com/apoorva_shaligram/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/apoorva-shaligram/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/apoorva-shaligram/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/apoorva-shaligram/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:malangiee",
+      "identity_key": "malangiee",
+      "handle": "malangiee",
+      "display_name": "Layashree Joshi",
+      "instagram_url": "https://www.instagram.com/malangiee/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/layashree-joshi/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/layashree-joshi/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/layashree-joshi/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:sharanyachander",
+      "identity_key": "sharanyachander",
+      "handle": "sharanyachander",
+      "display_name": "Sharanya Chander",
+      "instagram_url": "https://www.instagram.com/sharanyachander/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/sharanya-chander/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/sharanya-chander/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/sharanya-chander/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:dishaa.sharmaa",
+      "identity_key": "dishaa.sharmaa",
+      "handle": "dishaa.sharmaa",
+      "display_name": "Disha Sharma",
+      "instagram_url": "https://www.instagram.com/dishaa.sharmaa/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "The collective explicitly identifies this member as an Indian cinematographer.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/disha-sharma/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/disha-sharma/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/disha-sharma/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:thetravellingyeti",
+      "identity_key": "thetravellingyeti",
+      "handle": "thetravellingyeti",
+      "display_name": "Kavya Sharma",
+      "instagram_url": "https://www.instagram.com/thetravellingyeti/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/kavya-sharma/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/kavya-sharma/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/kavya-sharma/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:rroastedbeans",
+      "identity_key": "rroastedbeans",
+      "handle": "rroastedbeans",
+      "display_name": "Sukhada K",
+      "instagram_url": "https://www.instagram.com/rroastedbeans/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/sukhada-k/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/sukhada-k/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/sukhada-k/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:deeptigupta",
+      "identity_key": "deeptigupta",
+      "handle": "deeptigupta",
+      "display_name": "Deepti Gupta",
+      "instagram_url": "https://www.instagram.com/deeptigupta/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/deepti-gupta/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/deepti-gupta/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/deepti-gupta/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:reshmiisarkar",
+      "identity_key": "reshmiisarkar",
+      "handle": "reshmiisarkar",
+      "display_name": "RESHMI SARKAR",
+      "instagram_url": "https://www.instagram.com/reshmiisarkar/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/reshmi-sarkar/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/reshmi-sarkar/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/reshmi-sarkar/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:deshpande.rachana",
+      "identity_key": "deshpande.rachana",
+      "handle": "deshpande.rachana",
+      "display_name": "Rachana Deshpande",
+      "instagram_url": "https://www.instagram.com/deshpande.rachana/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Bangalore",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/rachana-deshpande/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/rachana-deshpande/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/rachana-deshpande/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:apoorvagharpure",
+      "identity_key": "apoorvagharpure",
+      "handle": "apoorvagharpure",
+      "display_name": "Apoorva Gharpure",
+      "instagram_url": "https://www.instagram.com/apoorvagharpure/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/apoorva-gharpure/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/apoorva-gharpure/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/apoorva-gharpure/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:putschka",
+      "identity_key": "putschka",
+      "handle": "putschka",
+      "display_name": "Pooja Sharma",
+      "instagram_url": "https://www.instagram.com/putschka/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/pooja-sharma/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/pooja-sharma/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/pooja-sharma/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:aarooshayyy",
+      "identity_key": "aarooshayyy",
+      "handle": "aarooshayyy",
+      "display_name": "Arushi Garg",
+      "instagram_url": "https://www.instagram.com/aarooshayyy/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/arushi-garg/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/arushi-garg/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/arushi-garg/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:dipitasehgal",
+      "identity_key": "dipitasehgal",
+      "handle": "dipitasehgal",
+      "display_name": "Dipita",
+      "instagram_url": "https://www.instagram.com/dipitasehgal/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/dipita/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/dipita/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/dipita/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:nainasa",
+      "identity_key": "nainasa",
+      "handle": "nainasa",
+      "display_name": "Sunayana Singh",
+      "instagram_url": "https://www.instagram.com/nainasa/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/sunayana-singh/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/sunayana-singh/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/sunayana-singh/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:anshu7825",
+      "identity_key": "anshu7825",
+      "handle": "anshu7825",
+      "display_name": "Anshu",
+      "instagram_url": "https://www.instagram.com/anshu7825/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/anshu/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/anshu/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/anshu/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:nehaparti_dop",
+      "identity_key": "nehaparti_dop",
+      "handle": "nehaparti_dop",
+      "display_name": "Neha Parti Matiyani",
+      "instagram_url": "https://www.instagram.com/nehaparti_dop/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "The collective explicitly identifies this member as an Indian cinematographer.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/neha-parti-matiyani/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/neha-parti-matiyani/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/neha-parti-matiyani/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:jusharma",
+      "identity_key": "jusharma",
+      "handle": "jusharma",
+      "display_name": "Juhi Sharma",
+      "instagram_url": "https://www.instagram.com/jusharma/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Chennai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/juhi-sharma/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/juhi-sharma/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/juhi-sharma/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:making_all_things_new_",
+      "identity_key": "making_all_things_new_",
+      "handle": "making_all_things_new_",
+      "display_name": "Archana Ghangrekar",
+      "instagram_url": "https://www.instagram.com/making_all_things_new_/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/archana-ghangrekar/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/archana-ghangrekar/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/archana-ghangrekar/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:vatsalagoel",
+      "identity_key": "vatsalagoel",
+      "handle": "vatsalagoel",
+      "display_name": "Vatsala Goel",
+      "instagram_url": "https://www.instagram.com/vatsalagoel/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/vatsala-goel/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/vatsala-goel/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/vatsala-goel/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:sanskriti.dp",
+      "identity_key": "sanskriti.dp",
+      "handle": "sanskriti.dp",
+      "display_name": "Sanskriti Wankhade",
+      "instagram_url": "https://www.instagram.com/sanskriti.dp/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/sanskriti-wankhade/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/sanskriti-wankhade/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/sanskriti-wankhade/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:archanaborhade",
+      "identity_key": "archanaborhade",
+      "handle": "archanaborhade",
+      "display_name": "Archana Borhade",
+      "instagram_url": "https://www.instagram.com/archanaborhade/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "India",
+      "india_evidence": "The collective explicitly identifies this member as an Indian cinematographer.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/archana-borhade/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/archana-borhade/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/archana-borhade/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:abheri",
+      "identity_key": "abheri",
+      "handle": "abheri",
+      "display_name": "Abheri De",
+      "instagram_url": "https://www.instagram.com/abheri/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/abheri-de/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/abheri-de/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/abheri-de/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:nusratfjafri",
+      "identity_key": "nusratfjafri",
+      "handle": "nusratfjafri",
+      "display_name": "Nusrat F Jafri",
+      "instagram_url": "https://www.instagram.com/nusratfjafri/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/nusrat-f-jafri/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/nusrat-f-jafri/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/nusrat-f-jafri/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:03shivi",
+      "identity_key": "03shivi",
+      "handle": "03shivi",
+      "display_name": "Shivi Bhatnagar",
+      "instagram_url": "https://www.instagram.com/03shivi/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "New Delhi",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/shivi-bhatnagar/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/shivi-bhatnagar/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/shivi-bhatnagar/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:nainsukhprapti",
+      "identity_key": "nainsukhprapti",
+      "handle": "nainsukhprapti",
+      "display_name": "Anuradha Pathak",
+      "instagram_url": "https://www.instagram.com/nainsukhprapti/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/anuradha-pathak/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/anuradha-pathak/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/anuradha-pathak/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:peaksoul",
+      "identity_key": "peaksoul",
+      "handle": "peaksoul",
+      "display_name": "Priyanka Singh",
+      "instagram_url": "https://www.instagram.com/peaksoul/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/priyanka-singh/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/priyanka-singh/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/priyanka-singh/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:saviewfinder",
+      "identity_key": "saviewfinder",
+      "handle": "saviewfinder",
+      "display_name": "Savita Singh",
+      "instagram_url": "https://www.instagram.com/saviewfinder/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/savita-singh/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/savita-singh/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/savita-singh/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:mridulsen",
+      "identity_key": "mridulsen",
+      "handle": "mridulsen",
+      "display_name": "Mridul Sen",
+      "instagram_url": "https://www.instagram.com/mridulsen/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/mridul-sen/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/mridul-sen/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/mridul-sen/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:yamini.yagnamurthy",
+      "identity_key": "yamini.yagnamurthy",
+      "handle": "yamini.yagnamurthy",
+      "display_name": "Yamini Yagnamurthy",
+      "instagram_url": "https://www.instagram.com/yamini.yagnamurthy/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "",
+      "state": "",
+      "country": "",
+      "india_evidence": "Public professional biography and the collective member listing supply India-related professional evidence; personal India confirmation pending.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/yamini-yagnamurthy/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/yamini-yagnamurthy/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/yamini-yagnamurthy/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    },
+    {
+      "id": "ig:dchitrak",
+      "identity_key": "dchitrak",
+      "handle": "dchitrak",
+      "display_name": "Durga Chitrak",
+      "instagram_url": "https://www.instagram.com/dchitrak/",
+      "queue": "Cinematographers & Storytellers",
+      "primary_role": "Cinematographer / film professional",
+      "tags": [
+        "cinematography",
+        "filmmaking",
+        "visual storytelling"
+      ],
+      "secondary_tags": [],
+      "city": "Mumbai",
+      "state": "",
+      "country": "India",
+      "india_evidence": "Public professional biography states an Indian city base.",
+      "india_evidence_urls": [
+        "https://iwcc.in/member/durga-chitrak/",
+        "https://iwcc.in/members/"
+      ],
+      "qualification": "proposed",
+      "qualification_evidence_urls": [
+        "https://iwcc.in/member/durga-chitrak/"
+      ],
+      "professional_evidence_url": "https://iwcc.in/member/durga-chitrak/",
+      "venture_name": "",
+      "venture_role": "",
+      "venture_evidence_url": "",
+      "representative_post_url": "",
+      "content_qualification": "Public collective biography documents professional camera or filmmaking work. Recent original Instagram work has not yet been inspected.",
+      "fit_note": "Credited camera/film professional; public Instagram identity, follower band and recent work confirmation pending.",
+      "date_checked": "2026-12-07",
+      "profile_checked": false,
+      "recent_content_checked": false,
+      "photo": "",
+      "photo_source_url": "",
+      "photo_status": "initials placeholder",
+      "photo_rights": "No portrait reuse permission established; initials placeholder.",
+      "missing_evidence": [
+        "public Instagram profile confirmation",
+        "followers within requested film range",
+        "recent original professional work"
+      ],
+      "source_type": "Primary professional collective biography; Instagram pending",
+      "followers_display": "",
+      "followers_count": null,
+      "followers_precision": "",
+      "followers_checked_on": "",
+      "followers_source_url": ""
+    }
+  ]
+}

@@ -1,0 +1,1084 @@
+{
+  "as_of": "2026-12-03",
+  "mode": "business",
+  "researcher": "/root/indian_kits_expanded",
+  "scope": "Focused refresh of10Indian dark-page substitutes and giftkit brands, not private-account audit. Prior research preserved.",
+  "brands": [
+    {
+      "id": "paper-it",
+      "brand": "Paper-it",
+      "role": "Indian black-page writing substitute",
+      "products": [
+        {
+          "name": "All Black Notebook (White Pen Included)",
+          "price": 1080,
+          "regular_price": 1200,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Purchase controls observed; checkout not tested",
+          "dimensions": "6.25×8.75in",
+          "pages": 160,
+          "gsm": null,
+          "binding": "Hardcover; sewing not specified",
+          "cover": "Rounded hardcover",
+          "box_contents": [
+            {
+              "item": "Black notebook",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "White pen; make/tip unspecified",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Ribbon bookmark",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [
+            "Other ribbons, gift supplies and cards are cross-sells, not verified inclusions"
+          ],
+          "source_urls": [
+            "https://paperit.in/products/all-black-notebook"
+          ],
+          "shipping_returns": "Product says panIndia; processing1–3business days and estimateddelivery3–5business days, phrasing not clearly additive."
+        },
+        {
+          "name": "All Black Notebook Set with White Pen",
+          "price": 1499,
+          "regular_price": null,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Purchase controls observed; checkout not tested",
+          "dimensions": "Notebook6.25×8.75in; pocket5.4×3in",
+          "pages": "Notebook160; pocket160; seller counts",
+          "gsm": null,
+          "binding": "Notebookhardcover; pocketcorner-wire binding",
+          "cover": null,
+          "box_contents": [
+            {
+              "item": "Black notebook",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Black pocket diary",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "White pen; make/tip unspecified",
+              "quantity": 1,
+              "inclusion_status": "included"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://paperit.in/products/non-white-notebook-set"
+          ]
+        }
+      ],
+      "finance": {
+        "entity": "Paper-it. Official story says born out of Lynx Designers; exact invoicing/entity mapping unverified.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://paperit.in/pages/about-us"
+        ],
+        "reported_financials": []
+      },
+      "reviews_social": "Single-book page shows17 seller-site reviews; set shows none. No usable independent Paper-it notebook/X sample located in targeted search.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "GSM, rigid gift-box inclusion and precise manufacturing costs not stated."
+      ],
+      "source_urls": [
+        "https://paperit.in/products/all-black-notebook",
+        "https://paperit.in/products/non-white-notebook-set",
+        "https://paperit.in/pages/about-us"
+      ]
+    },
+    {
+      "id": "atelier-neorah",
+      "brand": "Atelier NEORAH",
+      "role": "Indian black-dot art/writing substitute",
+      "products": [
+        {
+          "name": "A5 Black Out Journal Dot Grid250GSM",
+          "price": 949,
+          "regular_price": 1499,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "All four sampled cover colours sold out",
+          "dimensions": "A5 nominal; exact trimmed dimensions not retrieved",
+          "pages": null,
+          "gsm": 250,
+          "binding": "Binding method not stated",
+          "cover": "Cover material unverified",
+          "box_contents": [
+            {
+              "item": "Black dotted journal",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Peach gift box with gold embossing",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Silk-blend ribbons",
+              "quantity": 2,
+              "inclusion_status": "integrated"
+            },
+            {
+              "item": "Back pouch",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            },
+            {
+              "item": "Elastic closure",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [
+            "Gold/silver logo preference offered after purchase; not a pen inclusion"
+          ],
+          "source_urls": [
+            "https://neorah.com/collections/art-journal/products/a5-black-art-journal-dot-grid?variant=41944819466413"
+          ],
+          "shipping_returns": "Product banner free domestic shipping over₹1,999; older policy banner₹2,999 conflicts. Recheck current basket."
+        }
+      ],
+      "finance": {
+        "entity": "Atelier NEORAH Private Limited; Indian policy names entity at Madurai. CIN U22219TN2020PTC136394 is secondary-registry match.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://neorah.com/policies/privacy-policy",
+          "https://www.thecompanycheck.com/company/atelier-neorah-private-limited/U22219TN2020PTC136394"
+        ],
+        "reported_financials": [
+          {
+            "status": "reported",
+            "entity": "Atelier Neorah Private Limited",
+            "period": "FY2024",
+            "scope": "company_only",
+            "currency": "INR",
+            "revenue": 18300000,
+            "net_profit": null,
+            "profit_description": "Aggregator says profitable, PAT under₹1crore; exact hidden",
+            "source_urls": [
+              "https://www.thecompanycheck.com/company/atelier-neorah-private-limited/U22219TN2020PTC136394"
+            ],
+            "limitation": "Underlying MCA filing not retrieved. Do not substitute UK AtelierNEORAHLimited12764292 accounts."
+          }
+        ]
+      },
+      "reviews_social": "Seller-site5.0/17reviews; visible praise for acrylic/gouache/paper and packaging, a self-selected sample. No verified defect rate or usable native X/IG audit.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "Page count not disclosed in retrieved PDP; do not infer from another Neorah journal."
+      ],
+      "source_urls": [
+        "https://neorah.com/collections/art-journal/products/a5-black-art-journal-dot-grid?variant=41944819466413",
+        "https://neorah.com/policies/privacy-policy",
+        "https://www.thecompanycheck.com/company/atelier-neorah-private-limited/U22219TN2020PTC136394"
+      ]
+    },
+    {
+      "id": "black-boon",
+      "brand": "Black Boon",
+      "role": "Indian plain-black hardcover plus metallic pens",
+      "products": [
+        {
+          "name": "BLACK Page Diary with Pen",
+          "price": 1099,
+          "regular_price": null,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Sold out label and purchase control both exposed; actual stock unverified",
+          "dimensions": "21×14.5cm",
+          "pages": 160,
+          "gsm": 90,
+          "binding": "Hardbound; sewing unverified",
+          "cover": "Hardboundpaper diary",
+          "box_contents": [
+            {
+              "item": "Plain-black diary",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Gold gel pen",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Silver gel pen",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Black silk bookmark",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [
+            "Customised design variant; price increment unverified",
+            "Spend-threshold evil-eye/keychain promotions are not single-diary inclusions"
+          ],
+          "source_urls": [
+            "https://theblackboon.com/products/black-page-diary"
+          ],
+          "limits": "Legal-information MRP₹1,249 differs from display₹1,099; not used as a struck-through regular price."
+        }
+      ],
+      "finance": {
+        "entity": "Black Boon is named packer/marketer, Delhi address; legal form unverified.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://theblackboon.com/products/black-page-diary"
+        ],
+        "reported_financials": []
+      },
+      "reviews_social": "142 seller-site reviews visible; no independent current product review corpus established.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "Giftbox, penbrands and factory unknown."
+      ],
+      "source_urls": [
+        "https://theblackboon.com/products/black-page-diary"
+      ]
+    },
+    {
+      "id": "numic",
+      "brand": "Numic",
+      "role": "Lower-priced plain-black notebook",
+      "products": [
+        {
+          "name": "The Black Book",
+          "price": 599,
+          "regular_price": null,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Purchase controls observed; checkout not tested",
+          "dimensions": "A5/A6 selectors; exact defaultvariant price not independently chosen",
+          "pages": 192,
+          "gsm": 90,
+          "binding": "Hardbound; sewing unknown",
+          "cover": "Textured/acrylic-coated paper described by seller",
+          "box_contents": [
+            {
+              "item": "Plain-black notebook",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Elastic band",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://numic.in/products/black-book"
+          ],
+          "limits": "No pen or rigid giftbox promised by sampled page."
+        }
+      ],
+      "finance": {
+        "entity": "Numic seller; exact legal entity/parent not established.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://numic.in/products/black-book"
+        ],
+        "reported_financials": []
+      },
+      "reviews_social": "No reliable product-level independent Reddit/X/Instagram review sample established.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "Do not map a similarly named LLP without primary identity evidence."
+      ],
+      "source_urls": [
+        "https://numic.in/products/black-book"
+      ]
+    },
+    {
+      "id": "kawaiito",
+      "brand": "Kawaiito",
+      "role": "Budget black spiral substitute",
+      "products": [
+        {
+          "name": "Black Pages Spiral Notebook — A5 notebook-only / A6pen option",
+          "price": 349,
+          "regular_price": 899,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Sold-out label plus purchase controls; stock untested",
+          "dimensions": "A5/A6 nominal",
+          "pages": 80,
+          "gsm": null,
+          "binding": "Spiral",
+          "cover": null,
+          "box_contents": [
+            {
+              "item": "Black-page spiral notebook",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "White pen",
+              "quantity": "1 with A6 option only",
+              "inclusion_status": "variant_only"
+            }
+          ],
+          "optional_extras": [
+            "Spend-threshold free gifts are conditional basket offers, not universal inclusions"
+          ],
+          "source_urls": [
+            "https://kawaiito.in/products/black-pages-spiral-notebook"
+          ],
+          "limits": "₹349 is the unselected/default display; exact A6-with-pen variant price unverified. No pen should be assigned to the A5 notebook-only option."
+        }
+      ],
+      "finance": {
+        "entity": "Kawaiito storefront; legal entity not established.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://kawaiito.in/products/black-pages-spiral-notebook"
+        ],
+        "reported_financials": []
+      },
+      "reviews_social": "No usable product-specific independent review sample established. PanIndia and gift banners are seller statements.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "GSM, paper origin and packaging structure unknown."
+      ],
+      "source_urls": [
+        "https://kawaiito.in/products/black-pages-spiral-notebook"
+      ]
+    },
+    {
+      "id": "mood-twisters",
+      "brand": "The Mood Twisters",
+      "role": "Indian black-dot hardcover",
+      "products": [
+        {
+          "name": "160GSM All Black Pages with White Dotted Grid Bullet Journal",
+          "price": 1800,
+          "regular_price": 3500,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Purchase controls observed; checkout not tested",
+          "dimensions": "215×150mm",
+          "pages": 160,
+          "gsm": 160,
+          "binding": "Hardcovercategory; sewing unknown",
+          "cover": null,
+          "box_contents": [
+            {
+              "item": "Black white-dot journal",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Protective box",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Bookmarks",
+              "quantity": "count unstated",
+              "inclusion_status": "integrated"
+            },
+            {
+              "item": "Elastic",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            },
+            {
+              "item": "Rear pocket",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://www.themoodtwisters.com/product/160-gsm-all-black-journal/"
+          ],
+          "limits": "5mm dot spacing. Page suggests compatible media but does not promise an included white pen.",
+          "shipping_returns": "Page advertises free shipping and10%first-ordercode; no code used."
+        }
+      ],
+      "finance": {
+        "entity": "The Mood Twisters seller; legal entity not established.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://www.themoodtwisters.com/product/160-gsm-all-black-journal/"
+        ],
+        "reported_financials": []
+      },
+      "reviews_social": "Product page has0reviews. No independent product-quality rate established.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "Covermaterial, exact ribbonquantity, factory and personalisation terms unknown."
+      ],
+      "source_urls": [
+        "https://www.themoodtwisters.com/product/160-gsm-all-black-journal/"
+      ]
+    },
+    {
+      "id": "brustro",
+      "brand": "Brustro / Creative Hands",
+      "role": "Indian art-format blackbook/three-pen bundle",
+      "products": [
+        {
+          "name": "Wiro Black Sketchbook200GSM40Sheets6×6in+3GelPens (BRBSBGP3)",
+          "price": 399,
+          "regular_price": 447,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Purchase controls observed; checkout not tested",
+          "dimensions": "6×6in",
+          "pages": "40sheets/80pages seller count",
+          "gsm": 200,
+          "binding": "Wiro/spiral",
+          "cover": "Covermaterial unverified",
+          "box_contents": [
+            {
+              "item": "Black sketchbook",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "White1mmgelpen",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Gold1mmgelpen",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Silver1mmgelpen",
+              "quantity": 1,
+              "inclusion_status": "included"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://brustro.in/collections/sketchbooks/products/brustro-wiro-bound-black-sketchbook-200-gsm-40-sheets-6x6-inches-with-assorted-gel-pen-set-of-3-1mm-metal-tip-white-gold-and-silver-opaque-viscous-ink-ideal-for-drawing-sketching-colouring"
+          ],
+          "shipping_returns": "Page says5–7business-day delivery and30dayreturn/exchange; detailed conditions not tested."
+        }
+      ],
+      "finance": {
+        "entity": "Creative Hands Art Materials Private Limited, named official store operator; secondaryCIN U28910WB2008PTC131233.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://brustro.in/collections/sketchbooks/products/brustro-wiro-bound-black-sketchbook-200-gsm-40-sheets-6x6-inches-with-assorted-gel-pen-set-of-3-1mm-metal-tip-white-gold-and-silver-opaque-viscous-ink-ideal-for-drawing-sketching-colouring",
+          "https://www.thecompanycheck.com/company/creative-hands-art-materials-private-limited/U28910WB2008PTC131233"
+        ],
+        "reported_financials": [
+          {
+            "status": "reported",
+            "entity": "Creative Hands Art Materials Private Limited",
+            "period": "FY2024",
+            "scope": "company_only across brands/materials",
+            "currency": "INR",
+            "revenue": 276900000,
+            "net_profit": null,
+            "profit_description": "Live aggregator says profitable/PAT₹1–10crore; exact hidden",
+            "source_urls": [
+              "https://www.thecompanycheck.com/company/creative-hands-art-materials-private-limited/U28910WB2008PTC131233"
+            ],
+            "limitation": "Underlying MCA filing not retrieved. Indexed prior PAT₹3.69cr/EBITDA₹5.5cr not used as verified current figures."
+          }
+        ]
+      },
+      "reviews_social": "No current independent review corpus for exact bundle established; brand100%original/quality claims remain seller claims.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "Not a sewn everyday journal; do not assign whole-distributor margins to this bundle."
+      ],
+      "source_urls": [
+        "https://brustro.in/collections/sketchbooks/products/brustro-wiro-bound-black-sketchbook-200-gsm-40-sheets-6x6-inches-with-assorted-gel-pen-set-of-3-1mm-metal-tip-white-gold-and-silver-opaque-viscous-ink-ideal-for-drawing-sketching-colouring",
+        "https://www.thecompanycheck.com/company/creative-hands-art-materials-private-limited/U28910WB2008PTC131233"
+      ]
+    },
+    {
+      "id": "the-ink-bucket",
+      "brand": "The Ink Bucket",
+      "role": "Indian illustrated planner/gift presentation benchmark",
+      "products": [
+        {
+          "name": "2027 Hardbound Planner Whimsy",
+          "price": 1999,
+          "regular_price": null,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Purchase controls observed; checkout not tested",
+          "dimensions": "Cover155×227mm",
+          "pages": 272,
+          "gsm": 100,
+          "binding": "Hardback3mm; sewing unknown",
+          "cover": "Foil-accent illustrated hardback",
+          "box_contents": [
+            {
+              "item": "Dated natural-white planner",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Magnetic keepsake box",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Sticker book12sheets/300+stickers",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Charcoal ribbon bookmarks",
+              "quantity": 2,
+              "inclusion_status": "integrated"
+            },
+            {
+              "item": "Rear pocket",
+              "quantity": 1,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [],
+          "source_urls": [
+            "https://theinkbucket.in/products/2027-hardbound-planner-mirror"
+          ],
+          "limits": "What's-inside also mentions3sticker sheets; ambiguity whether additional—do not silently total15. No pen promised.",
+          "shipping_returns": "Ships2–3businessdays; destinationtransit additional/unspecified."
+        }
+      ],
+      "finance": {
+        "entity": "The Ink Bucket; official terms use trading name without verified incorporated-entity mapping.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://theinkbucket.in/pages/terms-and-conditions"
+        ],
+        "reported_financials": []
+      },
+      "reviews_social": "Alicia comparison thread contains praise for InkBucket artwork and a user preferring it for planning. Historical Shiprocket customer case study exists, not a current customer/sales count.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "No verified revenue/profit. Do not use unrelated UKInkBucketLtd accounts or lead-database revenue estimates."
+      ],
+      "source_urls": [
+        "https://theinkbucket.in/products/2027-hardbound-planner-mirror",
+        "https://theinkbucket.in/pages/terms-and-conditions"
+      ]
+    },
+    {
+      "id": "alicia-souza",
+      "brand": "Alicia Souza",
+      "role": "Indian illustrated annual multi-product gift bundle",
+      "products": [
+        {
+          "name": "Ultimate2027Trio with DailyPlanner+FreebieBox",
+          "price": 4399,
+          "regular_price": 5697,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Purchase controls observed; checkout not tested",
+          "dimensions": "Plannercover155×220mm; inner148×210mm",
+          "pages": "Conflict: summary360; detailed395; pocket48",
+          "gsm": 100,
+          "binding": "Dailyplanner binding method not established",
+          "cover": "UV/foil cover; gilt-style pageedge claim",
+          "box_contents": [
+            {
+              "item": "Daily planner",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Pocket planner48pages",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Stickerbook19sheets/800+stickers",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Desk calendar12monthleaves+60sheetnotepad",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Wall calendar6double-sidedmonthleaves",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Freebie/goodies box with7secret surprises",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Thank-you card",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Rigid keepsake boxes",
+              "quantity": "multiple; exact total not normalised",
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Planner satinribbons",
+              "quantity": 2,
+              "inclusion_status": "integrated"
+            }
+          ],
+          "optional_extras": [
+            "Weekly/monthlyplanner upgrade is a separatepackage",
+            "No pen assumed from historic launchfreebie discussions"
+          ],
+          "source_urls": [
+            "https://aliciasouza.com/products/the-ultimate-2027-trio-with-daily-planner"
+          ],
+          "limits": "Wallcalendar details disagree230/270gsm; different components separately mention3and5sticker sheets. Freebieidentities hidden; no invented contents. Pagecount conflict retained.",
+          "shipping_returns": "Product says shipsfrom15Nov; FAQdeliveredwithin7daysafterdispatch; Indiafree/international available seller banners."
+        }
+      ],
+      "finance": {
+        "entity": "Futurewagon Collective Private Limited, named current officialcontact operator.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://aliciasouza.com/pages/contact"
+        ],
+        "reported_financials": []
+      },
+      "reviews_social": "Two opened Redditthreads show mixed art/format preferences, repetitive-freebie/value concerns and one alleged delivery delay. Relative threadages conflict with indexedcalendar dates, so only capture date3Dec2026 is used. No nativeIG/X/video audit.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "Do not conflate FuturewagonPrivateLtd, Collective or Ventures; no primary current brandaccounts acquired."
+      ],
+      "source_urls": [
+        "https://aliciasouza.com/products/the-ultimate-2027-trio-with-daily-planner",
+        "https://aliciasouza.com/pages/contact"
+      ]
+    },
+    {
+      "id": "odd-giraffe",
+      "brand": "Odd Giraffe",
+      "role": "Indian creative journaling giftkit",
+      "products": [
+        {
+          "name": "DearMeJournalingKit — SoPositive×AnanyaPanday",
+          "price": 1499,
+          "regular_price": 2199,
+          "currency": "INR",
+          "price_basis": "Advertised tax-inclusive India price at 3 December2026; no coupon redeemed",
+          "storefront": "India",
+          "availability": "Sold out despite dynamic shipping estimate",
+          "dimensions": "A5journal",
+          "pages": "16+colourpatternedscrapbookpages mentioned withinjournal; totaljournalpages unverified",
+          "gsm": null,
+          "binding": "Binding not stated",
+          "cover": null,
+          "box_contents": [
+            {
+              "item": "A5journal",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Book of32scrapbookpapers",
+              "quantity": 1,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Sticker sheets",
+              "quantity": 3,
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Notecards/envelopes/memos",
+              "quantity": "counts unstated",
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Vintage washi tape",
+              "quantity": "count unstated",
+              "inclusion_status": "included"
+            },
+            {
+              "item": "Highlighter",
+              "quantity": "count unstated",
+              "inclusion_status": "included"
+            }
+          ],
+          "optional_extras": [
+            "Mini totebag andDIYcharmkit are separate products"
+          ],
+          "source_urls": [
+            "https://oddgiraffe.com/products/dear-me-journaling-kit-ananya-panday"
+          ],
+          "shipping_returns": "Says dispatch2–3workingdays plus2–3delivery; report unhappiness within3days; detailedreturnconditionsapply.",
+          "limits": "No notebookGSM or free whiteSakura promised; not saturatedbluepages."
+        }
+      ],
+      "finance": {
+        "entity": "Odd Giraffe Lifestyle Private Limited, CIN U51909MH2017PTC296152, secondaryprofile corroboration.",
+        "period": null,
+        "scope": "Company/brand scope not independently established from filed accounts in this pass",
+        "currency": "INR",
+        "revenue": null,
+        "cogs": null,
+        "gross_profit": null,
+        "gross_margin": null,
+        "operating_costs": null,
+        "operating_profit": null,
+        "net_profit": null,
+        "cash": null,
+        "equity": null,
+        "valuation": null,
+        "disclosure_limits": "No primary full accounts or SKU BOM acquired. All nulls are unknown, not zero. Retail price does not reveal factory cost or margin. Any separately reported figures are secondary whole-company disclosures, not verified notebook economics.",
+        "source_urls": [
+          "https://www.thecompanycheck.com/company/odd-giraffe-lifestyle-private-limited/U51909MH2017PTC296152"
+        ],
+        "reported_financials": [
+          {
+            "status": "reported",
+            "entity": "Odd Giraffe Lifestyle Private Limited",
+            "period": "FY2024",
+            "scope": "company_only",
+            "currency": "INR",
+            "revenue": 39400000,
+            "net_profit": null,
+            "profit_description": "Live aggregator says netloss under₹1crore; exact hidden",
+            "source_urls": [
+              "https://www.thecompanycheck.com/company/odd-giraffe-lifestyle-private-limited/U51909MH2017PTC296152"
+            ],
+            "limitation": "UnderlyingMCAfilingnotretrieved; search-index₹24.13Llossaandconflictingpitchfiguresnotcertified."
+          },
+          {
+            "status": "reported",
+            "entity": "Odd Giraffe",
+            "period": "2019 angel round, reported2023",
+            "scope": "transaction",
+            "currency": "INR",
+            "funding": 2500000,
+            "source_urls": [
+              "https://pulse.d2cinsider.com/gifting-planners-became-digital-stationary-business-for-this-sibling-duo/"
+            ],
+            "limitation": "Founder-interview reporting describes₹25LfromTiE; not currentvaluation or proof of later televised-dealclosing."
+          }
+        ]
+      },
+      "reviews_social": "39seller-site productreviews, visible mostlypositive design/completeness/giftingcomments; brandwide4.8/1000+widget is a different denominator. No usable nativeX/Instagramreview sample established.",
+      "unknowns": [
+        "Exact SKU manufacturing cost, wholesale margin, CAC and net profit remain undisclosed.",
+        "Totalkitphysicalcount unknown because several paper/accessoryquantities unspecified."
+      ],
+      "source_urls": [
+        "https://oddgiraffe.com/products/dear-me-journaling-kit-ananya-panday",
+        "https://www.thecompanycheck.com/company/odd-giraffe-lifestyle-private-limited/U51909MH2017PTC296152"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "IN-paper",
+      "url": "https://paperit.in/products/all-black-notebook",
+      "title": "paper",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-paperSet",
+      "url": "https://paperit.in/products/non-white-notebook-set",
+      "title": "paper Set",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-paperAbout",
+      "url": "https://paperit.in/pages/about-us",
+      "title": "paper About",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-neorah",
+      "url": "https://neorah.com/collections/art-journal/products/a5-black-art-journal-dot-grid?variant=41944819466413",
+      "title": "neorah",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-neorahEntity",
+      "url": "https://neorah.com/policies/privacy-policy",
+      "title": "neorah Entity",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-neorahReported",
+      "url": "https://www.thecompanycheck.com/company/atelier-neorah-private-limited/U22219TN2020PTC136394",
+      "title": "neorah Reported",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_company_aggregator"
+    },
+    {
+      "id": "IN-boon",
+      "url": "https://theblackboon.com/products/black-page-diary",
+      "title": "boon",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-numic",
+      "url": "https://numic.in/products/black-book",
+      "title": "numic",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-kawaiito",
+      "url": "https://kawaiito.in/products/black-pages-spiral-notebook",
+      "title": "kawaiito",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-mood",
+      "url": "https://www.themoodtwisters.com/product/160-gsm-all-black-journal/",
+      "title": "mood",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-brustro",
+      "url": "https://brustro.in/collections/sketchbooks/products/brustro-wiro-bound-black-sketchbook-200-gsm-40-sheets-6x6-inches-with-assorted-gel-pen-set-of-3-1mm-metal-tip-white-gold-and-silver-opaque-viscous-ink-ideal-for-drawing-sketching-colouring",
+      "title": "brustro",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-brustroReported",
+      "url": "https://www.thecompanycheck.com/company/creative-hands-art-materials-private-limited/U28910WB2008PTC131233",
+      "title": "brustro Reported",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_company_aggregator"
+    },
+    {
+      "id": "IN-ink",
+      "url": "https://theinkbucket.in/products/2027-hardbound-planner-mirror",
+      "title": "ink",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-inkTerms",
+      "url": "https://theinkbucket.in/pages/terms-and-conditions",
+      "title": "ink Terms",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-inkSupplier",
+      "url": "https://fulfillment.shiprocket.in/blog/the-ink-bucket/amp/",
+      "title": "ink Supplier",
+      "accessed": "2026-12-03",
+      "evidence_type": "supplier_case_study"
+    },
+    {
+      "id": "IN-alicia",
+      "url": "https://aliciasouza.com/products/the-ultimate-2027-trio-with-daily-planner",
+      "title": "alicia",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-aliciaEntity",
+      "url": "https://aliciasouza.com/pages/contact",
+      "title": "alicia Entity",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-odd",
+      "url": "https://oddgiraffe.com/products/dear-me-journaling-kit-ananya-panday",
+      "title": "odd",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "IN-oddReported",
+      "url": "https://www.thecompanycheck.com/company/odd-giraffe-lifestyle-private-limited/U51909MH2017PTC296152",
+      "title": "odd Reported",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_company_aggregator"
+    },
+    {
+      "id": "IN-oddFunding",
+      "url": "https://pulse.d2cinsider.com/gifting-planners-became-digital-stationary-business-for-this-sibling-duo/",
+      "title": "odd Funding",
+      "accessed": "2026-12-03",
+      "evidence_type": "founder_interview_reporting"
+    },
+    {
+      "id": "IN-redditA",
+      "url": "https://www.reddit.com/r/planners/comments/1wvir9v/alicia_souza_2027/",
+      "title": "reddit A",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion"
+    },
+    {
+      "id": "IN-redditB",
+      "url": "https://www.reddit.com/r/planners/comments/1xhrqpc/alicia_souza/",
+      "title": "reddit B",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion"
+    }
+  ],
+  "access_limits": [
+    "NativeInstagram/Xprofiles and video playback not inspected; targeted indexedsearches did not provide usable samples for most brands.",
+    "No order, physical unboxing, outreach, signup, paidreport or complete reviewexport performed.",
+    "Some retrieved pages are cached; source crawlage and capturedate differ. Price/stock recheck needed beforepurchase."
+  ]
+}

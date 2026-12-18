@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "as_of": "2026-12-03",
+  "offer_rows": 75,
+  "groups": 48,
+  "financial_records": 9,
+  "leaf_leads": 15,
+  "checks": [
+    "allproductreferences and positive quantities",
+    "privatecosts not zero",
+    "entity/period/currency/scope/unit context",
+    "primary P&L reconciliations",
+    "nature-cost presentation",
+    "retained issuer rounding",
+    "allbulk leaf quotes explicitly unknown",
+    "HTML IDs/anchors/local links",
+    "three CSVs",
+    "Pustak model regression and invalid inputs",
+    "client JavaScript syntax",
+    "56 prior files unchanged"
+  ],
+  "browser_visual_check": "Blocked: browserURLpolicy does not allow file://. No alternatebrowser surface or protocol workaround attempted."
+}

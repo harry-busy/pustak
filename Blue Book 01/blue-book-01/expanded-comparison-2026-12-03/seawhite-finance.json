@@ -1,0 +1,1393 @@
+{
+  "as_of": "2026-12-03",
+  "brand": "Seawhite of Brighton",
+  "entity": "Seawhite of Brighton Limited",
+  "company_number": "01067841",
+  "scope": "company_only",
+  "currency": "GBP",
+  "period": "year ended31December2025",
+  "comparative_period": "year ended31December2024",
+  "filed": "2026-09-01",
+  "board_approval": "2026-08-17",
+  "inspection": {
+    "file": "seawhite-accounts-2025.pdf",
+    "page_count": 26,
+    "text_extraction": "pypdfempty;scannedimagePDF",
+    "visually_read_pdf_pages": [
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23
+    ],
+    "key_pages": {
+      "income": 11,
+      "balance": 12,
+      "equity": 13,
+      "cashflow": 14,
+      "staff": 20,
+      "assets_debtors": 22,
+      "creditors": 23
+    }
+  },
+  "latest": {
+    "revenue": 11677065,
+    "cogs": 6273397,
+    "gross_profit": 5403668,
+    "distribution_costs": 811451,
+    "administrative_expenses": 4182351,
+    "other_operating_income": 10169,
+    "operating_profit": 420035,
+    "interest_income": 100501,
+    "pretax_profit": 520536,
+    "tax_charge": 142368,
+    "net_profit": 378168,
+    "tangible_fixed_assets": 4340918,
+    "inventory": 3336115,
+    "debtors": 809465,
+    "trade_debtors": 678209,
+    "current_investments": 500000,
+    "cash": 5708172,
+    "current_assets": 10353752,
+    "current_liabilities": 1621338,
+    "trade_creditors": 295350,
+    "corporation_tax_payable": 163128,
+    "other_tax_social_security": 337276,
+    "other_creditors": 757224,
+    "accruals_deferred_income": 68360,
+    "net_current_assets": 8732414,
+    "total_assets_less_current_liabilities": 13073332,
+    "deferred_tax_liability": 144116,
+    "equity": 12929216,
+    "share_capital": 8400,
+    "redemption_reserve": 2100,
+    "retained_reserves": 12918716,
+    "cash_generated_from_operations": 1112384,
+    "net_operating_cashflow": 921391,
+    "net_investing_cashflow": -394012,
+    "own_shares_acquired": 624710,
+    "net_financing_cashflow": -624710,
+    "net_cash_change": -97331,
+    "wages_salaries": 3145399,
+    "social_security_cost": 329683,
+    "pension_cost": 143375,
+    "total_staff_cost": 3618457
+  },
+  "comparative": {
+    "revenue": 11591532,
+    "cogs": 6182746,
+    "gross_profit": 5408786,
+    "distribution_costs": 787573,
+    "administrative_expenses": 3963717,
+    "other_operating_income": 10000,
+    "operating_profit": 667496,
+    "interest_income": 103361,
+    "pretax_profit": 770857,
+    "tax_charge": 204296,
+    "net_profit": 566561,
+    "tangible_fixed_assets": 4538015,
+    "inventory": 3674385,
+    "debtors": 785722,
+    "trade_debtors": 651914,
+    "current_investments": 0,
+    "cash": 5805503,
+    "current_assets": 10265610,
+    "current_liabilities": 1462991,
+    "trade_creditors": 234036,
+    "corporation_tax_payable": 190993,
+    "other_tax_social_security": 331822,
+    "other_creditors": 648713,
+    "accruals_deferred_income": 57427,
+    "net_current_assets": 8802619,
+    "total_assets_less_current_liabilities": 13340634,
+    "deferred_tax_liability": 164876,
+    "equity": 13175758,
+    "share_capital": 9600,
+    "redemption_reserve": 900,
+    "retained_reserves": 13165258,
+    "cash_generated_from_operations": 337212,
+    "net_operating_cashflow": 200113,
+    "net_investing_cashflow": 939207,
+    "own_shares_acquired": 0,
+    "net_financing_cashflow": 0,
+    "net_cash_change": 1139320,
+    "wages_salaries": 2819732,
+    "social_security_cost": 269790,
+    "pension_cost": 140747,
+    "total_staff_cost": 3230269
+  },
+  "financials": [
+    {
+      "metric": "revenue",
+      "value": 11677065,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "cogs",
+      "value": 6273397,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "gross_profit",
+      "value": 5403668,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "distribution_costs",
+      "value": 811451,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "administrative_expenses",
+      "value": 4182351,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "other_operating_income",
+      "value": 10169,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "operating_profit",
+      "value": 420035,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "interest_income",
+      "value": 100501,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "pretax_profit",
+      "value": 520536,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "tax_charge",
+      "value": 142368,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "net_profit",
+      "value": 378168,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "tangible_fixed_assets",
+      "value": 4340918,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "inventory",
+      "value": 3336115,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "debtors",
+      "value": 809465,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "trade_debtors",
+      "value": 678209,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "current_investments",
+      "value": 500000,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "cash",
+      "value": 5708172,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "current_assets",
+      "value": 10353752,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "current_liabilities",
+      "value": 1621338,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "trade_creditors",
+      "value": 295350,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "corporation_tax_payable",
+      "value": 163128,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "other_tax_social_security",
+      "value": 337276,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "other_creditors",
+      "value": 757224,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "accruals_deferred_income",
+      "value": 68360,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "net_current_assets",
+      "value": 8732414,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "total_assets_less_current_liabilities",
+      "value": 13073332,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "deferred_tax_liability",
+      "value": 144116,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "equity",
+      "value": 12929216,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "share_capital",
+      "value": 8400,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "redemption_reserve",
+      "value": 2100,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "retained_reserves",
+      "value": 12918716,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "cash_generated_from_operations",
+      "value": 1112384,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "net_operating_cashflow",
+      "value": 921391,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "net_investing_cashflow",
+      "value": -394012,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "own_shares_acquired",
+      "value": 624710,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "net_financing_cashflow",
+      "value": -624710,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "net_cash_change",
+      "value": -97331,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "wages_salaries",
+      "value": 3145399,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "social_security_cost",
+      "value": 329683,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "pension_cost",
+      "value": 143375,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "total_staff_cost",
+      "value": 3618457,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "gross_margin",
+      "value": 46.27590922890298,
+      "unit": "percent",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "gross_profit/revenue*100",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "operating_margin",
+      "value": 3.597093961539137,
+      "unit": "percent",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "operating_profit/revenue*100",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "net_margin",
+      "value": 3.2385535235095464,
+      "unit": "percent",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "net_profit/revenue*100",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "operating_costs",
+      "value": 4993802,
+      "unit": "GBP",
+      "period": "year ended31December2025",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "distribution_costs+administrative_expenses; excludesCOGS and nets no otherincome",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "revenue",
+      "value": 11591532,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "cogs",
+      "value": 6182746,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "gross_profit",
+      "value": 5408786,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "distribution_costs",
+      "value": 787573,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "administrative_expenses",
+      "value": 3963717,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "other_operating_income",
+      "value": 10000,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "operating_profit",
+      "value": 667496,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "interest_income",
+      "value": 103361,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "pretax_profit",
+      "value": 770857,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "tax_charge",
+      "value": 204296,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "net_profit",
+      "value": 566561,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "tangible_fixed_assets",
+      "value": 4538015,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "inventory",
+      "value": 3674385,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "debtors",
+      "value": 785722,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "trade_debtors",
+      "value": 651914,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "current_investments",
+      "value": 0,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "cash",
+      "value": 5805503,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "current_assets",
+      "value": 10265610,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "current_liabilities",
+      "value": 1462991,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "trade_creditors",
+      "value": 234036,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "corporation_tax_payable",
+      "value": 190993,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "other_tax_social_security",
+      "value": 331822,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "other_creditors",
+      "value": 648713,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "accruals_deferred_income",
+      "value": 57427,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "net_current_assets",
+      "value": 8802619,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "total_assets_less_current_liabilities",
+      "value": 13340634,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "deferred_tax_liability",
+      "value": 164876,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "equity",
+      "value": 13175758,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        12,
+        22,
+        23
+      ]
+    },
+    {
+      "metric": "share_capital",
+      "value": 9600,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "redemption_reserve",
+      "value": 900,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "retained_reserves",
+      "value": 13165258,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "cash_generated_from_operations",
+      "value": 337212,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "net_operating_cashflow",
+      "value": 200113,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "net_investing_cashflow",
+      "value": 939207,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "own_shares_acquired",
+      "value": 0,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        13
+      ]
+    },
+    {
+      "metric": "net_financing_cashflow",
+      "value": 0,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "net_cash_change",
+      "value": 1139320,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        14
+      ]
+    },
+    {
+      "metric": "wages_salaries",
+      "value": 2819732,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "social_security_cost",
+      "value": 269790,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "pension_cost",
+      "value": 140747,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "total_staff_cost",
+      "value": 3230269,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "verified",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        20
+      ]
+    },
+    {
+      "metric": "gross_margin",
+      "value": 46.66152843299747,
+      "unit": "percent",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "gross_profit/revenue*100",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "operating_margin",
+      "value": 5.758479552142029,
+      "unit": "percent",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "operating_profit/revenue*100",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "net_margin",
+      "value": 4.887714583369998,
+      "unit": "percent",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "net_profit/revenue*100",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    },
+    {
+      "metric": "operating_costs",
+      "value": 4751290,
+      "unit": "GBP",
+      "period": "year ended31December2024",
+      "entity": "Seawhite of Brighton Limited,01067841",
+      "scope": "company_only",
+      "status": "derived",
+      "method": "distribution_costs+administrative_expenses; excludesCOGS and nets no otherincome",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "pdf_pages": [
+        11
+      ]
+    }
+  ],
+  "ratios": {
+    "gross_margin_percent": 46.27590922890298,
+    "operating_margin_percent": 3.597093961539137,
+    "net_margin_percent": 3.2385535235095464,
+    "revenue_growth_percent": 0.7378921095158031
+  },
+  "scope_limits": [
+    "Whole company across wholesale/manufactured art-material products, not WOBP4 or notebooksegment.",
+    "Distribution/admin are operatingcosts; staff cost note is a cross-cutting disclosure and must not be added again to totalexpenses.",
+    "No exactSKUfactoryBOM/CAC, wholesale transfermargin, currentvaluation or complete funding history established.",
+    "Currentcreditors are not synonymous with borrowings; no separatebankdebtline in inspected balance/creditornote. Do not assume allothercreditors are debt or debt necessarilyzero.",
+    "Equity decrease is explained by624710own-sharepurchase despite378168profit; not annualloss."
+  ],
+  "source_urls": [
+    "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+    "https://find-and-update.company-information.service.gov.uk/company/01067841",
+    "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history"
+  ]
+}

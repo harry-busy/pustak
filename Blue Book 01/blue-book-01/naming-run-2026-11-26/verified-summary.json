@@ -1,0 +1,24 @@
+{
+  "candidates": 1200,
+  "lengths": {
+    "4": 242,
+    "5": 958
+  },
+  "distinct_com_results": 1200,
+  "com_counts": {
+    "REGISTERED": 1132,
+    "NO_REGISTRATION_RECORD": 68
+  },
+  "distinct_in_captured_results": 67,
+  "in_counts": {
+    "REGISTERED": 43,
+    "NO_REGISTRATION_RECORD": 23,
+    "UNKNOWN_ERROR(429)": 1
+  },
+  "trademark_clearances": 0,
+  "official_india_registry": "OTP/login required; not searched",
+  "original_source": "C:/harry/agency/domain_finder.py",
+  "original_sha256": "9d3089230f71425e06fc80d3fca4b8b71ad2aa0f49969b234dcf19baba2dd141",
+  "audit_note": "Root/theme metadata repaired offline after a loop-variable label issue. Exact checked names and all domain responses preserved. Candidate generation is exploratory; shortlist judgments are separate.",
+  "scope": "Four/five LETTERS, one word. No registration record is not guaranteed registrability or trademark clearance."
+}

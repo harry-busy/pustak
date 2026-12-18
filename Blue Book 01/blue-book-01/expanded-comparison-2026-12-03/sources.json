@@ -1,0 +1,2613 @@
+{
+  "as_of": "2026-12-03",
+  "sources": [
+    {
+      "id": "S001",
+      "url": "https://www.smythson.com/pages/the-smythson-story",
+      "title": "The Smythson Story",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_history",
+      "claims": [
+        "Brand founded 1887; Frank Smythson; 1908 diary; 2013 Panama collection; 2024 warrants; 2026 New York flagship"
+      ]
+    },
+    {
+      "id": "S002",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03594597",
+      "title": "Frank Smythson Limited register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Operating company identity; incorporation 8 July 1998; latest accounts period"
+      ]
+    },
+    {
+      "id": "S003",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05371149",
+      "title": "Holdsmyth Limited register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Holding company identity and latest accounts period"
+      ]
+    },
+    {
+      "id": "S004",
+      "url": "https://www.oakleycapital.com/our-companies/smythson",
+      "title": "Oakley portfolio: Smythson",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_investor",
+      "claims": [
+        "Oakley Fund III / Iconic BrandCo investment; 57 percent digital revenue claim without period"
+      ]
+    },
+    {
+      "id": "S005",
+      "url": "https://www.oakleycapitalinvestments.com/2025-annual-report/portfolio-activity-in-2025-18653.html",
+      "title": "Oakley portfolio activity 2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_investor",
+      "claims": [
+        "July 2025 investment; no established Smythson transaction valuation"
+      ]
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ5NjIyNzg3M2FkaXF6a2N4/document",
+      "title": "Holdsmyth Limited05371149 Year/period ended30Mar2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S006"
+    },
+    {
+      "id": "S007",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05371149/filing-history/MzQ2MDg1OTM3NmFkaXF6a2N4/document",
+      "title": "Holdsmyth 2024 filed accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "2024 and 2023 formal income statement; strategic KPI inconsistency"
+      ],
+      "access_limit": "Indexed/extracted filing tables inspected."
+    },
+    {
+      "id": "S008",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03594597/filing-history/MzQ5NjIzMDYwN2FkaXF6a2N4/document",
+      "title": "Frank Smythson 2025 filed accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "Company-only results and balance; lease-surrender income"
+      ],
+      "access_limit": "Indexed filing tables and notes inspected; direct web reader intermittently inaccessible."
+    },
+    {
+      "id": "S009",
+      "url": "https://www.smythson.com/blogs/smythson-stories/smythson-diary-craftsmanship",
+      "title": "Details of a Diary",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "50 gsm paper milled Scotland; diary production stages; fifteen artisans and twenty-two stages are diary-specific"
+      ]
+    },
+    {
+      "id": "S010",
+      "url": "https://www.smythson.com/pages/our-sustainability-story-product",
+      "title": "Sustainability: Product",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_sustainability",
+      "claims": [
+        "Wider leather workshops; tannery certification qualifications; packaging materials; paper claims"
+      ]
+    },
+    {
+      "id": "S011",
+      "url": "https://www.smythson.com/collections/all-diaries-and-books",
+      "title": "All Diaries and Books",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_collection",
+      "claims": [
+        "Hertfordshire book workshop; book range"
+      ]
+    },
+    {
+      "id": "S012",
+      "url": "https://www.smythson.com/pages/craftsmanship",
+      "title": "Craftsmanship",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "Leather/stationery processes; hand stamping and engraving"
+      ]
+    },
+    {
+      "id": "S013",
+      "url": "https://www.smythson.com/products/wafer-notebook-in-panama-1204811",
+      "title": "Wafer Notebook in Panama, Nile Blue",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP45; 96 leaves; 70x105 mm; lambskin; England"
+      ]
+    },
+    {
+      "id": "S014",
+      "url": "https://www.smythson.com/products/cerulean-panama-notebook-1204766",
+      "title": "Panama Notebook, Cerulean",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP60; 128 leaves; 90x140 mm; lambskin; England; gift box"
+      ]
+    },
+    {
+      "id": "S015",
+      "url": "https://www.smythson.com/products/navy-panama-notebook-1204770",
+      "title": "Panama Notebook, Navy, UK",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP60; pocket notebook specifications"
+      ]
+    },
+    {
+      "id": "S016",
+      "url": "https://www.smythson.com/en-us/products/navy-panama-notebook-1204770",
+      "title": "Panama Notebook, Navy, US",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "USD90 regional price"
+      ]
+    },
+    {
+      "id": "S017",
+      "url": "https://www.smythson.com/products/soho-notebook-in-mara",
+      "title": "Soho Notebook in Mara",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP195; 192 leaves; 140x190 mm; embossed calfskin"
+      ]
+    },
+    {
+      "id": "S018",
+      "url": "https://www.smythson.com/products/navy-portobello-notebook-in-mara",
+      "title": "Portobello Notebook in Mara",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP250; 192 leaves; 210x260 mm; embossed calfskin; lining and marker"
+      ]
+    },
+    {
+      "id": "S019",
+      "url": "https://www.smythson.com/pages/gift-wrapping",
+      "title": "Gift Wrapping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Nile Blue fitted box, ribbon, care instructions, gift message"
+      ]
+    },
+    {
+      "id": "S020",
+      "url": "https://www.smythson.com/pages/delivery",
+      "title": "UK Delivery",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "UK fees, timing, cut-off, duties caveat"
+      ]
+    },
+    {
+      "id": "S021",
+      "url": "https://www.smythson.com/en-int/pages/delivery",
+      "title": "International Delivery",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "International advertised timelines, checkout pricing, destination availability, personalised production caveat"
+      ]
+    },
+    {
+      "id": "S022",
+      "url": "https://www.smythson.com/pages/returns",
+      "title": "Returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "28 days from purchase; UK DHL returns; exclusions; festive extension"
+      ]
+    },
+    {
+      "id": "S023",
+      "url": "https://www.smythson.com/",
+      "title": "Smythson homepage",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_website",
+      "claims": [
+        "Navigation, gifting and collaboration mechanisms; official social links"
+      ],
+      "access_limit": "HTML/text observed; no interactive checkout, mobile performance or conversion test."
+    },
+    {
+      "id": "S024",
+      "url": "https://www.instagram.com/smythson/",
+      "title": "Smythson Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official account link only"
+      ],
+      "access_limit": "Official-link verification; native feed, comments and reels unavailable."
+    },
+    {
+      "id": "S025",
+      "url": "https://x.com/Smythson",
+      "title": "Smythson X",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official account link only"
+      ],
+      "access_limit": "Official-link verification; no defensible current X conversation sample."
+    },
+    {
+      "id": "S026",
+      "url": "https://www.youtube.com/watch?v=2lJpYeqmDOs",
+      "title": "The Craft Series | Smythson Presents",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_video",
+      "claims": [
+        "Craft-led marketing example; publication metadata 2 March 2026"
+      ],
+      "access_limit": "Metadata/description inspected; not full video."
+    },
+    {
+      "id": "S027",
+      "url": "https://www.youtube.com/user/SmythsonOfficial",
+      "title": "Smythson YouTube",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official channel"
+      ]
+    },
+    {
+      "id": "S028",
+      "url": "https://www.facebook.com/smythsonlondon/",
+      "title": "Smythson Facebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "claims": [
+        "Official account link"
+      ],
+      "access_limit": "No systematic comment review."
+    },
+    {
+      "id": "S029",
+      "url": "https://www.trustpilot.com/review/smythson.com",
+      "title": "Smythson Trustpilot",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_reviews",
+      "claims": [
+        "4.2/5 across 93 reviews; sampled service, diary and briefcase reports"
+      ],
+      "access_limit": "Visible excerpts; mixed product categories; not all reviews exported."
+    },
+    {
+      "id": "S030",
+      "url": "https://www.reddit.com/r/notebooks/comments/1d5xk5l/what_do_we_think_about_smythson/",
+      "title": "Reddit cross-brand comparison",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_anecdote",
+      "claims": [
+        "August 2025 Aspinal comparison comment"
+      ]
+    },
+    {
+      "id": "S031",
+      "url": "https://www.reddit.com/r/fountainpens/comments/1oz0ddw/smythson_papernotebooks/",
+      "title": "Reddit: Smythson paper/notebooks",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_reviews",
+      "claims": [
+        "Conflicting ink/paper experiences"
+      ],
+      "access_limit": "Sampled January 2026 comments; individual instruments and preferences."
+    },
+    {
+      "id": "S032",
+      "url": "https://www.reddit.com/r/notebooks/comments/1w4bugc/smythson_evergreen_refillable_notebookdiary/",
+      "title": "Reddit: Evergreen refillable notebook/diary",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_reviews",
+      "claims": [
+        "Refill and leather preferences, longevity questions"
+      ],
+      "access_limit": "Sampled September 2026 comments; not a durability study."
+    },
+    {
+      "id": "S033",
+      "url": "https://www.notebookstories.com/2022/12/12/review-unlined-smythson-notebook/",
+      "title": "Notebook Stories: Unlined Smythson review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_review",
+      "claims": [
+        "Historical ink-specific notebook test"
+      ],
+      "access_limit": "12 December 2022 model; cannot generalise to current range."
+    },
+    {
+      "id": "S034",
+      "url": "https://www.smythson.com/collections/notebooks",
+      "title": "Luxury Leather Notebooks",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_collection",
+      "claims": [
+        "Size families, collaboration range and navigation"
+      ]
+    },
+    {
+      "id": "S035",
+      "url": "https://www.aspinaloflondon.com/landing/about-us",
+      "title": "Official brand history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "2001 brand origin",
+        "Iain Burton founder",
+        "museum audio-guide background"
+      ]
+    },
+    {
+      "id": "S036",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05081390",
+      "title": "Aspinal of London Limited",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "company 05081390",
+        "incorporated 23 March 2004"
+      ]
+    },
+    {
+      "id": "S037",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916",
+      "title": "Aspinal of London Group Limited",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "company 06412916",
+        "accounts status"
+      ]
+    },
+    {
+      "id": "S038",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916/persons-with-significant-control",
+      "title": "Group PSC register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Iain Dore Burton control band 75% or more"
+      ]
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916/filing-history/MzQ5NjU2NzY3OGFkaXF6a2N4/document",
+      "title": "Aspinal of London Group Limited06412916 Year ended31Mar2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S039"
+    },
+    {
+      "id": "S040",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06412916/filing-history",
+      "title": "Group filing history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "latest accounts filing located"
+      ]
+    },
+    {
+      "id": "S041",
+      "url": "https://www.four-seasons-ventures.com/company/company-name-8/",
+      "title": "Four Seasons Ventures portfolio",
+      "accessed": "2026-12-03",
+      "evidence_type": "investor_primary",
+      "claims": [
+        "Aspinal investment relationship"
+      ]
+    },
+    {
+      "id": "S042",
+      "url": "https://app.standard.co.uk/business/meet-lisa-montague-the-new-aspinal-of-london-boss-looking-to-bag-growth-a3720501.html",
+      "title": "2017 stake-sale report",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_press_search_index",
+      "claims": [
+        "reported 20% stake sale",
+        "historical £75m valuation"
+      ]
+    },
+    {
+      "id": "S043",
+      "url": "https://news.sky.com/story/luxury-group-aspinal-of-london-hires-kpmg-amid-sale-talks-11914432",
+      "title": "2020 sale talks",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_press",
+      "claims": [
+        "sale or funding talks not completed transaction"
+      ]
+    },
+    {
+      "id": "S044",
+      "url": "https://www.aspinaloflondon.com/landing/modern-slavery-statement",
+      "title": "Modern-slavery statement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "supplier audits",
+        "LWG tanneries",
+        "2004 establishment wording"
+      ]
+    },
+    {
+      "id": "S045",
+      "url": "https://www.aspinaloflondon.com/products/refillable-luxury-journal-in-black-soft-saffiano?variant=Plain+Pages",
+      "title": "Luxury refillable journal",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "€140 Belgium locale",
+        "dimensions",
+        "materials",
+        "seller page count"
+      ]
+    },
+    {
+      "id": "S046",
+      "url": "https://www.aspinaloflondon.com/products/a5-softback-notebook-in-black-pebble",
+      "title": "A5 softback notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "€110 sale €140 regular Spain locale",
+        "Italy",
+        "dimensions",
+        "seller page count"
+      ]
+    },
+    {
+      "id": "S047",
+      "url": "https://www.aspinaloflondon.com/products/a5-hudson-deluxe-refillable-journal-in-black-milled-pebble",
+      "title": "A5 Hudson Deluxe journal",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "£116 sale £145 regular UK",
+        "pen excluded",
+        "materials",
+        "dimensions",
+        "page count",
+        "UK shipping"
+      ]
+    },
+    {
+      "id": "S048",
+      "url": "https://www.aspinaloflondon.com/products/a5-journal-refill-in-gold-edge-gilding",
+      "title": "A5 journal refill",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "US$35 sale US$40 regular",
+        "85–90 gsm",
+        "hand-bound",
+        "page count",
+        "US shipping"
+      ]
+    },
+    {
+      "id": "S049",
+      "url": "https://www.aspinaloflondon.com/landing/gift-wrapping",
+      "title": "Gift wrapping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "optional presentation process",
+        "handwritten gift message"
+      ]
+    },
+    {
+      "id": "S050",
+      "url": "https://www.aspinaloflondon.com/landing/personalisation",
+      "title": "Personalisation",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "hot-press brass dies",
+        "foil and blind embossing",
+        "diamond-tip engraving"
+      ]
+    },
+    {
+      "id": "S051",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001639378-Terms-and-Conditions?locale=en-US",
+      "title": "Terms and conditions",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "illustrative accessories not automatically included",
+        "address restrictions"
+      ]
+    },
+    {
+      "id": "S052",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001598878-How-fast-is-delivery",
+      "title": "Delivery timing",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "regional transit",
+        "personalisation lead time",
+        "busy-period delay",
+        "free shipping thresholds"
+      ]
+    },
+    {
+      "id": "S053",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360000965498-How-much-does-delivery-cost",
+      "title": "Delivery costs",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "tax and duty statement"
+      ]
+    },
+    {
+      "id": "S054",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001584197-How-will-you-deliver-my-order",
+      "title": "Delivery carriers",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Royal Mail DHL UPS",
+        "BFPO/APO exclusion"
+      ]
+    },
+    {
+      "id": "S055",
+      "url": "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001477937-How-do-I-return-an-item-for-refund-or-a-exchange",
+      "title": "Returns policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "30 and 14 day periods",
+        "2026 Christmas extension",
+        "personalisation exclusion",
+        "free labels"
+      ]
+    },
+    {
+      "id": "S056",
+      "url": "https://www.aspinaloflondon.com",
+      "title": "Brand website",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_site_observation",
+      "claims": [
+        "navigation",
+        "promotion",
+        "gifting and cross-selling",
+        "social link"
+      ]
+    },
+    {
+      "id": "S057",
+      "url": "https://www.theindustry.fashion/the_directory/aspinal-of-london/",
+      "title": "Industry directory",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_directory",
+      "claims": [
+        "India shipping listed but checkout unverified"
+      ]
+    },
+    {
+      "id": "S058",
+      "url": "https://scandidelights.substack.com/p/stockholm-notes-september-so-far",
+      "title": "Creator September 2026 newsletter",
+      "accessed": "2026-12-03",
+      "evidence_type": "creator_primary_promotional",
+      "claims": [
+        "gifted Aspinal journal",
+        "reader code"
+      ]
+    },
+    {
+      "id": "S059",
+      "url": "https://www.aspinaloflondon.com/landing/spotted-at-fashion-week",
+      "title": "Fashion-week editorial",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_editorial",
+      "claims": [
+        "style and creator visibility"
+      ]
+    },
+    {
+      "id": "S060",
+      "url": "https://assets.aspinaloflondon.com/pdfs/original/277096-corporate-2024-lookbook-andrew-gordon.pdf",
+      "title": "Corporate gifting lookbook 2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_historical",
+      "claims": [
+        "corporate gifting presentation"
+      ]
+    },
+    {
+      "id": "S061",
+      "url": "https://www.instagram.com/aspinaloflondon/",
+      "title": "Instagram account",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_link_access_limited",
+      "claims": [
+        "identity only; no full-feed audit"
+      ]
+    },
+    {
+      "id": "S062",
+      "url": "https://www.youtube.com/@AspinalofLondonUK",
+      "title": "YouTube channel",
+      "accessed": "2026-12-03",
+      "evidence_type": "search_discovery_access_limited",
+      "claims": [
+        "channel identity candidate; no metrics verified"
+      ]
+    },
+    {
+      "id": "S063",
+      "url": "https://uk.linkedin.com/company/aspinaloflondon",
+      "title": "LinkedIn company page",
+      "accessed": "2026-12-03",
+      "evidence_type": "search_index_access_limited",
+      "claims": [
+        "indexed fashion-week collaboration content"
+      ]
+    },
+    {
+      "id": "S064",
+      "url": "https://www.trustpilot.com/review/www.aspinaloflondon.com",
+      "title": "Trustpilot brand profile",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "claims": [
+        "4.2/5 snapshot",
+        "4876 reviews",
+        "broad brand sample"
+      ]
+    },
+    {
+      "id": "S065",
+      "url": "https://www.trustpilot.com/review/www.aspinaloflondon.com?page=5",
+      "title": "Trustpilot selected page 5",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "claims": [
+        "selected gift/service/delivery experiences"
+      ]
+    },
+    {
+      "id": "S066",
+      "url": "https://ie.trustpilot.com/review/www.aspinaloflondon.com?page=9",
+      "title": "Trustpilot selected page 9",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "claims": [
+        "selected journal insert complaint"
+      ]
+    },
+    {
+      "id": "S067",
+      "url": "https://www.reddit.com/r/notebooks/comments/1vx1k1s/aspinal_of_london_a5_journal_inserts_significant/",
+      "title": "Reddit A5 inserts discussion, 24 August 2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_anecdote",
+      "claims": [
+        "refill price/paper dissatisfaction",
+        "unverified historical GSM estimate"
+      ]
+    },
+    {
+      "id": "S068",
+      "url": "https://www.reddit.com/r/notebooks/comments/1dlbv2j",
+      "title": "Reddit high-price stationery discussion, June 2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_anecdote",
+      "claims": [
+        "aspirational stationery buying motivations"
+      ]
+    },
+    {
+      "id": "S069",
+      "url": "https://www.designphil.co.jp/corporate-info/profile/",
+      "title": "Designphil Japanese corporate profile",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_corporate",
+      "claims": [
+        "legal identity",
+        "capital",
+        "230 employees June 2026",
+        "leadership",
+        "locations"
+      ]
+    },
+    {
+      "id": "S070",
+      "url": "https://www.designphil.co.jp/english/corporate-info/history/",
+      "title": "Designphil corporate history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_corporate",
+      "claims": [
+        "1950 establishment",
+        "2007 rename",
+        "2014 TRAVELER'S COMPANY separation",
+        "2026 MD separation"
+      ]
+    },
+    {
+      "id": "S071",
+      "url": "https://www.designphil.co.jp/english/information/press/entry-6532/",
+      "title": "MD PRODUCT launch announcement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "22 January 2026 launch",
+        "2008 notebook heritage",
+        "Instagram rename",
+        "launch event"
+      ]
+    },
+    {
+      "id": "S072",
+      "url": "https://www.midori-japan.co.jp/english/about/history/",
+      "title": "MIDORI brand history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "green name",
+        "paper development",
+        "notebook history"
+      ]
+    },
+    {
+      "id": "S073",
+      "url": "https://note.com/yurittie/n/ne1a3780b877c",
+      "title": "Yuri Aida on MD PRODUCT",
+      "accessed": "2026-12-03",
+      "evidence_type": "executive_owned_content",
+      "claims": [
+        "MD stands for Midori Diary",
+        "brand intention"
+      ]
+    },
+    {
+      "url": "https://job.mynavi.jp/28/pc/search/corp70651/outline.html?func=PCtop",
+      "title": "Designphil Inc Year endedJune2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "company_reported_not_audited",
+      "id": "S074"
+    },
+    {
+      "id": "S075",
+      "url": "https://catr.jp/companies/d1cba/95889/settlements/c1b64/231959",
+      "title": "Designphil 71st period financial notice transcription",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_statutory_transcription",
+      "claims": [
+        "June2021 net profit",
+        "retained earnings",
+        "total assets"
+      ]
+    },
+    {
+      "id": "S076",
+      "url": "https://www.r-agent.com/viewjob/jkd2d5a3a48869d8c9/",
+      "title": "Designphil recruiter company information",
+      "accessed": "2026-12-03",
+      "evidence_type": "recruiter_report",
+      "claims": [
+        "private company",
+        "holding company ownership"
+      ]
+    },
+    {
+      "id": "S077",
+      "url": "https://md-product.com/products/md-notebook-a5",
+      "title": "MD Notebook A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY1210",
+        "176 pages",
+        "80gsm",
+        "binding",
+        "accessories"
+      ]
+    },
+    {
+      "id": "S078",
+      "url": "https://md-product.com/products/md-notebook-cotton-a5",
+      "title": "MD Notebook Cotton A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY1650",
+        "176 pages",
+        "75gsm",
+        "20 percent cotton"
+      ]
+    },
+    {
+      "id": "S079",
+      "url": "https://md-product.com/en/products/md-notebook-thick-a5",
+      "title": "MD Notebook Thick A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY1760",
+        "96 pages",
+        "141gsm",
+        "codex binding"
+      ]
+    },
+    {
+      "id": "S080",
+      "url": "https://md-product.com/en/products/md-notebook-1day-a5",
+      "title": "MD Notebook 1Day1Page A5 Japan",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "JPY2750",
+        "368 pages",
+        "80gsm",
+        "20mm thickness"
+      ]
+    },
+    {
+      "id": "S081",
+      "url": "https://md-product-usa.com/products/md-notebook-a5",
+      "title": "MD Notebook A5 USA",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "USD14.40",
+        "conditional diary promotion"
+      ]
+    },
+    {
+      "id": "S082",
+      "url": "https://md-product-usa.com/products/md-notebook-thick-a5",
+      "title": "MD Notebook Thick A5 USA",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "USD20.80"
+      ]
+    },
+    {
+      "id": "S083",
+      "url": "https://md-product.com/en/collections/a6",
+      "title": "MD A6 collection",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_storefront",
+      "claims": [
+        "A6JPY990",
+        "separately priced covers"
+      ]
+    },
+    {
+      "id": "S084",
+      "url": "https://www.designphil.co.jp/style/manufacturing/idea/",
+      "title": "Designphil manufacturing ideas",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "paper development",
+        "binding rationale"
+      ]
+    },
+    {
+      "id": "S085",
+      "url": "https://www.designphil.co.jp/english/style/manufacturing/technique/",
+      "title": "Designphil manufacturing techniques",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_manufacturing",
+      "claims": [
+        "industrial and traditional capabilities"
+      ]
+    },
+    {
+      "id": "S086",
+      "url": "https://md-product.com/en/pages/about",
+      "title": "About MD PRODUCT",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "paper feel",
+        "brand proposition"
+      ]
+    },
+    {
+      "id": "S087",
+      "url": "https://www.designphil.co.jp/english/corporate-info/overseas/",
+      "title": "Designphil overseas business",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_corporate",
+      "claims": [
+        "47 countries and regions October2026",
+        "India distribution"
+      ]
+    },
+    {
+      "id": "S088",
+      "url": "https://www.designphil.co.jp/english/information/press/entry-6645/",
+      "title": "MD PRODUCT USA store opening",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "13 May2026 opening",
+        "Designphil America operation"
+      ]
+    },
+    {
+      "id": "S089",
+      "url": "https://md-product.com/pages/guide",
+      "title": "MD PRODUCT Japan shopping guide",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Japan shipping",
+        "Yamato",
+        "fees",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "S090",
+      "url": "https://md-product.com/pages/help/",
+      "title": "MD PRODUCT Japan FAQ",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "no forwarding",
+        "defect policy",
+        "gift wrapping",
+        "cancellation"
+      ]
+    },
+    {
+      "id": "S091",
+      "url": "https://md-product-usa.com/policies/shipping-policy",
+      "title": "MD PRODUCT USA shipping policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "US and Canada",
+        "carriers",
+        "processing",
+        "transit"
+      ]
+    },
+    {
+      "id": "S092",
+      "url": "https://md-product-usa.com/policies/refund-policy",
+      "title": "MD PRODUCT USA return policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "US unopened30days",
+        "outsideUS excluded",
+        "return costs",
+        "holiday banner"
+      ]
+    },
+    {
+      "id": "S093",
+      "url": "https://www.midori-store.net/",
+      "title": "MIDORI Japan official store",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_storefront",
+      "claims": [
+        "separate delivery fees",
+        "Yamato",
+        "three-day dispatch",
+        "returns"
+      ]
+    },
+    {
+      "id": "S094",
+      "url": "https://www.midori-japan.co.jp/english/where-to-buy/",
+      "title": "MIDORI official dealer directory",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_stockist_list",
+      "claims": [
+        "Artzo Bengaluru",
+        "Indian online retailers"
+      ]
+    },
+    {
+      "id": "S095",
+      "url": "https://md-product.com/en/pages/shop-list",
+      "title": "MD PRODUCT shop list",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_stockist_list",
+      "claims": [
+        "separate MD locator",
+        "dynamic results access limitation"
+      ]
+    },
+    {
+      "id": "S096",
+      "url": "https://www.artzo.in/category/md-paper",
+      "title": "Artzo India MD Paper category",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "claims": [
+        "A6 INR990",
+        "drawing pen INR400"
+      ]
+    },
+    {
+      "id": "S097",
+      "url": "https://www.midori-store.net/SHOP/15305006.html",
+      "title": "Discontinued MD Notebook Light A5 grid",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "discontinued old product"
+      ]
+    },
+    {
+      "id": "S098",
+      "url": "https://www.designphil.co.jp/information/press/entry-8680/",
+      "title": "MD2027 diaries announcement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "dated diaries differ from undated notebooks"
+      ]
+    },
+    {
+      "id": "S099",
+      "url": "https://www.midori-japan.co.jp/information/news/34706/",
+      "title": "MIDORI Supporters seventh cohort",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_community",
+      "claims": [
+        "community July2020",
+        "2026 Instagram programme"
+      ]
+    },
+    {
+      "id": "S100",
+      "url": "https://www.designphil.co.jp/information/press/entry-8090/",
+      "title": "2025 stationery expo announcement",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_campaign",
+      "claims": [
+        "product trial",
+        "limited gifts",
+        "colour voting"
+      ]
+    },
+    {
+      "id": "S101",
+      "url": "https://www.designphil.co.jp/information/press/entry-9014/",
+      "title": "PASS THE BATON2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_campaign",
+      "claims": [
+        "October2026 event",
+        "conditional tote gift"
+      ]
+    },
+    {
+      "id": "S102",
+      "url": "https://note.com/designphil/n/n334144bae892",
+      "title": "Official event recap",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_owned_content",
+      "claims": [
+        "craft activities",
+        "offcuts"
+      ]
+    },
+    {
+      "id": "S103",
+      "url": "https://www.instagram.com/midori_designphil/",
+      "title": "MIDORI Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account_limited_access",
+      "claims": [
+        "official account identity; feed unavailable"
+      ]
+    },
+    {
+      "id": "S104",
+      "url": "https://www.instagram.com/mdproduct.official/",
+      "title": "MD PRODUCT Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account_limited_access",
+      "claims": [
+        "account linked by launch press; feed unavailable"
+      ]
+    },
+    {
+      "id": "S105",
+      "url": "https://www.youtube.com/@midori_official",
+      "title": "MIDORI YouTube",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account",
+      "claims": [
+        "channel identity"
+      ]
+    },
+    {
+      "id": "S106",
+      "url": "https://www.designphil.co.jp/information/press/entry-7615/",
+      "title": "Official MIDORI product communication",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_press_release",
+      "claims": [
+        "official YouTube handle"
+      ]
+    },
+    {
+      "id": "S107",
+      "url": "https://www.youtube.com/channel/UCqvnLcjAPs_cGmqefwTCdLg",
+      "title": "Designphil YouTube",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_account",
+      "claims": [
+        "corporate channel"
+      ]
+    },
+    {
+      "id": "S108",
+      "url": "https://x.com/MIDORI_store_jp",
+      "title": "Candidate MIDORI store X account",
+      "accessed": "2026-12-03",
+      "evidence_type": "social_account_unconfirmed",
+      "claims": [
+        "direct access unavailable; primary authentication not obtained"
+      ]
+    },
+    {
+      "id": "S109",
+      "url": "https://www.reddit.com/r/notebooks/comments/1weogiq/disappointed_with_midori_md_notebooks_bleeds_with/",
+      "title": "Reddit pre-inked stamp experience",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "12September2026 stamp bleed discussion"
+      ]
+    },
+    {
+      "id": "S110",
+      "url": "https://www.reddit.com/r/fountainpens/comments/1vd8h4q/finished_my_first_midori_md_journal/",
+      "title": "Reddit completed MD journal",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "2August2026 positive writing feel"
+      ]
+    },
+    {
+      "id": "S111",
+      "url": "https://www.reddit.com/r/notebooks/comments/1ta07ao/midori_md_quick_test/",
+      "title": "Reddit MD quick pen test",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "11May2026 ghosting"
+      ]
+    },
+    {
+      "id": "S112",
+      "url": "https://www.reddit.com/r/notebooks/comments/1uqsb0l/midori_paper/",
+      "title": "Reddit MD changing reaction",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "8July2026 smudging and later adjustment"
+      ]
+    },
+    {
+      "id": "S113",
+      "url": "https://www.reddit.com/r/notebooks/comments/1su7chy/excited_to_add_drawings_to_my_journal_again/",
+      "title": "Reddit drawing use",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "24April2026 Sakura Micron and heavy coverage"
+      ]
+    },
+    {
+      "id": "S114",
+      "url": "https://www.feefo.com/en-GB/reviews/first-stop-stationers-limited/products/midori-md-notebook-b6?displayFeedbackType=PRODUCT&parentSku=15763896402304&timeFrame=YEAR",
+      "title": "Feefo retailer MD B6 reviews",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_review_sample",
+      "claims": [
+        "two JulyAugust2026 purchases",
+        "colour and cover comments"
+      ]
+    },
+    {
+      "id": "S115",
+      "url": "https://fountainpenlove.com/reviews/midori-md-notebook-review/",
+      "title": "Fountain Pen Love MD review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_editorial",
+      "claims": [
+        "historical paper testing"
+      ]
+    },
+    {
+      "id": "S116",
+      "url": "https://www.youtube.com/watch?v=KyO0PhfpdNI",
+      "title": "Blake's Broadcast MD review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_video_indexed_description",
+      "claims": [
+        "13May2021 review",
+        "affiliate disclosure; frames not inspected"
+      ]
+    },
+    {
+      "id": "S117",
+      "url": "https://www.youtube.com/watch?v=9r5qSVRhqMc",
+      "title": "Stationery At4 MD review",
+      "accessed": "2026-12-03",
+      "evidence_type": "independent_video_indexed_description",
+      "claims": [
+        "21June2022 review; frames not inspected"
+      ]
+    },
+    {
+      "id": "S118",
+      "url": "https://www.reddit.com/r/fountainpens/comments/gre0aj",
+      "title": "Older MD cover and paper discussion",
+      "accessed": "2026-12-03",
+      "evidence_type": "consumer_anecdote",
+      "claims": [
+        "cover protection and paper texture"
+      ]
+    },
+    {
+      "id": "S119",
+      "url": "https://shop.ninacampbell.com/pages/about",
+      "title": "Nina Campbell history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "JohnFowlerbackground;1970shop;familyroles;partners"
+      ]
+    },
+    {
+      "id": "S120",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529",
+      "title": "Nina Campbell register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Entity;1971incorporation;formername;address"
+      ]
+    },
+    {
+      "id": "S121",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529/persons-with-significant-control",
+      "title": "Nina Campbell PSC",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "NinaCampbell75%ormore shares"
+      ]
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529/filing-history/MzQ5NjA1NDEwMGFkaXF6a2N4/document",
+      "title": "Nina Campbell Limited01023529 Year ended31Mar2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S122"
+    },
+    {
+      "id": "S123",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01023529/filing-history",
+      "title": "Nina filing history",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Latest2025accounts;2024and2023filingsavailable"
+      ]
+    },
+    {
+      "id": "S124",
+      "url": "https://shop.ninacampbell.com/products/a5-keepsake-ginko-yulips-blue-green?variant=42781382443224",
+      "title": "Ginko A5 keepsake",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP46.50;boardpaper;90%recycled;England;UK3–5days;internationalbasketpricing"
+      ]
+    },
+    {
+      "id": "S125",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery",
+      "title": "Desk category",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "A4clipboardGBP26.50;name/URLsizeconflict;stockflags"
+      ]
+    },
+    {
+      "id": "S126",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery/material_paper",
+      "title": "Paper desk range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "JesterA5GBP49;AsterpadGBP28.50"
+      ]
+    },
+    {
+      "id": "S127",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery-notecards",
+      "title": "Notecards category",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "Actuallycontainsmemo/stickynotepads;GBP28.50Aster"
+      ]
+    },
+    {
+      "id": "S128",
+      "url": "https://shop.ninacampbell.com/collections/desk-accessories-stationery/material_rattan",
+      "title": "Rattan desk range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "claims": [
+        "MeridaSetGBP220;soldout;contentsunverified"
+      ]
+    },
+    {
+      "id": "S129",
+      "url": "https://shop.ninacampbell.com/pages/delivery-returns",
+      "title": "Delivery and returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "FedEx;worldwideclaim;duties;returns30days;exceptions"
+      ]
+    },
+    {
+      "id": "S130",
+      "url": "https://ui.awin.com/merchant-profile/24525",
+      "title": "Nina affiliate programme",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_channel",
+      "claims": [
+        "Affiliatemarketing;stationeryamongcategories"
+      ]
+    },
+    {
+      "id": "S131",
+      "url": "https://milled.com/ninacampbell/heading-back-to-school-0dAaYXe8EE8qBv1o",
+      "title": "Archived back-to-school email",
+      "accessed": "2026-12-03",
+      "evidence_type": "marketing_archive",
+      "claims": [
+        "Seasonalstationerypromotion"
+      ]
+    },
+    {
+      "id": "S132",
+      "url": "https://www.findglocal.com/GB/London/227761967336637/Nina-Campbell",
+      "title": "Nina social mirror",
+      "accessed": "2026-12-03",
+      "evidence_type": "social_mirror",
+      "claims": [
+        "September2026Focus/26reelcaption;team/showroomthemes;notnativevideo"
+      ]
+    },
+    {
+      "id": "S133",
+      "url": "https://origin-www.theenglishhome.co.uk/buyers-guide/shopping/best-stationery-brands/",
+      "title": "English Home stationery guide",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial",
+      "claims": [
+        "Deskaccessoryrange;notpurchaserreview"
+      ]
+    },
+    {
+      "id": "S134",
+      "url": "https://www.countryandtownhouse.com/style/best-stationery/",
+      "title": "Country and Town House guide",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial",
+      "claims": [
+        "Stationeryextension;notmaterialtest"
+      ]
+    },
+    {
+      "id": "S135",
+      "url": "https://www.reviewgorillas.com/uk/nina-campbell/",
+      "title": "Review Gorilla landing",
+      "accessed": "2026-12-03",
+      "evidence_type": "review_aggregator",
+      "claims": [
+        "Locatedonly;nostationeryratingadopted"
+      ]
+    },
+    {
+      "id": "S136",
+      "url": "https://harrisandjones.co.uk/products/decorative-journals",
+      "title": "Harris & Jones decorative journal configurator",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_designer_range"
+    },
+    {
+      "id": "S137",
+      "url": "https://harrisandjones.co.uk/pages/nina-campbell",
+      "title": "Harris & Jones Nina Campbell design range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_designer_range"
+    },
+    {
+      "id": "S138",
+      "url": "https://www.papier.com/about-us/",
+      "title": "Papier About",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "Founded 2015; personalisation; design; official Instagram"
+      ]
+    },
+    {
+      "id": "S139",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09534860",
+      "title": "Papier corporate register",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "Legal entity"
+      ]
+    },
+    {
+      "id": "S140",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09534860/persons-with-significant-control",
+      "title": "Papier PSC",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "claims": [
+        "No current registrable PSC; founder former PSC ceased January2022"
+      ]
+    },
+    {
+      "id": "S141",
+      "url": "https://www.lw.com/en/news/latham-advises-singular-on-papiers-series-c",
+      "title": "Series C transaction adviser",
+      "accessed": "2026-12-03",
+      "evidence_type": "transaction_participant",
+      "claims": [
+        "USD50m SeriesC; investor names"
+      ]
+    },
+    {
+      "id": "S142",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09534860/filing-history/MzU1MTcxMzkwNmFkaXF6a2N4/document#page=18",
+      "title": "Papier FY26 group accounts",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_filing",
+      "claims": [
+        "FY26 and restated FY25 group income; FY26 group BS; geography/channel; debt refinancing"
+      ]
+    },
+    {
+      "id": "S143",
+      "url": "https://www.papier.com/il-giardino-65138",
+      "title": "Il Giardino notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP23 regular/20.70 sale; size; 100gsm;192sides;giftboxGBP6"
+      ]
+    },
+    {
+      "id": "S144",
+      "url": "https://www.papier.com/modern-photo-23498",
+      "title": "Modern Photo notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP23 regular/20.70 sale; size;100gsm;192sides;giftboxGBP6"
+      ]
+    },
+    {
+      "id": "S145",
+      "url": "https://www.papier.com/in-the-grid-64297",
+      "title": "In the Grid spiral",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP23;178x228mm;100gsm;192sides;dividersGBP6"
+      ]
+    },
+    {
+      "id": "S146",
+      "url": "https://www.papier.com/monogram-64131",
+      "title": "Monogram leather notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "GBP40 regular/32 sale;192pages;100gsm;UK finishing;giftboxGBP6"
+      ]
+    },
+    {
+      "id": "S147",
+      "url": "https://www.papier.com/eu/memo-61848",
+      "title": "Memo EU notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "claims": [
+        "EUR27 regular/24.30 sale;153x215mm;100gsm;192sides"
+      ]
+    },
+    {
+      "id": "S148",
+      "url": "https://papier.zendesk.com/hc/en-gb/articles/211452989-How-many-pages-do-the-notebooks-have",
+      "title": "Notebook pages help",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_help",
+      "claims": [
+        "Leaves versus sides;Meiji leather paper"
+      ]
+    },
+    {
+      "id": "S149",
+      "url": "https://www.papier.com/sustainability/",
+      "title": "Sustainability",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "claims": [
+        "Seller FSC/material/packaging claims;cover recycling limits"
+      ]
+    },
+    {
+      "id": "S150",
+      "url": "https://www.papier.com/shipping/",
+      "title": "Shipping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "UK carriers/cost/transit;destination list excludesIndia"
+      ]
+    },
+    {
+      "id": "S151",
+      "url": "https://www.papier.com/returns/",
+      "title": "Returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "claims": [
+        "Personalised restrictions;unpersonalised30daysfree"
+      ]
+    },
+    {
+      "id": "S152",
+      "url": "https://www.papier.com/business/",
+      "title": "Business stationery",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_channel",
+      "claims": [
+        "Up to49orders automatically processed;larger approval"
+      ]
+    },
+    {
+      "id": "S153",
+      "url": "https://www.papier.com/wholesale/",
+      "title": "Wholesale",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_channel",
+      "claims": [
+        "Faire;enquiryroute"
+      ]
+    },
+    {
+      "id": "S154",
+      "url": "https://www.papier.com/designers/damson-madder-x-papier",
+      "title": "Damson Madder collection",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_campaign",
+      "claims": [
+        "Cross-category design collaboration"
+      ]
+    },
+    {
+      "id": "S155",
+      "url": "https://www.trustpilot.com/review/papier.com",
+      "title": "Papier Trustpilot",
+      "accessed": "2026-12-03",
+      "evidence_type": "review_platform",
+      "claims": [
+        "4.0/13824retrieved;claimed paid profile;reviews invited"
+      ]
+    },
+    {
+      "id": "S156",
+      "url": "https://www.reddit.com/r/notebooks/comments/1g1y9m4/papier/",
+      "title": "Reddit October2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "Design appeal;paper and ribbon mixed;referral incentives"
+      ]
+    },
+    {
+      "id": "S157",
+      "url": "https://www.reddit.com/r/notebooks/comments/1n21qg5",
+      "title": "Reddit August2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "Design/personalisation/everyday pen praise"
+      ]
+    },
+    {
+      "id": "S158",
+      "url": "https://www.reddit.com/r/notebooks/comments/1de2b9y/papier_is_bad_quality_and_overrated/",
+      "title": "Reddit June2024",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "Edges/value/paper complaints;mixed products"
+      ]
+    },
+    {
+      "id": "S159",
+      "url": "https://www.reddit.com/r/notebooks/comments/1v9dtmz/papier_sucks/",
+      "title": "Reddit July2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion",
+      "claims": [
+        "One order of3recipejournals:damage/packaging/service complaint"
+      ]
+    },
+    {
+      "id": "S160",
+      "url": "https://www.hoart.cam.ac.uk/admissions/undergraduate-study-1/careers-in-art-history-1/alumni-profiles",
+      "title": "Cambridge alumni",
+      "accessed": "2026-12-03",
+      "evidence_type": "university_primary",
+      "claims": [
+        "Founder education/antiques/Bain"
+      ]
+    },
+    {
+      "id": "S161",
+      "url": "https://www.dmgventures.co.uk/portfolio/why-we-invested-in-d2c-stationery-brand-papier/",
+      "title": "Why DMG invested",
+      "accessed": "2026-12-03",
+      "evidence_type": "investor_primary",
+      "claims": [
+        "Team;founderTheTab;background;brand/design"
+      ]
+    },
+    {
+      "id": "S162",
+      "url": "https://ttanon.com/%40papier",
+      "title": "Papier public TikTok index",
+      "accessed": "2026-12-03",
+      "evidence_type": "social_mirror",
+      "claims": [
+        "Caption-only 2026adventcalendar and Selfridgescollaboration video;notnativewatched"
+      ]
+    },
+    {
+      "id": "S163",
+      "url": "https://nuuna.com/notebook-not-white-l-light-blue",
+      "title": "nuuna NOT WHITE L Light Blue SKU55959",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S164",
+      "url": "https://nuuna.com/en/imprint",
+      "title": "nuuna operator imprint",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "S165",
+      "url": "https://brandbook.de/en/modular-notebooks/not-white-l-blue",
+      "title": "brandbook NOT WHITE L Blue A5-0088 B2B",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S166",
+      "url": "https://notedfy.com/products/notedfy-think-blue-v1",
+      "title": "Notedfy Think in Blue December preorder",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S167",
+      "url": "https://notedfy.com/policies/legal-notice",
+      "title": "Notedfy legal notice",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "S168",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/17110688",
+      "title": "NOTEDFY LTD17110688 registry",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_registry",
+      "access": "direct_page"
+    },
+    {
+      "id": "S169",
+      "url": "https://uk.trustpilot.com/review/notedfy.com",
+      "title": "Notedfy Trustpilot",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_review_platform",
+      "access": "direct_page"
+    },
+    {
+      "id": "S170",
+      "url": "https://txtra.co.uk/",
+      "title": "TXTRA current home/product/policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S171",
+      "url": "https://bocetta.store/en-us/products/bocetta?variant=67670577774746",
+      "title": "Bocetta Blu US storefront product",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S172",
+      "url": "https://bocetta.store/policies/contact-information",
+      "title": "Bocetta commercial contact / Casa Montaño attribution",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "S173",
+      "url": "https://wicked.co.in/products/wicked-notebook",
+      "title": "Wicked notebook; original22Nov observation retained",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "current_fetch_failed; archived_screenshot_and_dossier2026-11-22"
+    },
+    {
+      "id": "S174",
+      "url": "https://www.instagram.com/blue_wicked_/",
+      "title": "Wicked Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "access": "native_feed_inaccessible; historical_snapshot_only"
+    },
+    {
+      "id": "S175",
+      "url": "https://nilafy.com/",
+      "title": "Nilafy current primary indexed page",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "search_index_full_text; direct_open_failed"
+    },
+    {
+      "id": "S176",
+      "url": "https://nilafy.com/refund_returns/",
+      "title": "Nilafy returns policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access": "direct_page"
+    },
+    {
+      "id": "S177",
+      "url": "https://draafter.com/",
+      "title": "Draafter Blueprint indexed page",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "indexed_text_only; direct_open_failed"
+    },
+    {
+      "id": "S178",
+      "url": "https://draafter.com/products/premium-white-pen",
+      "title": "Draafter add-on listing indexed text",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "indexed_text_only; direct_open_failed"
+    },
+    {
+      "id": "S179",
+      "url": "https://chalklinestudio.store/products/the-chalkline-notebook-backup?variant=68150093971544",
+      "title": "Chalkline current redirected product",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S180",
+      "url": "https://eightclothing.de/pages/notebook",
+      "title": "EIGHT NOT WHITE VOL1",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S181",
+      "url": "https://eightclothing.de/pages/impressum",
+      "title": "EIGHT owner imprint",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "S182",
+      "url": "https://ventrafinds.co/blogs/news/bluenotebook-a",
+      "title": "Ventra BlueNote advertorial offer",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_offer",
+      "access": "direct_page"
+    },
+    {
+      "id": "S183",
+      "url": "https://ventrafinds.co/policies/terms-of-service",
+      "title": "Ventra terms operator",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_legal",
+      "access": "direct_page"
+    },
+    {
+      "id": "S184",
+      "url": "https://www.material26.com/products/notebook-not-white-l-light-blue",
+      "title": "Material26 resale of nuuna",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S185",
+      "url": "https://www.manufactum.com/notebook-white-a201085/",
+      "title": "Manufactum resale of nuuna",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S186",
+      "url": "https://icastore.org/products/notebook-black-paper-white-pen",
+      "title": "ICA Boston black paper notebook/white pen",
+      "accessed": "2026-12-03",
+      "evidence_type": "retailer_product",
+      "access": "direct_page"
+    },
+    {
+      "id": "S187",
+      "url": "https://www.reddit.com/r/notebooks/comments/1qf3saq/help_me_find_this_notebook/",
+      "title": "Reddit blue-notebook discovery",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report",
+      "access": "direct_page"
+    },
+    {
+      "id": "S188",
+      "url": "https://www.reddit.com/r/notebooks/comments/1st3o7u/i_designed_a_11_notebook_with_blue_paper_instead/",
+      "title": "Reddit removed prototype discussion and visible replies",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report",
+      "access": "direct_page"
+    },
+    {
+      "id": "S189",
+      "url": "https://www.validatis.de/unternehmen/next-design-produktion-gmbh-f37594cd-6f44-4ad1-94c8-d6231834aaa6/",
+      "title": "Next company reported2024 balance summary",
+      "accessed": "2026-12-03",
+      "evidence_type": "registry_aggregator",
+      "access": "original_registry_not_retrieved; search/open_conflict"
+    },
+    {
+      "id": "S190",
+      "url": "https://fusionbase.com/en/data/organization/09c64d3035484ede821024e541450050/next-design%2Bproduktion-gmbh",
+      "title": "Next reported2023 account reproduction",
+      "accessed": "2026-12-03",
+      "evidence_type": "registry_aggregator",
+      "access": "original_registry_not_retrieved"
+    },
+    {
+      "id": "S191",
+      "url": "https://paperit.in/products/all-black-notebook",
+      "title": "paper",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S192",
+      "url": "https://paperit.in/products/non-white-notebook-set",
+      "title": "paper Set",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S193",
+      "url": "https://paperit.in/pages/about-us",
+      "title": "paper About",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S194",
+      "url": "https://neorah.com/collections/art-journal/products/a5-black-art-journal-dot-grid?variant=41944819466413",
+      "title": "neorah",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S195",
+      "url": "https://neorah.com/policies/privacy-policy",
+      "title": "neorah Entity",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S196",
+      "url": "https://www.thecompanycheck.com/company/atelier-neorah-private-limited/U22219TN2020PTC136394",
+      "title": "neorah Reported",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_company_aggregator"
+    },
+    {
+      "id": "S197",
+      "url": "https://theblackboon.com/products/black-page-diary",
+      "title": "boon",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S198",
+      "url": "https://numic.in/products/black-book",
+      "title": "numic",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S199",
+      "url": "https://kawaiito.in/products/black-pages-spiral-notebook",
+      "title": "kawaiito",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S200",
+      "url": "https://www.themoodtwisters.com/product/160-gsm-all-black-journal/",
+      "title": "mood",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S201",
+      "url": "https://brustro.in/collections/sketchbooks/products/brustro-wiro-bound-black-sketchbook-200-gsm-40-sheets-6x6-inches-with-assorted-gel-pen-set-of-3-1mm-metal-tip-white-gold-and-silver-opaque-viscous-ink-ideal-for-drawing-sketching-colouring",
+      "title": "brustro",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S202",
+      "url": "https://www.thecompanycheck.com/company/creative-hands-art-materials-private-limited/U28910WB2008PTC131233",
+      "title": "brustro Reported",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_company_aggregator"
+    },
+    {
+      "id": "S203",
+      "url": "https://theinkbucket.in/products/2027-hardbound-planner-mirror",
+      "title": "ink",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S204",
+      "url": "https://theinkbucket.in/pages/terms-and-conditions",
+      "title": "ink Terms",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S205",
+      "url": "https://fulfillment.shiprocket.in/blog/the-ink-bucket/amp/",
+      "title": "ink Supplier",
+      "accessed": "2026-12-03",
+      "evidence_type": "supplier_case_study"
+    },
+    {
+      "id": "S206",
+      "url": "https://aliciasouza.com/products/the-ultimate-2027-trio-with-daily-planner",
+      "title": "alicia",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S207",
+      "url": "https://aliciasouza.com/pages/contact",
+      "title": "alicia Entity",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S208",
+      "url": "https://oddgiraffe.com/products/dear-me-journaling-kit-ananya-panday",
+      "title": "odd",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product_or_policy"
+    },
+    {
+      "id": "S209",
+      "url": "https://www.thecompanycheck.com/company/odd-giraffe-lifestyle-private-limited/U51909MH2017PTC296152",
+      "title": "odd Reported",
+      "accessed": "2026-12-03",
+      "evidence_type": "secondary_company_aggregator"
+    },
+    {
+      "id": "S210",
+      "url": "https://pulse.d2cinsider.com/gifting-planners-became-digital-stationary-business-for-this-sibling-duo/",
+      "title": "odd Funding",
+      "accessed": "2026-12-03",
+      "evidence_type": "founder_interview_reporting"
+    },
+    {
+      "id": "S211",
+      "url": "https://www.reddit.com/r/planners/comments/1wvir9v/alicia_souza_2027/",
+      "title": "reddit A",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion"
+    },
+    {
+      "id": "S212",
+      "url": "https://www.reddit.com/r/planners/comments/1xhrqpc/alicia_souza/",
+      "title": "reddit B",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_discussion"
+    },
+    {
+      "id": "S213",
+      "url": "https://www.archerandolive.com/products/a5-neapolitan-moon-flowers-dot-grid-notebook?variant=35474247975067",
+      "title": "Archer & Olive — A5 Neapolitan Moon Flowers",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S214",
+      "url": "https://www.archerandolive.com/blogs/news/ideas-for-using-the-rest-renewed-self-care-box",
+      "title": "Archer & Olive — Rest & Renew self-care box, historical2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    },
+    {
+      "id": "S215",
+      "url": "https://notebooktherapy.com/products/tsuki-midnight-edition-bullet-journal?variant=32102307070067",
+      "title": "Notebook Therapy — Tsuki Midnight Edition, white05 bundle",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S216",
+      "url": "https://cognitive-surplus.com/collections/black-paper-notebooks/products/atmosphere-dark-analysis-a5-softcover-notebook",
+      "title": "Cognitive Surplus — Edge of the Atmosphere Dark Analysis",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S217",
+      "url": "https://cognitive-surplus.com/collections/blank-1/products/alchemy-dark-matter-notebook",
+      "title": "Cognitive Surplus — Dark Matter Alchemy",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    },
+    {
+      "id": "S218",
+      "url": "https://notsubrand.com/products/pitch-black-dot-grid-notebook-a5-size-black-pages",
+      "title": "Notsu — Pitch Black Dot Grid A5",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S219",
+      "url": "https://scribblesthatmatter.com/products/starry-night-black-paper-dotted-journal",
+      "title": "Scribbles That Matter — Starry Night A5",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S220",
+      "url": "https://www.dotgrid.co/products/a5-dot-grid-notebook-black-pages",
+      "title": "Dotgrid — A5 Dot Grid Black Pages",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S221",
+      "url": "https://webcatalog.pilot.co.jp/products/DispDetail.do?itemID=t000100001515&volumeName=00004",
+      "title": "Pilot — Black Note B5 NFB02-40",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S222",
+      "url": "https://rhodiapads.com/collections_touch_maya.php",
+      "title": "Rhodia — Touch Black Maya Pad",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S223",
+      "url": "https://www.royaltalens.com/products/sakura-sketch-notebook-black-paper-21-x-14-8-cm-140-g-80-pages",
+      "title": "Sakura / Royal Talens notebook — Black Sketch Notebook94141004",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S224",
+      "url": "https://www.seawhite.co.uk/Catalogue/SKETCHBOOKS-PADS/Wire-Bound-Sketchbooks/Seawhite-Euro-Sketchbooks/Seawhite-Euro-Sketchbook-Black-Poplin-Cover-Black-Paper/A4-Euro-Sketchbook-Black-Pop-Cover-BLACK-PAPER-WOBP4",
+      "title": "Seawhite of Brighton — A4 Euro Black Paper WOBP4",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S225",
+      "url": "https://artway.co.uk/artway-a4-black-paper-sketchbook-150gsm-black-cartridge-20-pages-softback/",
+      "title": "Artway — A4 Black Paper Sketchbook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S226",
+      "url": "https://anupam.com/products/anupam-ash-black-toned-sketchbook-wire-o-180-gsm",
+      "title": "Anupam — Ash Black Toned Sketchbook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S227",
+      "url": "https://menorahcreatif.com/pages/personalize",
+      "title": "Menorah — True Black sketchbook range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S228",
+      "url": "https://paperdom.in/products/paperdom-x-design-ni-dukaan-notebook-blank-dotted",
+      "title": "Paperdom × Design Ni Dukaan — Blank+Dotted notebook, withoutbrassruler",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S229",
+      "url": "https://www.midori-japan.co.jp/english/products/color-notebook/",
+      "title": "MIDORI Color Notebook — A5 Color Dot Grid Blue ring notebook",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S230",
+      "url": "https://plotterusa.com/pages/about-plotter-and-japan-blue-project",
+      "title": "PLOTTER — Japan Blue quadrant memo refill",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S231",
+      "url": "https://en.canson.com/xlr-black",
+      "title": "Canson — XL Black paper range",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S232",
+      "url": "https://www.strathmoreartist.com/toned-paper/400-series-toned-sketch",
+      "title": "Strathmore — 400 Series Toned Sketch Steel Blue",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S233",
+      "url": "https://adaptiveartsstationery.com/products/blue-tinted-paper-notebook-sunflower-design",
+      "title": "Adaptive Arts — Blue Paper Notebook Sunflower",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product"
+    },
+    {
+      "id": "S234",
+      "url": "https://www.notebookpost.com/product/black-pages-notebook-with-black-cover-256-pages/",
+      "title": "Notebookpost — Black Pages Notebook256",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    },
+    {
+      "id": "S235",
+      "url": "https://the-gadgeteer.com/2018/10/03/take-well-constructed-notes-in-this-blueprint-paper-notebook/",
+      "title": "BLU Notebooks — Original blueprint-paper notebook2018",
+      "accessed": "2026-12-03",
+      "evidence_type": "historical_reference_unavailable_refresh"
+    },
+    {
+      "url": "https://www.manufactum.com/notebook-not-white-a201085/",
+      "title": "nuuna / brandbook Manufactum resale: nuuna Not White blue",
+      "accessed": "2026-12-03",
+      "evidence_type": "product_or_historical_reference",
+      "id": "S236"
+    },
+    {
+      "url": "https://bocetta.store/products/bocetta?variant=67670577774746",
+      "title": "Bocetta Blu Bocetta Blu single, Mexico storefront",
+      "accessed": "2026-12-03",
+      "evidence_type": "product_or_historical_reference",
+      "id": "S237"
+    },
+    {
+      "url": "https://menorahcreatif.com/products/a5-84-pages-black-paper-250-gsm-hard-case-sketch-bookportrait-black",
+      "title": "Menorah A5 True Black84page casebound sketchbook",
+      "accessed": "2026-12-03",
+      "evidence_type": "product_or_historical_reference",
+      "id": "S238"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09534860/filing-history/MzU1MTcxMzkwNmFkaXF6a2N4/document",
+      "title": "Papier Ltd09534860 52weeks4May2025–2May2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S239"
+    },
+    {
+      "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260213/20260213560106.pdf",
+      "title": "PILOT CORPORATION7846 Year ended31Dec2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S240"
+    },
+    {
+      "url": "https://www2.jpx.co.jp/disc/78460/140120260213560067.pdf",
+      "title": "PILOT CORPORATION7846 Year ended31Dec2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S241"
+    },
+    {
+      "url": "https://japanir.jp/wp-content/uploads/2026/11/7846-20261109-01.pdf",
+      "title": "PILOT CORPORATION7846 Nine months1Jan–30Sep2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S242"
+    },
+    {
+      "url": "https://www2.jpx.co.jp/disc/78460/140120261109568983.pdf",
+      "title": "PILOT CORPORATION7846 Nine months1Jan–30Sep2026",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S243"
+    },
+    {
+      "url": "https://www.exacomptaclairefontaine.fr/wp-content/uploads/2026/05/Rapport-Annuel-2025.pdf",
+      "title": "Exacompta Clairefontaine consolidated group Year ended31Dec2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S244"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history/MzU0MTkxNDcyNmFkaXF6a2N4/document",
+      "title": "Seawhite of Brighton Limited01067841 year ended31December2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S245"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01067841",
+      "title": "Seawhite of Brighton Limited01067841 year ended31December2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S246"
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01067841/filing-history",
+      "title": "Seawhite of Brighton Limited01067841 year ended31December2025",
+      "accessed": "2026-12-03",
+      "evidence_type": "filed_primary_record",
+      "id": "S247"
+    },
+    {
+      "id": "S248",
+      "url": "https://www.myalbumzone.com/products/leaf-art-photo-engraved-on-pupil-leaf",
+      "title": "My Album Zone natural Pipal leaf engraving",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "S249",
+      "url": "https://www.myalbumzone.com/shipping-policy",
+      "title": "My Album Zone shipping",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "S250",
+      "url": "https://www.myalbumzone.com/refund-policy",
+      "title": "My Album Zone refund policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "S251",
+      "url": "https://www.myalbumzone.com/categories/bulk-orders-personalized-return-gifts",
+      "title": "My Album Zone bulk category",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_category",
+      "access_limit": "Category exists but no bulk leaf quotation"
+    },
+    {
+      "id": "S252",
+      "url": "https://omcarvelasercrafts.com/",
+      "title": "OmCarve leaf art and Yelahanka contact",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand_indexed",
+      "access_limit": "Primary indexed page text; direct open failed"
+    },
+    {
+      "id": "S253",
+      "url": "https://gigglinggifts.com/products/leaf-art-portrait",
+      "title": "Giggling natural leaf portrait variant table",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "S254",
+      "url": "https://giftophile.com/products/laser-engraved-preserved-leaf-art-personalized",
+      "title": "Giftophile framed preserved leaf",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "S255",
+      "url": "https://bbdgifts.com/products/customized-leaf-art-frame",
+      "title": "BBD real Raavi photo and message leaf frame",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "S256",
+      "url": "https://bbdgifts.com/pages/refund-policy",
+      "title": "BBD refund policy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "S257",
+      "url": "https://bbdgifts.com/pages/contact",
+      "title": "BBD contact",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_contact",
+      "access_limit": ""
+    },
+    {
+      "id": "S258",
+      "url": "https://diybaazar.com/framed-leafs-artcustomised-leaf-art?cuid=facaf654ffe449789ad7476c0ab33d80&puid=09c635313eee4e60a30aa66e07775807&vuid=053e9ac9d4f84749a4299ad089c16558",
+      "title": "Lsk framed leaf via DIY Baazar",
+      "accessed": "2026-12-03",
+      "evidence_type": "seller_marketplace_indexed",
+      "access_limit": "Direct retrieval failed; indexed offer and old delivery dates"
+    },
+    {
+      "id": "S259",
+      "url": "https://lbb.in/bangalore/leaf-art-aralikale-by-jagadish/",
+      "title": "Aralikale Bengaluru leaf art profile",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial",
+      "access_limit": "Article age unclear; recent crawl is not proof of current operation"
+    },
+    {
+      "id": "S260",
+      "url": "https://www.whatshot.in/amp/bangalore/peepal-aralikale-leaf-art-c-18185",
+      "title": "Aralikale dated July2020 reporting",
+      "accessed": "2026-12-03",
+      "evidence_type": "editorial_historical",
+      "access_limit": ""
+    },
+    {
+      "id": "S261",
+      "url": "https://mytribe.in/artbysomesh/mural-painting-specialty-crafts",
+      "title": "Art by Somesh treated Peepal portrait",
+      "accessed": "2026-12-03",
+      "evidence_type": "provider_profile_indexed",
+      "access_limit": "Direct open failed; indicative provider range not quote"
+    },
+    {
+      "id": "S262",
+      "url": "https://trppaadam.in/handicrafts",
+      "title": "Trppaadam cured Peepal leaf cards and bulk orders",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_workshop",
+      "access_limit": ""
+    },
+    {
+      "id": "S263",
+      "url": "https://jsquill.com/",
+      "title": "J’s Quill Bengaluru professional calligraphy",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "access_limit": ""
+    },
+    {
+      "id": "S264",
+      "url": "https://madewall.com/photo-framing-bangalore",
+      "title": "Madewall physical artworks and keepsakes",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_service",
+      "access_limit": ""
+    },
+    {
+      "id": "S265",
+      "url": "https://madewall.com/pricing",
+      "title": "Madewall print and frame pricing",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_price_list",
+      "access_limit": ""
+    },
+    {
+      "id": "S266",
+      "url": "https://madewall.com/returns",
+      "title": "Madewall returns",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_policy",
+      "access_limit": ""
+    },
+    {
+      "id": "S267",
+      "url": "https://trig.agency/acrylic-photo-frame.html",
+      "title": "Trig Bengaluru acrylic displays",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_service",
+      "access_limit": ""
+    },
+    {
+      "id": "S268",
+      "url": "https://www.ikea.com/in/en/p/fiskbo-frame-white-20297420/",
+      "title": "IKEA FISKBO10x15cm",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "S269",
+      "url": "https://www.ikea.com/in/en/p/roedalm-frame-white-70550032/",
+      "title": "IKEA RODALM10x15cm",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_product",
+      "access_limit": ""
+    },
+    {
+      "id": "S270",
+      "url": "https://www.kkenterprisesindia.in/acrylic-photo-frames.html",
+      "title": "K K Enterprises4x6acrylic frame",
+      "accessed": "2026-12-03",
+      "evidence_type": "supplier_hosted_marketplace",
+      "access_limit": ""
+    },
+    {
+      "id": "S271",
+      "url": "https://faizeen.in/",
+      "title": "Faizeen leaf and wood engraving",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_brand",
+      "access_limit": "Natural leaf material not sufficiently established"
+    },
+    {
+      "id": "S272",
+      "url": "https://www.rhs.org.uk/science/conservation-biodiversity/conserving-garden-plants/rhs-herbarium/pressing-and-collecting-samples",
+      "title": "RHS pressing plant specimens",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "S273",
+      "url": "https://brahmsonline.kew.org/Content/Projects/msbp/resources/Training/15-making-herbarium-specimens.pdf",
+      "title": "Kew herbarium specimens drying",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "S274",
+      "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/framing-works-art-paper.html",
+      "title": "CCI framing works on paper and complex leaf materials",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "S275",
+      "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/glazing-materials-framing-works-paper.html",
+      "title": "CCI glazing materials",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "S276",
+      "url": "https://www.nedcc.org/free-resources/preservation-leaflets/4.-storage-and-handling/4.10-matting-and-framing-for-works-on-paper-and-photographs",
+      "title": "NEDCC matting and framing",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical",
+      "access_limit": ""
+    },
+    {
+      "id": "S277",
+      "url": "https://www.instagram.com/gigglinggifts/",
+      "title": "Giggling official Instagram",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "access_limit": "Native page inaccessible"
+    },
+    {
+      "id": "S278",
+      "url": "https://twitter.com/gigglinggifts",
+      "title": "Giggling official Twitter",
+      "accessed": "2026-12-03",
+      "evidence_type": "official_social",
+      "access_limit": "Empty retrieved feed; no sentiment sample"
+    },
+    {
+      "id": "S279",
+      "url": "https://www.reddit.com/r/arthelp/comments/xnx46b/",
+      "title": "Leaf preservation colour-loss discussion",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report_indexed",
+      "access_limit": "Full page inaccessible; indexed anecdote"
+    },
+    {
+      "id": "S280",
+      "url": "https://www.reddit.com/r/bookbinding/comments/1y7sexw/ode_to_autumn_with_real_leaves/",
+      "title": "Bookbinding with real leaf and paint marker",
+      "accessed": "2026-12-03",
+      "evidence_type": "customer_report_indexed",
+      "access_limit": "Full page inaccessible; indexed anecdote"
+    },
+    {
+      "id": "S281",
+      "url": "https://dsource.in/resource/leaf-art-painting-warangal/products",
+      "title": "NID Warangal leaf painting craft context",
+      "accessed": "2026-12-03",
+      "evidence_type": "primary_technical_historical",
+      "access_limit": "Historical Rs25–40 is not a current quote"
+    }
+  ]
+}

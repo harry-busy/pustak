@@ -1,0 +1,30 @@
+[
+  {
+    "name": "google",
+    "domain": "google.in",
+    "status": "REGISTERED",
+    "original_status": "TAKEN",
+    "url": "https://rdap.nixiregistry.in/rdap/domain/google.in",
+    "checked_utc": "2026-11-26T08:52:07.590301+00:00",
+    "http_status": 200,
+    "final_url": "https://rdap.nixiregistry.in/rdap/domain/google.in",
+    "object_class": "domain",
+    "ldh_name": "google.in",
+    "error_code": null,
+    "retry_after": null
+  },
+  {
+    "name": "bb01netcontrolnov26xqv",
+    "domain": "bb01netcontrolnov26xqv.in",
+    "status": "NO_REGISTRATION_RECORD",
+    "original_status": "AVAILABLE",
+    "url": "https://rdap.nixiregistry.in/rdap/domain/bb01netcontrolnov26xqv.in",
+    "checked_utc": "2026-11-26T08:52:09.590633+00:00",
+    "http_status": 404,
+    "final_url": "https://rdap.nixiregistry.in/rdap/domain/bb01netcontrolnov26xqv.in",
+    "object_class": null,
+    "ldh_name": null,
+    "error_code": 404,
+    "retry_after": null
+  }
+]

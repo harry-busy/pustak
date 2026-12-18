@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": [
+    "six ledgers",
+    "unique HTML IDs and anchors",
+    "local artifact links",
+    "24 product CSV records",
+    "149 contextual financial rows",
+    "key finance reconciliations",
+    "Pustak DTC/venue arithmetic"
+  ],
+  "html_sections": 18,
+  "html_tables": 90,
+  "browser_visual_check": "not performed; browser service unavailable",
+  "source_truth": "independent critical-claim checks recorded separately"
+}
